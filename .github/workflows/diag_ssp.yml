@@ -5,7 +5,7 @@ permissions:
 jobs:
   t:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,7 +17,7 @@ jobs:
           for u in spDados/SPDadosCriminais_2026.xlsx baseDados/veiculosSub/VeiculosSubtraidos_2026.xlsx baseDados/objetosSub/ObjetosSubtraidos_2026.xlsx; do
             curl -sS -A "Mozilla/5.0" --retry 8 --retry-all-errors --retry-delay 20 -m 900 -o raw/$(basename $u) "$B/$u" -w "$u %{http_code} %{size_download}\n" || true
           done
-          for f in raw/*; do file $f | grep -q Zip || { echo "remove $f"; head -c 300 $f; rm $f; }; done
+          for f in raw/*; do [ "$(head -c2 $f)" = "PK" ] || { echo "remove $f"; rm $f; }; done
       - run: python scripts/diag_ssp.py
       - if: always()
         run: |
