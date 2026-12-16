@@ -101,7 +101,10 @@ mm = pd.to_numeric(hr.str.extract(r"^\d{1,2}:(\d{2})")[0], errors="coerce").fill
 df["hora"] = [f"{int(h):02d}:{int(m):02d}" if pd.notna(h) else "" for h, m in zip(hh, mm.fillna(0))]
 df["faixa"] = pd.cut(hh, [-1, 5, 11, 17, 23], labels=["Madrugada", "Manhã", "Tarde", "Noite"]).astype(str).replace("nan", "")
 df["periodo"] = per.str.title()
-df["noite"] = hh.ge(18) | hh.lt(6) if hh.notna().any() else per.str.contains("NOITE|MADRUGADA")
+# sem hora no BO (comum em 2025): usa o período informado
+mapa_per = {"DE MADRUGADA": "Madrugada", "PELA MANHÃ": "Manhã", "A TARDE": "Tarde", "A NOITE": "Noite"}
+df["faixa"] = df["faixa"].where(df["faixa"] != "", per.map(mapa_per).fillna(""))
+df["noite"] = df["faixa"].isin(["Noite", "Madrugada"])
 log("boletins com hora:", int(hh.notna().sum()), "| faixa:", df.faixa.value_counts().to_dict())
 df["bairro"] = df["BAIRRO"].fillna("").astype(str).str.title() if "BAIRRO" in df.columns else ""
 df["local"] = df["DESCR_SUBTIPOLOCAL"].astype(str).str.title() if "DESCR_SUBTIPOLOCAL" in df.columns else ""
