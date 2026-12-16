@@ -1,0 +1,121 @@
+"""
+Gera a camada de roubos e furtos de celular na cidade de São Paulo a partir das
+planilhas públicas da SSP-SP ("Celulares subtraídos"), nos últimos 12 meses disponíveis.
+
+Saídas (pasta data/):
+  roubos_celulares_sp_h3r9.geojson  hexágonos H3 (res. 9, ~0,1 km²) com contagens
+  ocorrencias_celulares_sp_12m.csv  um ponto por boletim (lat/lon), para mapa de calor
+  metadata.json / diagnostico.txt   período, totais e checagens de qualidade
+"""
+import io, json, re, sys, datetime as dt
+from pathlib import Path
+import pandas as pd, requests, h3
+
+BASE = "https://www.ssp.sp.gov.br/assets/estatistica/transparencia/baseDados/celularesSub/CelularesSubtraidos_{ano}.xlsx"
+RES = 9
+OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "data")
+OUT.mkdir(exist_ok=True)
+diag = []
+def log(*a):
+    s = " ".join(str(x) for x in a); print(s, flush=True); diag.append(s)
+
+def baixar(ano):
+    url = BASE.format(ano=ano)
+    r = requests.get(url, timeout=900, headers={"User-Agent": "Mozilla/5.0"})
+    if r.status_code != 200:
+        log(f"{ano}: HTTP {r.status_code}, ignorado"); return None
+    log(f"{ano}: {len(r.content)/1e6:.1f} MB baixados")
+    xl = pd.ExcelFile(io.BytesIO(r.content), engine="calamine")
+    log(f"{ano}: abas {xl.sheet_names}")
+    df = pd.concat([xl.parse(s, dtype=str) for s in xl.sheet_names], ignore_index=True)
+    df.columns = [str(c).strip().upper() for c in df.columns]
+    log(f"{ano}: {len(df)} linhas; colunas: {', '.join(df.columns)}")
+    return df
+
+def pega(df, *nomes):
+    for n in nomes:
+        if n in df.columns: return df[n]
+    raise KeyError(f"nenhuma das colunas {nomes}")
+
+def num(s):
+    return pd.to_numeric(s.astype(str).str.strip().str.replace(",", ".", regex=False), errors="coerce")
+
+def data(s):
+    d = pd.to_datetime(s, errors="coerce", format="ISO8601")
+    falt = d.isna()
+    if falt.any():
+        d[falt] = pd.to_datetime(s[falt], errors="coerce", dayfirst=True)
+    return d
+
+hoje = dt.date.today()
+partes = [x for x in (baixar(a) for a in (hoje.year - 1, hoje.year)) if x is not None]
+df = pd.concat(partes, ignore_index=True)
+
+mun = pega(df, "NOME_MUNICIPIO", "CIDADE", "MUNICIPIO").astype(str).str.upper().str.strip()
+log("municípios mais frequentes:", mun.value_counts().head(5).to_dict())
+capital = mun.str.fullmatch(r"S(AO|ÃO|\.)\s?PAULO")
+df = df[capital].copy()
+log("linhas na capital:", len(df))
+
+rub = pega(df, "RUBRICA").astype(str).str.upper()
+log("RUBRICA:", rub.value_counts().head(8).to_dict())
+df["tipo"] = rub.map(lambda x: "roubo" if "ROUBO" in x else ("furto" if "FURTO" in x else None))
+df = df[df.tipo.notna()]
+
+chave = [c for c in ("ANO_BO", "NUM_BO", "NOME_DELEGACIA") if c in df.columns]
+antes = len(df); df = df.drop_duplicates(subset=chave or None)
+log(f"dedupe por {chave}: {antes} -> {len(df)} boletins")
+
+df["data"] = data(pega(df, "DATA_OCORRENCIA_BO", "DATA_OCORRENCIA"))
+fim = df.data.max().normalize()
+ini = (fim - pd.DateOffset(months=12)) + pd.Timedelta(days=1)
+df = df[(df.data >= ini) & (df.data <= fim)]
+log(f"janela de 12 meses: {ini.date()} a {fim.date()} -> {len(df)} boletins")
+
+df["lat"], df["lon"] = num(pega(df, "LATITUDE")), num(pega(df, "LONGITUDE"))
+ok = df.lat.between(-24.1, -23.3) & df.lon.between(-46.9, -46.3) & ~((df.lat == 0) | (df.lon == 0))
+log(f"com coordenada válida: {ok.sum()} de {len(df)} ({100*ok.mean():.1f}%)")
+df = df[ok].copy()
+
+per = df["DESCR_PERIODO"].astype(str).str.upper() if "DESCR_PERIODO" in df.columns else pd.Series("", index=df.index)
+df["periodo"] = per.str.title()
+df["noite"] = per.str.contains("NOITE|MADRUGADA")
+df["hora"] = df["HORA_OCORRENCIA_BO"].astype(str).str[:5] if "HORA_OCORRENCIA_BO" in df.columns else ""
+df["local"] = df["DESCR_SUBTIPOLOCAL"].astype(str).str.title() if "DESCR_SUBTIPOLOCAL" in df.columns else ""
+df["h3"] = [h3.latlng_to_cell(a, b, RES) for a, b in zip(df.lat, df.lon)]
+
+pts = df.groupby(["lat", "lon"]).size()
+log(f"coordenadas com 20+ boletins: {(pts >= 20).sum()} (somam {pts[pts >= 20].sum()} boletins)")
+
+meses = 12
+g = df.groupby("h3").agg(total=("tipo", "size"),
+                         roubos=("tipo", lambda s: int((s == "roubo").sum())),
+                         furtos=("tipo", lambda s: int((s == "furto").sum())),
+                         noite=("noite", "sum"))
+df["_pt"] = df.lat.round(5).astype(str) + "," + df.lon.round(5).astype(str)
+g["max_mesmo_ponto"] = df.groupby(["h3", "_pt"]).size().groupby(level=0).max()
+g = g.sort_values("total", ascending=False)
+g["rank_pct"] = (g.total.rank(pct=True) * 100).round(1)
+
+feats = []
+for h, r in g.iterrows():
+    ring = [[round(x, 6), round(y, 6)] for y, x in h3.cell_to_boundary(h)]; ring.append(ring[0])
+    feats.append({"type": "Feature", "geometry": {"type": "Polygon", "coordinates": [ring]},
+        "properties": {"h3": h, "total": int(r.total), "roubos": int(r.roubos), "furtos": int(r.furtos),
+            "media_mensal": round(r.total / meses, 1), "pct_roubo": round(100 * r.roubos / r.total, 1),
+            "pct_noite": round(100 * r.noite / r.total, 1),
+            "pct_mesmo_ponto": round(100 * r.max_mesmo_ponto / r.total, 1),
+            "percentil": float(r.rank_pct), "inicio": str(ini.date()), "fim": str(fim.date())}})
+(OUT / "roubos_celulares_sp_h3r9.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}, separators=(",", ":")))
+
+cols = ["lat", "lon", "tipo", "data", "hora", "periodo", "local"]
+df.assign(data=df.data.dt.date)[cols].to_csv(OUT / "ocorrencias_celulares_sp_12m.csv", index=False)
+
+meta = {"fonte": "SSP-SP, Celulares subtraídos (Portal de Estatísticas)", "gerado_em": str(hoje),
+        "inicio": str(ini.date()), "fim": str(fim.date()), "boletins": int(len(df)),
+        "roubos": int((df.tipo == "roubo").sum()), "furtos": int((df.tipo == "furto").sum()),
+        "hexagonos": len(feats), "resolucao_h3": RES}
+(OUT / "metadata.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2))
+log(json.dumps(meta, ensure_ascii=False))
+log("top 5 hexágonos:", g.head(5)[["total", "roubos", "furtos", "max_mesmo_ponto"]].to_dict("index"))
+(OUT / "diagnostico.txt").write_text("\n".join(diag))

@@ -1,2 +1,32 @@
-# mapa-roubos-sp-felt
-Camada mensal de roubos/furtos de celular (SSP-SP) agregada em H3 para o Felt
+# Mapa de roubos e furtos de celular em São Paulo para o Felt
+
+Camada atualizada todo mês a partir da base pública **"Celulares subtraídos" da SSP-SP**,
+com os últimos 12 meses disponíveis na cidade de São Paulo.
+
+## URLs para o Felt ("Upload from URL", Live, Every month)
+
+- Hexágonos (recomendado): `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/roubos_celulares_sp_h3r9.geojson`
+- Pontos (um por boletim, para mapa de calor): `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/ocorrencias_celulares_sp_12m.csv`
+
+As URLs só funcionam com o repositório **público**.
+
+## Campos dos hexágonos (H3 resolução 9, ~175 m de lado)
+
+| campo | significado |
+|---|---|
+| total, roubos, furtos | boletins no período |
+| media_mensal | total / 12 |
+| pct_roubo, pct_noite | % de roubos e % à noite/madrugada |
+| pct_mesmo_ponto | % dos boletins do hexágono numa mesma coordenada (alto = endereço genérico, ex. estação ou delegacia) |
+| percentil | posição do hexágono entre todos (0 a 100) |
+| inicio, fim | janela de 12 meses |
+
+## Como funciona
+
+O GitHub Actions (`.github/workflows/atualizar.yml`) roda no dia 10 de cada mês: baixa as planilhas do ano
+atual e do anterior, filtra roubo e furto na capital, remove linhas repetidas do mesmo boletim
+(cada linha da SSP é um objeto), descarta coordenadas inválidas e grava os arquivos em `data/`.
+Também pode ser rodado à mão em Actions > Atualizar camada SSP > Run workflow.
+
+Cuidados: são só ocorrências registradas (há subnotificação), e o endereço é digitado no BO.
+Fonte: Secretaria da Segurança Pública do Estado de São Paulo. A SSP informa que a base não é estatística oficial.

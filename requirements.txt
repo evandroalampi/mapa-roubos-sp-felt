@@ -1,0 +1,4 @@
+pandas>=2.2
+python-calamine>=0.2
+requests
+h3>=4
