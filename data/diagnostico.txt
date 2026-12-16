@@ -12,7 +12,7 @@ janela de 12 meses: 2025-11-01 a 2026-10-31 -> 149042 boletins
 com coordenada válida: 134853 de 149042 (90.5%)
 DESCR_PERIODO: {'': 81132, 'A NOITE': 16118, 'A TARDE': 15373, 'PELA MANHÃ': 12887, 'DE MADRUGADA': 8960, 'EM HORA INCERTA': 383}
 amostra de horas: ['09:20:00', '11:30:00', '', '', '']
-boletins com hora: 81132 | faixa: {'Noite': 32160, 'Tarde': 22044, 'Manhã': 16385, 'Madrugada': 10543}
+boletins com hora: 81132 | faixa: {'Noite': 48278, 'Tarde': 37417, 'Manhã': 29272, 'Madrugada': 19503, '': 383}
 coordenadas com 20+ boletins: 518 (somam 23507 boletins)
 {"fonte": "SSP-SP, Celulares subtraídos (Portal de Estatísticas)", "gerado_em": "2026-12-16", "inicio": "2025-11-01", "fim": "2026-10-31", "boletins": 134853, "roubos": 48844, "furtos": 86009, "hexagonos": 8331, "resolucao_h3": 9}
 top 5 hexágonos: {'89a8100c333ffff': {'total': 1248, 'roubos': 97, 'furtos': 1151, 'max_mesmo_ponto': 715}, '89a8100cc6bffff': {'total': 967, 'roubos': 94, 'furtos': 873, 'max_mesmo_ponto': 455}, '89a8100e80fffff': {'total': 944, 'roubos': 196, 'furtos': 748, 'max_mesmo_ponto': 165}, '89a8100c17bffff': {'total': 662, 'roubos': 157, 'furtos': 505, 'max_mesmo_ponto': 198}, '89a8100c173ffff': {'total': 640, 'roubos': 208, 'furtos': 432, 'max_mesmo_ponto': 139}}
