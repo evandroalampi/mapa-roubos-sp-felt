@@ -60,13 +60,11 @@ cond = df.DESCR_CONDUTA.fillna("").astype(str).str.strip().str.upper()
 df["crime"] = nat.str.split().str[0].str.lower()          # roubo / furto
 tipo = pd.Series("outros", index=df.index)
 tipo[cond.isin(["TRANSEUNTE", "PESSOA", "SAIDINHA DE BANCO"])] = "transeunte"
-tipo[cond.isin(["RESIDÊNCIA", "CONDOMÍNIO RESIDÊNCIAL", "CONDOMÍNIO RESIDENCIAL"])] = "residencia"
 tipo[cond.isin(["ESTABELECIMENTO COMERCIAL", "INTERIOR ESTABELECIMENTO", "ESTABELECIMENTO-OUTROS",
                 "CONDOMÍNIO COMERCIAL", "ESTABELECIMENTO ENSINO", "JOALHERIA", "CAIXA ELETRÔNICO",
                 "ESTABELECIMENTO BANCÁRIO (ROUBO/FURTO A BANCO)"])] = "estabelecimento"
 tipo[cond.isin(["INTERIOR TRANSPORTE COLETIVO", "COLETIVO"])] = "transporte_coletivo"
 tipo[cond.isin(["INTERIOR DE VEÍCULO", "APLICATIVO DE MOBILIDADE URBANA"])] = "interior_veiculo"
-tipo[cond.isin(["FIOS E CABOS", "DERIVAÇÃO CLANDESTINA"])] = "fios_cabos"
 tipo[nat.str.contains("VEÍCULO")] = "veiculo"
 tipo[nat.str.contains("CARGA")] = "carga"
 df["tipo"] = tipo

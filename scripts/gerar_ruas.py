@@ -64,8 +64,8 @@ print("trechos:", len(tr))
 p = pd.read_csv(pontos_csv)
 if "crime" not in p.columns:            # base de celulares: a coluna "tipo" é roubo/furto
     p = p.rename(columns={"tipo": "crime"})
-TIPOS = [t for t in ["transeunte", "veiculo", "interior_veiculo", "estabelecimento", "residencia",
-                     "transporte_coletivo", "carga", "fios_cabos", "outros"] if "tipo" in p and (p.tipo == t).any()]
+TIPOS = [t for t in ["transeunte", "veiculo", "interior_veiculo", "estabelecimento",
+                     "transporte_coletivo", "carga", "outros"] if "tipo" in p and (p.tipo == t).any()]
 p = gpd.GeoDataFrame(p, geometry=gpd.points_from_xy(p.lon, p.lat), crs=4326).to_crs(CRS_M)
 j = gpd.sjoin_nearest(p, tr[["geometry"]], how="inner", max_distance=RAIO, distance_col="dist")
 j = j[~j.index.duplicated()]            # empate: um boletim conta uma vez
@@ -119,24 +119,24 @@ tr["percentil"] = (tr.casos_100m.rank(pct=True) * 100).round(1)
 LIM = [0, 1, 2, 5, 12, float("inf")] if not TIPOS else [0, 2, 5, 12, 30, float("inf")]
 tr["intensidade"] = pd.cut(tr.casos_100m, LIM,
                            labels=["1 Muito baixa", "2 Baixa", "3 Média", "4 Alta", "5 Muito alta"]).astype(str)
-# intensidade por tipo: casos por 100 m do tipo, em faixas pelos percentis dos trechos que têm aquele tipo
-ROT = ["1 Muito baixa", "2 Baixa", "3 Média", "4 Alta", "5 Muito alta"]
+# intensidade por tipo (número de 0 a 5): casos do tipo por 100 m em 12 meses
+# 0 = sem registro, 1 = até 1, 2 = até 2, 3 = até 4, 4 = até 8, 5 = acima de 8
 for c in extra:
     t = c[2:]
-    d = tr[c] / tr.comp_m.clip(lower=PEDACO) * 100
-    pos = d[d > 0]
-    if len(pos) < 20:
+    if t not in ("transeunte", "veiculo", "celular", "estabelecimento", "interior_veiculo", "transporte_coletivo"):
         continue
-    q = pos.quantile([0.4, 0.7, 0.9, 0.97]).tolist()
-    br = sorted(set([0] + q + [float("inf")]))
-    tr[f"int_{t}"] = pd.cut(d, br, labels=ROT[-(len(br) - 1):], include_lowest=False).astype(object).where(d > 0, "0 Sem registro")
-    print(f"{t}: limites casos/100m {[round(x, 2) for x in q]}")
+    d = tr[c] / tr.comp_m.clip(lower=PEDACO) * 100
+    tr[f"int_{t}"] = pd.cut(d, [-1, 0, 1, 2, 4, 8, float("inf")], labels=[0, 1, 2, 3, 4, 5]).astype(int)
+    print(f"int_{t}:", tr[f"int_{t}"].value_counts().sort_index().to_dict())
 tr["tipo_via"] = tr["class"].map(NOMES_CLASSE)
 tr = tr.drop(columns=["class", "noite", "max_ponto"]).to_crs(4326)
 tr["geometry"] = shapely.set_precision(tr.geometry, 0.00001)
 mf = pontos_csv.with_name("metadata_total.json" if TIPOS else "metadata.json")
 meta = json.loads(mf.read_text()) if mf.exists() else {}
-tr["inicio"], tr["fim"] = meta.get("inicio", ""), meta.get("fim", "")
+if not TIPOS:
+    tr["inicio"], tr["fim"] = meta.get("inicio", ""), meta.get("fim", "")
+else:
+    tr = tr.drop(columns=["percentil", "casos_por_milhao_pedestres"], errors="ignore")
 tr = tr.sort_values("casos_100m")
 saida.write_text(tr.to_json(drop_id=True, ensure_ascii=False))
 print("trechos com registro:", len(tr), "| arquivo:", round(saida.stat().st_size / 1e6, 1), "MB")

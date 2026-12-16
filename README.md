@@ -11,6 +11,9 @@ com os últimos 12 meses disponíveis na cidade de São Paulo.
 
 - Ruas coloridas por intensidade: `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/ruas_celulares_sp.geojson`
 
+- **Todos os roubos e furtos** (ruas, intensidade total e por tipo): `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/ruas_roubos_furtos_sp.geojson`
+- Todos os roubos e furtos (pontos): `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/ocorrencias_roubos_furtos_sp_12m.csv`
+
 As URLs só funcionam com o repositório **público**.
 
 ## Campos dos hexágonos (H3 resolução 9, ~175 m de lado)
@@ -46,6 +49,26 @@ Pedestres por zona = viagens a pé + viagens de metrô, trem e ônibus (a caminh
 + 20% das viagens de carro e táxi, da Pesquisa Origem e Destino 2023 do Metrô (tabelas por zona do pacote `odsp`),
 em `ref/od2023_pedestres_zonas.geojson`. Para não exagerar trechos com poucos casos, a taxa é puxada para a média
 da cidade (2 casos "emprestados").
+
+## Base total de roubos e furtos
+
+Fonte: planilha geral da SSP (`SPDadosCriminais_AAAA.xlsx`), naturezas ROUBO e FURTO (outros, veículo, carga) na capital,
+nos últimos 12 meses completos. O tipo vem do campo de conduta da SSP:
+
+| tipo | o que entra |
+|---|---|
+| transeunte | roubo/furto a pessoa na rua (conduta Transeunte, Pessoa, Saidinha de banco) |
+| veiculo | roubo e furto de veículo |
+| interior_veiculo | objetos de dentro do veículo e motoristas de aplicativo |
+| estabelecimento | comércio, bancos, escolas, condomínios comerciais |
+| transporte_coletivo | dentro de ônibus, trem e metrô |
+| carga | roubo e furto de carga |
+| outros | conduta "Outros" ou em branco (a maior parte dos furtos) |
+| celular | ocorrências cujo BO também está na base de celulares subtraídos (pode somar com os tipos acima) |
+
+Campos extras das ruas: `n_<tipo>` (casos do tipo no trecho) e `int_<tipo>` (0 a 5: 0 sem registro, 1 até 1,
+2 até 2, 3 até 4, 4 até 8, 5 acima de 8 casos por 100 m) para transeunte, veiculo, celular, estabelecimento,
+interior_veiculo e transporte_coletivo. A `intensidade` total usa faixas de 2, 5, 12 e 30 casos por 100 m.
 
 ## Como funciona
 
