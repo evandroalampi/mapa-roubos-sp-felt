@@ -7,15 +7,13 @@
   "roubos": 86006,
   "furtos": 240588,
   "por_tipo": {
-    "outros": 246929,
+    "outros": 249224,
     "veiculo": 39835,
     "transeunte": 21388,
     "estabelecimento": 6163,
     "interior_veiculo": 5862,
     "transporte_coletivo": 2759,
-    "fios_cabos": 1918,
-    "carga": 1363,
-    "residencia": 377
+    "carga": 1363
   },
   "com_celular": 134808
 }
