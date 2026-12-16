@@ -72,6 +72,8 @@ rub = pega(df, "RUBRICA").astype(str).str.upper()
 log("RUBRICA:", rub.value_counts().head(8).to_dict())
 df["tipo"] = rub.map(lambda x: "roubo" if "ROUBO" in x else ("furto" if "FURTO" in x else None))
 df = df[df.tipo.notna()]
+Path("raw").mkdir(exist_ok=True)
+df[[c for c in ("ANO_BO", "NUM_BO", "NOME_DELEGACIA") if c in df.columns]].drop_duplicates().to_csv("raw/bos_celular.csv", index=False)
 
 chave = [c for c in ("ANO_BO", "NUM_BO", "NOME_DELEGACIA") if c in df.columns]
 antes = len(df); df = df.drop_duplicates(subset=chave or None)

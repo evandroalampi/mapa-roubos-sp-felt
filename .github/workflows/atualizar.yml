@@ -11,7 +11,7 @@ permissions:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,17 +21,26 @@ jobs:
       - name: Baixar planilhas da SSP
         run: |
           mkdir -p raw
+          B=https://www.ssp.sp.gov.br/assets/estatistica/transparencia
+          baixa() { curl -sS -A "Mozilla/5.0" --retry 8 --retry-all-errors --retry-delay 20 -m 1500 -o "$2" "$1" \
+                      -w "$2: %{http_code} %{size_download} bytes\n" || echo "$2: falhou"
+                    [ "$(head -c2 "$2" 2>/dev/null)" = "PK" ] || rm -f "$2"; }
           for ano in $(( $(date +%Y) - 1 )) $(date +%Y); do
-            curl -sS -A "Mozilla/5.0" --retry 8 --retry-all-errors --retry-delay 20 -m 900 -o raw/$ano.xlsx \
-              "https://www.ssp.sp.gov.br/assets/estatistica/transparencia/baseDados/celularesSub/CelularesSubtraidos_$ano.xlsx" \
-              -w "$ano: %{http_code} %{size_download} bytes\n" || echo "$ano: falhou"
+            baixa "$B/baseDados/celularesSub/CelularesSubtraidos_$ano.xlsx" raw/$ano.xlsx
+            baixa "$B/spDados/SPDadosCriminais_$ano.xlsx" raw/SPDadosCriminais_$ano.xlsx
           done
+          ls -la raw
       - run: |
           mkdir -p data
           python scripts/gerar_camada.py data 2>&1 | tee data/ultima_execucao.log
           exit ${PIPESTATUS[0]}
-      - name: Gerar camada de ruas
+      - name: Gerar camada de ruas (celulares)
         run: python scripts/gerar_ruas.py data/ocorrencias_celulares_sp_12m.csv data/ruas_celulares_sp.geojson 2>&1 | tee -a data/ultima_execucao.log; exit ${PIPESTATUS[0]}
+      - name: Gerar base total de roubos e furtos
+        continue-on-error: true
+        run: |
+          python scripts/gerar_total.py data 2>&1 | tee data/ultima_execucao_total.log; [ ${PIPESTATUS[0]} = 0 ] || exit 1
+          python scripts/gerar_ruas.py data/ocorrencias_roubos_furtos_sp_12m.csv data/ruas_roubos_furtos_sp.geojson 2>&1 | tee -a data/ultima_execucao_total.log; exit ${PIPESTATUS[0]}
       - name: Publicar dados
         if: always()
         run: |

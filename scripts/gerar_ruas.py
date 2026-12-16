@@ -62,18 +62,29 @@ tr["comp_m"] = tr.length.round(0)
 print("trechos:", len(tr))
 
 p = pd.read_csv(pontos_csv)
+if "crime" not in p.columns:            # base de celulares: a coluna "tipo" é roubo/furto
+    p = p.rename(columns={"tipo": "crime"})
+TIPOS = [t for t in ["transeunte", "veiculo", "interior_veiculo", "estabelecimento", "residencia",
+                     "transporte_coletivo", "carga", "fios_cabos", "outros"] if "tipo" in p and (p.tipo == t).any()]
 p = gpd.GeoDataFrame(p, geometry=gpd.points_from_xy(p.lon, p.lat), crs=4326).to_crs(CRS_M)
 j = gpd.sjoin_nearest(p, tr[["geometry"]], how="inner", max_distance=RAIO, distance_col="dist")
 j = j[~j.index.duplicated()]            # empate: um boletim conta uma vez
 print(f"boletins associados a uma rua: {len(j)} de {len(p)} ({100*len(j)/len(p):.1f}%)")
 
 j["_pt"] = j.lat.round(5).astype(str) + "," + j.lon.round(5).astype(str)
-g = j.groupby("index_right").agg(casos=("tipo", "size"),
-                                  roubos=("tipo", lambda s: int((s == "roubo").sum())),
+for t in TIPOS:
+    j[f"n_{t}"] = (j.tipo == t).astype(int)
+extra = {f"n_{t}": (f"n_{t}", "sum") for t in TIPOS}
+if "celular" in j:
+    extra["n_celular"] = ("celular", "sum")
+g = j.groupby("index_right").agg(casos=("crime", "size"),
+                                  roubos=("crime", lambda s: int((s == "roubo").sum())),
+                                  **extra,
                                   noite=("faixa", lambda s: int(s.isin(["Noite", "Madrugada"]).sum())))
 g["max_ponto"] = j.groupby(["index_right", "_pt"]).size().groupby(level=0).max()
 tr = tr.join(g)
-tr[["casos", "roubos", "noite", "max_ponto"]] = tr[["casos", "roubos", "noite", "max_ponto"]].fillna(0).astype(int)
+cnt = ["casos", "roubos", "noite", "max_ponto"] + list(extra)
+tr[cnt] = tr[cnt].fillna(0).astype(int)
 # ---- exposição de pedestres (Pesquisa OD 2023, por zona) ----
 # pedestres/dia da zona = viagens a pé + viagens de metrô, trem e ônibus (a pé até a estação/ponto)
 # + parte das de carro e fretado; distribuídos igualmente pelos metros de rua da zona.
@@ -105,12 +116,26 @@ tr["pct_noite"] = (100 * tr.noite / tr.casos).round(0)
 tr["pct_mesmo_ponto"] = (100 * tr.max_ponto / tr.casos).round(0)
 tr["percentil"] = (tr.casos_100m.rank(pct=True) * 100).round(1)
 # faixas fixas (casos por 100 m em 12 meses), estáveis de um mês para outro
-tr["intensidade"] = pd.cut(tr.casos_100m, [0, 1, 2, 5, 12, float("inf")],
+LIM = [0, 1, 2, 5, 12, float("inf")] if not TIPOS else [0, 2, 5, 12, 30, float("inf")]
+tr["intensidade"] = pd.cut(tr.casos_100m, LIM,
                            labels=["1 Muito baixa", "2 Baixa", "3 Média", "4 Alta", "5 Muito alta"]).astype(str)
+# intensidade por tipo: casos por 100 m do tipo, em faixas pelos percentis dos trechos que têm aquele tipo
+ROT = ["1 Muito baixa", "2 Baixa", "3 Média", "4 Alta", "5 Muito alta"]
+for c in extra:
+    t = c[2:]
+    d = tr[c] / tr.comp_m.clip(lower=PEDACO) * 100
+    pos = d[d > 0]
+    if len(pos) < 20:
+        continue
+    q = pos.quantile([0.4, 0.7, 0.9, 0.97]).tolist()
+    br = sorted(set([0] + q + [float("inf")]))
+    tr[f"int_{t}"] = pd.cut(d, br, labels=ROT[-(len(br) - 1):], include_lowest=False).astype(object).where(d > 0, "0 Sem registro")
+    print(f"{t}: limites casos/100m {[round(x, 2) for x in q]}")
 tr["tipo_via"] = tr["class"].map(NOMES_CLASSE)
 tr = tr.drop(columns=["class", "noite", "max_ponto"]).to_crs(4326)
 tr["geometry"] = shapely.set_precision(tr.geometry, 0.00001)
-meta = json.loads(Path(pontos_csv).with_name("metadata.json").read_text()) if pontos_csv.with_name("metadata.json").exists() else {}
+mf = pontos_csv.with_name("metadata_total.json" if TIPOS else "metadata.json")
+meta = json.loads(mf.read_text()) if mf.exists() else {}
 tr["inicio"], tr["fim"] = meta.get("inicio", ""), meta.get("fim", "")
 tr = tr.sort_values("casos_100m")
 saida.write_text(tr.to_json(drop_id=True, ensure_ascii=False))
