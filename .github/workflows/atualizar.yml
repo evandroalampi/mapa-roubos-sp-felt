@@ -18,7 +18,18 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python scripts/gerar_camada.py data
+      - name: Baixar planilhas da SSP
+        run: |
+          mkdir -p raw
+          for ano in $(( $(date +%Y) - 1 )) $(date +%Y); do
+            curl -sS -A "Mozilla/5.0" --retry 8 --retry-all-errors --retry-delay 20 -m 900 -o raw/$ano.xlsx \
+              "https://www.ssp.sp.gov.br/assets/estatistica/transparencia/baseDados/celularesSub/CelularesSubtraidos_$ano.xlsx" \
+              -w "$ano: %{http_code} %{size_download} bytes\n" || echo "$ano: falhou"
+          done
+      - run: |
+          mkdir -p data
+          python scripts/gerar_camada.py data 2>&1 | tee data/ultima_execucao.log
+          exit ${PIPESTATUS[0]}
       - name: Publicar dados
         if: always()
         run: |

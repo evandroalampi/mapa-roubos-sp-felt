@@ -20,12 +20,20 @@ def log(*a):
     s = " ".join(str(x) for x in a); print(s, flush=True); diag.append(s)
 
 def baixar(ano):
-    url = BASE.format(ano=ano)
-    r = requests.get(url, timeout=900, headers={"User-Agent": "Mozilla/5.0"})
-    if r.status_code != 200:
-        log(f"{ano}: HTTP {r.status_code}, ignorado"); return None
-    log(f"{ano}: {len(r.content)/1e6:.1f} MB baixados")
-    xl = pd.ExcelFile(io.BytesIO(r.content), engine="calamine")
+    """Lê a planilha baixada pelo workflow (raw/ANO.xlsx); se não existir, tenta baixar."""
+    f = Path("raw") / f"{ano}.xlsx"
+    if f.exists() and f.stat().st_size > 1_000_000:
+        conteudo = f.read_bytes()
+    else:
+        try:
+            r = requests.get(BASE.format(ano=ano), timeout=(30, 120), headers={"User-Agent": "Mozilla/5.0"})
+        except requests.RequestException as e:
+            log(f"{ano}: falha no download ({e.__class__.__name__}), ignorado"); return None
+        if r.status_code != 200:
+            log(f"{ano}: HTTP {r.status_code}, ignorado"); return None
+        conteudo = r.content
+    log(f"{ano}: {len(conteudo)/1e6:.1f} MB")
+    xl = pd.ExcelFile(io.BytesIO(conteudo), engine="calamine")
     log(f"{ano}: abas {xl.sheet_names}")
     df = pd.concat([xl.parse(s, dtype=str) for s in xl.sheet_names], ignore_index=True)
     df.columns = [str(c).strip().upper() for c in df.columns]
@@ -49,6 +57,8 @@ def data(s):
 
 hoje = dt.date.today()
 partes = [x for x in (baixar(a) for a in (hoje.year - 1, hoje.year)) if x is not None]
+if not partes:
+    sys.exit("nenhuma planilha disponível")
 df = pd.concat(partes, ignore_index=True)
 
 mun = pega(df, "NOME_MUNICIPIO", "CIDADE", "MUNICIPIO").astype(str).str.upper().str.strip()
