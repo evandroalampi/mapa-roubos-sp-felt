@@ -30,6 +30,8 @@ jobs:
           mkdir -p data
           python scripts/gerar_camada.py data 2>&1 | tee data/ultima_execucao.log
           exit ${PIPESTATUS[0]}
+      - name: Gerar camada de ruas
+        run: python scripts/gerar_ruas.py data/ocorrencias_celulares_sp_12m.csv data/ruas_celulares_sp.geojson 2>&1 | tee -a data/ultima_execucao.log; exit ${PIPESTATUS[0]}
       - name: Publicar dados
         if: always()
         run: |

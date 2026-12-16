@@ -9,6 +9,8 @@ com os últimos 12 meses disponíveis na cidade de São Paulo.
 - Pontos (um por boletim, para mapa de calor): `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/ocorrencias_celulares_sp_12m.csv`
   (colunas: lat, lon, tipo, data, hora, faixa, bairro, local)
 
+- Ruas coloridas por intensidade: `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/ruas_celulares_sp.geojson`
+
 As URLs só funcionam com o repositório **público**.
 
 ## Campos dos hexágonos (H3 resolução 9, ~175 m de lado)
@@ -21,6 +23,19 @@ As URLs só funcionam com o repositório **público**.
 | pct_mesmo_ponto | % dos boletins do hexágono numa mesma coordenada (alto = endereço genérico, ex. estação ou delegacia) |
 | percentil | posição do hexágono entre todos (0 a 100) |
 | inicio, fim | janela de 12 meses |
+
+## Campos das ruas (trechos de ~100 m)
+
+Ruas do Overture Maps (derivadas do OpenStreetMap). Cada boletim vai para o trecho mais próximo, até 50 m.
+Só entram trechos com pelo menos um registro.
+
+| campo | significado |
+|---|---|
+| nome, tipo_via, comp_m | nome da rua, tipo (Local, Coletora, Arterial, Via expressa, Calçadão) e comprimento |
+| casos, roubos | boletins no trecho em 12 meses |
+| casos_100m | casos por 100 m de rua (trechos menores que 100 m contam como 100 m) |
+| intensidade | 1 Muito baixa (até 1), 2 Baixa (até 2), 3 Média (até 5), 4 Alta (até 12), 5 Muito alta (acima de 12 casos por 100 m) |
+| pct_roubo, pct_noite, pct_mesmo_ponto, percentil | como nos hexágonos |
 
 ## Como funciona
 

@@ -1,0 +1,95 @@
+"""
+Camada de ruas por intensidade de roubos e furtos de celular (cidade de São Paulo).
+
+Entrada: data/ocorrencias_celulares_sp_12m.csv (gerado por gerar_camada.py).
+Ruas: Overture Maps (segmentos viários derivados do OpenStreetMap), baixados do S3 público.
+Cada boletim vai para o trecho de rua mais próximo, até 50 m. Trechos longos são
+cortados em pedaços de ~100 m. A intensidade é casos por 100 m de rua em 12 meses.
+
+Saída: data/ruas_celulares_sp.geojson
+"""
+import json, sys
+from pathlib import Path
+import numpy as np, pandas as pd, geopandas as gpd, shapely
+from shapely.ops import substring
+import pyarrow.dataset as ds, pyarrow.fs as pfs
+
+OVERTURE = "2026-11-18.0"
+RAIO = 50          # metros entre o boletim e a rua
+PEDACO = 100       # tamanho alvo dos trechos (m)
+CRS_M = 31983      # SIRGAS 2000 / UTM 23S
+CLASSES = ["motorway", "trunk", "primary", "secondary", "tertiary", "residential",
+           "living_street", "unclassified", "pedestrian"]
+NOMES_CLASSE = {"motorway": "Via expressa", "trunk": "Via expressa", "primary": "Arterial",
+                "secondary": "Arterial", "tertiary": "Coletora", "residential": "Local",
+                "living_street": "Local", "unclassified": "Local", "pedestrian": "Calçadão"}
+pontos_csv = Path(sys.argv[1] if len(sys.argv) > 1 else "data/ocorrencias_celulares_sp_12m.csv")
+saida = Path(sys.argv[2] if len(sys.argv) > 2 else "data/ruas_celulares_sp.geojson")
+
+fs = pfs.S3FileSystem(anonymous=True, region="us-west-2")
+base = f"overturemaps-us-west-2/release/{OVERTURE}"
+b = lambda f: ds.field("bbox", f)
+caixa = (b("xmin") > -46.83) & (b("xmax") < -46.36) & (b("ymin") > -24.01) & (b("ymax") < -23.35)
+
+def ler(caminho, filtro, cols):
+    t = ds.dataset(f"{base}/{caminho}", filesystem=fs, format="parquet").to_table(columns=cols, filter=filtro).to_pandas()
+    return gpd.GeoDataFrame(t.drop(columns="geometry"), geometry=shapely.from_wkb(t.geometry), crs=4326)
+
+lim = ler("theme=divisions/type=division_area",
+          caixa & (ds.field("country") == "BR") & (ds.field("subtype") == "locality"), ["names", "geometry"])
+lim = lim[lim.names.map(lambda n: n["primary"]) == "São Paulo"].to_crs(CRS_M)
+cidade = lim.geometry.union_all()
+print("limite da cidade:", round(cidade.area / 1e6), "km²")
+
+seg = ler("theme=transportation/type=segment",
+          caixa & (ds.field("subtype") == "road") & ds.field("class").isin(CLASSES), ["id", "names", "class", "geometry"])
+seg["nome"] = seg.names.map(lambda n: (n or {}).get("primary") or "")
+seg = seg.drop(columns="names").to_crs(CRS_M)
+seg = seg[seg.intersects(cidade)]
+print("segmentos na cidade:", len(seg))
+
+# corta em pedaços de ~100 m
+linhas, idx = [], []
+for i, g in zip(seg.index, seg.geometry):
+    L = g.length
+    n = max(1, int(round(L / PEDACO)))
+    if n == 1:
+        linhas.append(g); idx.append(i); continue
+    for k in range(n):
+        linhas.append(substring(g, L * k / n, L * (k + 1) / n)); idx.append(i)
+tr = gpd.GeoDataFrame(seg.loc[idx, ["nome", "class"]].reset_index(drop=True), geometry=linhas, crs=CRS_M)
+tr["comp_m"] = tr.length.round(0)
+print("trechos:", len(tr))
+
+p = pd.read_csv(pontos_csv)
+p = gpd.GeoDataFrame(p, geometry=gpd.points_from_xy(p.lon, p.lat), crs=4326).to_crs(CRS_M)
+j = gpd.sjoin_nearest(p, tr[["geometry"]], how="inner", max_distance=RAIO, distance_col="dist")
+j = j[~j.index.duplicated()]            # empate: um boletim conta uma vez
+print(f"boletins associados a uma rua: {len(j)} de {len(p)} ({100*len(j)/len(p):.1f}%)")
+
+j["_pt"] = j.lat.round(5).astype(str) + "," + j.lon.round(5).astype(str)
+g = j.groupby("index_right").agg(casos=("tipo", "size"),
+                                  roubos=("tipo", lambda s: int((s == "roubo").sum())),
+                                  noite=("faixa", lambda s: int(s.isin(["Noite", "Madrugada"]).sum())))
+g["max_ponto"] = j.groupby(["index_right", "_pt"]).size().groupby(level=0).max()
+tr = tr.join(g)
+tr[["casos", "roubos", "noite", "max_ponto"]] = tr[["casos", "roubos", "noite", "max_ponto"]].fillna(0).astype(int)
+tr = tr[tr.casos > 0].copy()            # a camada traz só trechos com registro (o resto fica no mapa base)
+tr["casos_100m"] = (tr.casos / tr.comp_m.clip(lower=PEDACO) * 100).round(2)
+tr["pct_roubo"] = (100 * tr.roubos / tr.casos).round(0)
+tr["pct_noite"] = (100 * tr.noite / tr.casos).round(0)
+tr["pct_mesmo_ponto"] = (100 * tr.max_ponto / tr.casos).round(0)
+tr["percentil"] = (tr.casos_100m.rank(pct=True) * 100).round(1)
+# faixas fixas (casos por 100 m em 12 meses), estáveis de um mês para outro
+tr["intensidade"] = pd.cut(tr.casos_100m, [0, 1, 2, 5, 12, float("inf")],
+                           labels=["1 Muito baixa", "2 Baixa", "3 Média", "4 Alta", "5 Muito alta"]).astype(str)
+tr["tipo_via"] = tr["class"].map(NOMES_CLASSE)
+tr = tr.drop(columns=["class", "noite", "max_ponto"]).to_crs(4326)
+tr["geometry"] = shapely.set_precision(tr.geometry, 0.00001)
+meta = json.loads(Path(pontos_csv).with_name("metadata.json").read_text()) if pontos_csv.with_name("metadata.json").exists() else {}
+tr["inicio"], tr["fim"] = meta.get("inicio", ""), meta.get("fim", "")
+tr = tr.sort_values("casos_100m")
+saida.write_text(tr.to_json(drop_id=True, ensure_ascii=False))
+print("trechos com registro:", len(tr), "| arquivo:", round(saida.stat().st_size / 1e6, 1), "MB")
+print(tr.intensidade.value_counts().sort_index().to_dict())
+print(tr.sort_values("casos_100m", ascending=False).head(8)[["nome", "casos", "comp_m", "casos_100m", "pct_mesmo_ponto"]].to_string())
