@@ -16,3 +16,18 @@ boletins com hora: 81132 | faixa: {'Noite': 48278, 'Tarde': 37417, 'Manhã': 292
 coordenadas com 20+ boletins: 518 (somam 23507 boletins)
 {"fonte": "SSP-SP, Celulares subtraídos (Portal de Estatísticas)", "gerado_em": "2026-12-16", "inicio": "2025-11-01", "fim": "2026-10-31", "boletins": 134853, "roubos": 48844, "furtos": 86009, "hexagonos": 8331, "resolucao_h3": 9}
 top 5 hexágonos: {'89a8100c333ffff': {'total': 1248, 'roubos': 97, 'furtos': 1151, 'max_mesmo_ponto': 715}, '89a8100cc6bffff': {'total': 967, 'roubos': 94, 'furtos': 873, 'max_mesmo_ponto': 455}, '89a8100e80fffff': {'total': 944, 'roubos': 196, 'furtos': 748, 'max_mesmo_ponto': 165}, '89a8100c17bffff': {'total': 662, 'roubos': 157, 'furtos': 505, 'max_mesmo_ponto': 198}, '89a8100c173ffff': {'total': 640, 'roubos': 208, 'furtos': 432, 'max_mesmo_ponto': 139}}
+limite da cidade: 1524 km²
+segmentos na cidade: 185168
+trechos: 235784
+boletins associados a uma rua: 130078 de 134853 (96.5%)
+trechos com registro: 43543 | arquivo: 20.4 MB
+{'1 Muito baixa': 25540, '2 Baixa': 7589, '3 Média': 6374, '4 Alta': 2714, '5 Muito alta': 1326}
+                               nome  casos  comp_m  casos_100m  pct_mesmo_ponto
+160382                 Praça da Luz    718   118.0      608.47            100.0
+83163      Avenida Mário de Andrade    470   112.0      419.64             97.0
+83180      Avenida Mário de Andrade    343    84.0      343.00             86.0
+62951                Rua Édson Dias    291   114.0      255.26             47.0
+56613   Praça Roberto Gomes Pedrosa    220    15.0      220.00            100.0
+168831                  Rua Catiguá    216    95.0      216.00             96.0
+155581             Avenida Paulista    224   110.0      203.64             96.0
+160387                     Rua Mauá    285   141.0      202.13             92.0
