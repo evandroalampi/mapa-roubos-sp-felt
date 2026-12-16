@@ -7,6 +7,7 @@ com os últimos 12 meses disponíveis na cidade de São Paulo.
 
 - Hexágonos (recomendado): `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/roubos_celulares_sp_h3r9.geojson`
 - Pontos (um por boletim, para mapa de calor): `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/ocorrencias_celulares_sp_12m.csv`
+  (colunas: lat, lon, tipo, data, hora, faixa, bairro, local)
 
 As URLs só funcionam com o repositório **público**.
 
@@ -16,7 +17,7 @@ As URLs só funcionam com o repositório **público**.
 |---|---|
 | total, roubos, furtos | boletins no período |
 | media_mensal | total / 12 |
-| pct_roubo, pct_noite | % de roubos e % à noite/madrugada |
+| pct_roubo, pct_noite | % de roubos e % entre 18h e 6h (pela hora do BO) |
 | pct_mesmo_ponto | % dos boletins do hexágono numa mesma coordenada (alto = endereço genérico, ex. estação ou delegacia) |
 | percentil | posição do hexágono entre todos (0 a 100) |
 | inicio, fim | janela de 12 meses |

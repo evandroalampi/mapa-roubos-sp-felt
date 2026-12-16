@@ -35,7 +35,8 @@ def baixar(ano):
     log(f"{ano}: {len(conteudo)/1e6:.1f} MB")
     xl = pd.ExcelFile(io.BytesIO(conteudo), engine="calamine")
     log(f"{ano}: abas {xl.sheet_names}")
-    df = pd.concat([xl.parse(s, dtype=str) for s in xl.sheet_names], ignore_index=True)
+    abas = [a for a in xl.sheet_names if a.upper().startswith("CELULAR")] or xl.sheet_names[-1:]
+    df = pd.concat([pd.read_excel(xl, sheet_name=a, dtype=str) for a in abas], ignore_index=True)
     df.columns = [str(c).strip().upper() for c in df.columns]
     log(f"{ano}: {len(df)} linhas; colunas: {', '.join(df.columns)}")
     return df
@@ -87,10 +88,22 @@ ok = df.lat.between(-24.1, -23.3) & df.lon.between(-46.9, -46.3) & ~((df.lat == 
 log(f"com coordenada válida: {ok.sum()} de {len(df)} ({100*ok.mean():.1f}%)")
 df = df[ok].copy()
 
-per = df["DESCR_PERIODO"].astype(str).str.upper() if "DESCR_PERIODO" in df.columns else pd.Series("", index=df.index)
+per = df["DESCR_PERIODO"].fillna("").astype(str).str.strip().str.upper() if "DESCR_PERIODO" in df.columns else pd.Series("", index=df.index)
+log("DESCR_PERIODO:", per.value_counts().head(6).to_dict())
+hora_col = next((c for c in ("HORA_OCORRENCIA", "HORA_OCORRENCIA_BO") if c in df.columns), None)
+hr = df[hora_col].fillna("").astype(str).str.strip() if hora_col else pd.Series("", index=df.index)
+log("amostra de horas:", hr.head(5).tolist())
+# aceita "14:30", "14:30:00" ou fração do dia vinda do Excel ("0.604166")
+frac = pd.to_numeric(hr, errors="coerce")
+hh = pd.to_numeric(hr.str.extract(r"^(\d{1,2}):")[0], errors="coerce")
+hh = hh.fillna((frac * 24).where(frac < 1))
+mm = pd.to_numeric(hr.str.extract(r"^\d{1,2}:(\d{2})")[0], errors="coerce").fillna(((frac * 1440) % 60).where(frac < 1))
+df["hora"] = [f"{int(h):02d}:{int(m):02d}" if pd.notna(h) else "" for h, m in zip(hh, mm.fillna(0))]
+df["faixa"] = pd.cut(hh, [-1, 5, 11, 17, 23], labels=["Madrugada", "Manhã", "Tarde", "Noite"]).astype(str).replace("nan", "")
 df["periodo"] = per.str.title()
-df["noite"] = per.str.contains("NOITE|MADRUGADA")
-df["hora"] = df["HORA_OCORRENCIA_BO"].astype(str).str[:5] if "HORA_OCORRENCIA_BO" in df.columns else ""
+df["noite"] = hh.ge(18) | hh.lt(6) if hh.notna().any() else per.str.contains("NOITE|MADRUGADA")
+log("boletins com hora:", int(hh.notna().sum()), "| faixa:", df.faixa.value_counts().to_dict())
+df["bairro"] = df["BAIRRO"].fillna("").astype(str).str.title() if "BAIRRO" in df.columns else ""
 df["local"] = df["DESCR_SUBTIPOLOCAL"].astype(str).str.title() if "DESCR_SUBTIPOLOCAL" in df.columns else ""
 df["h3"] = [h3.latlng_to_cell(a, b, RES) for a, b in zip(df.lat, df.lon)]
 
@@ -118,7 +131,7 @@ for h, r in g.iterrows():
             "percentil": float(r.rank_pct), "inicio": str(ini.date()), "fim": str(fim.date())}})
 (OUT / "roubos_celulares_sp_h3r9.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}, separators=(",", ":")))
 
-cols = ["lat", "lon", "tipo", "data", "hora", "periodo", "local"]
+cols = ["lat", "lon", "tipo", "data", "hora", "faixa", "bairro", "local"]
 df.assign(data=df.data.dt.date)[cols].to_csv(OUT / "ocorrencias_celulares_sp_12m.csv", index=False)
 
 meta = {"fonte": "SSP-SP, Celulares subtraídos (Portal de Estatísticas)", "gerado_em": str(hoje),
