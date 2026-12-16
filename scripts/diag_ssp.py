@@ -9,7 +9,10 @@ for f in sorted(Path("raw").glob("*.xlsx")):
         out.append(f"### {a}: {len(df)} linhas; colunas: {list(df.columns)}")
         for c in ("NATUREZA_APURADA","RUBRICA","DESCR_CONDUTA","NOME_MUNICIPIO","DESCR_TIPOLOCAL","DESCR_PERIODO"):
             if c in df.columns: out.append(f"{c}: {df[c].value_counts().head(25).to_dict()}")
-        sp=df[df.get("NOME_MUNICIPIO",pd.Series(dtype=str)).astype(str).str.upper().str.strip()=="S.PAULO"]
+        sp=df[df["NOME_MUNICIPIO"].astype(str).str.upper().str.strip()=="S.PAULO"] if "NOME_MUNICIPIO" in df else df.iloc[:0]
+        out.append(f"capital: {len(sp)} linhas")
+        for c in ("RUBRICA","DESCR_CONDUTA","DESCR_TIPOLOCAL"):
+            if c in sp.columns: out.append(f"capital {c}: {sp[c].value_counts().head(30).to_dict()}")
         if "NATUREZA_APURADA" in sp: out.append(f"capital NATUREZA: {sp.NATUREZA_APURADA.value_counts().head(30).to_dict()}")
         for c in ("LATITUDE","DATA_OCORRENCIA_BO","DATA_OCORRENCIA","HORA_OCORRENCIA","HORA_OCORRENCIA_BO","MES_ESTATISTICA"):
             if c in df.columns: out.append(f"{c} amostra: {df[c].dropna().head(3).tolist()} | nulos {df[c].isna().mean():.2f}")
