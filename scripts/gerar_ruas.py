@@ -74,7 +74,31 @@ g = j.groupby("index_right").agg(casos=("tipo", "size"),
 g["max_ponto"] = j.groupby(["index_right", "_pt"]).size().groupby(level=0).max()
 tr = tr.join(g)
 tr[["casos", "roubos", "noite", "max_ponto"]] = tr[["casos", "roubos", "noite", "max_ponto"]].fillna(0).astype(int)
+# ---- exposição de pedestres (Pesquisa OD 2023, por zona) ----
+# pedestres/dia da zona = viagens a pé + viagens de metrô, trem e ônibus (a pé até a estação/ponto)
+# + parte das de carro e fretado; distribuídos igualmente pelos metros de rua da zona.
+zonas_f = Path(__file__).resolve().parent.parent / "ref" / "od2023_pedestres_zonas.geojson"
+if zonas_f.exists():
+    zonas = gpd.read_file(zonas_f).to_crs(CRS_M)[["code_zone", "pedestres_dia", "geometry"]]
+    cen = tr[["geometry"]].copy(); cen["geometry"] = tr.geometry.interpolate(0.5, normalized=True)
+    tr["zona_od"] = gpd.sjoin(cen, zonas, how="left", predicate="within")["code_zone"].groupby(level=0).first()
+    comp_zona = tr.groupby("zona_od").comp_m.sum()
+    zonas = zonas.set_index("code_zone")
+    ped_m = (zonas.pedestres_dia / comp_zona).rename("ped_m")          # pedestres por metro de rua por dia
+    tr = tr.join(ped_m, on="zona_od")
+    tr["ped_m"] = tr.ped_m.fillna(tr.ped_m.median())
+    tr["pedestres_dia"] = (tr.ped_m * tr.comp_m.clip(lower=PEDACO)).round(0)
+    expo = tr.pedestres_dia * 365                                    # passagens de pedestres por ano
+    taxa_cidade = tr.casos.fillna(0).sum() / expo.sum()
+    A = 2.0                                                          # suavização (casos "emprestados" da média)
+    tr["risco_indice"] = (((tr.casos.fillna(0) + A) / (expo + A / taxa_cidade)) / taxa_cidade).round(2)
+    tr["casos_por_milhao_pedestres"] = (1e6 * tr.casos.fillna(0) / expo).round(1)
+    print(f"taxa média: {1e6*taxa_cidade:.2f} casos por milhão de passagens de pedestres")
 tr = tr[tr.casos > 0].copy()            # a camada traz só trechos com registro (o resto fica no mapa base)
+if "risco_indice" in tr:
+    tr["risco"] = pd.cut(tr.risco_indice, [0, 0.75, 1.5, 3, 6, float("inf")],
+                         labels=["1 Muito baixo", "2 Baixo", "3 Médio", "4 Alto", "5 Muito alto"]).astype(str)
+    tr = tr.drop(columns=["ped_m", "zona_od"])
 tr["casos_100m"] = (tr.casos / tr.comp_m.clip(lower=PEDACO) * 100).round(2)
 tr["pct_roubo"] = (100 * tr.roubos / tr.casos).round(0)
 tr["pct_noite"] = (100 * tr.noite / tr.casos).round(0)
@@ -92,4 +116,7 @@ tr = tr.sort_values("casos_100m")
 saida.write_text(tr.to_json(drop_id=True, ensure_ascii=False))
 print("trechos com registro:", len(tr), "| arquivo:", round(saida.stat().st_size / 1e6, 1), "MB")
 print(tr.intensidade.value_counts().sort_index().to_dict())
+if "risco" in tr:
+    print(tr.risco.value_counts().sort_index().to_dict())
+    print(tr.sort_values("risco_indice", ascending=False).head(8)[["nome", "casos", "pedestres_dia", "risco_indice"]].to_string())
 print(tr.sort_values("casos_100m", ascending=False).head(8)[["nome", "casos", "comp_m", "casos_100m", "pct_mesmo_ponto"]].to_string())

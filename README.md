@@ -36,6 +36,16 @@ Só entram trechos com pelo menos um registro.
 | casos_100m | casos por 100 m de rua (trechos menores que 100 m contam como 100 m) |
 | intensidade | 1 Muito baixa (até 1), 2 Baixa (até 2), 3 Média (até 5), 4 Alta (até 12), 5 Muito alta (acima de 12 casos por 100 m) |
 | pct_roubo, pct_noite, pct_mesmo_ponto, percentil | como nos hexágonos |
+| pedestres_dia | pedestres estimados no trecho por dia (média da zona OD distribuída pelos metros de rua; subestima grandes avenidas) |
+| casos_por_milhao_pedestres | casos ÷ passagens de pedestres no ano × 1 milhão |
+| risco_indice | risco por pedestre suavizado; 1 = média da cidade, 3 = três vezes a média |
+| risco | 1 Muito baixo (até 0,75), 2 Baixo (até 1,5), 3 Médio (até 3), 4 Alto (até 6), 5 Muito alto (acima de 6) |
+
+O risco por pedestre segue a ideia do mapadoroubosp.satsfy.cc: divide os casos pela exposição estimada.
+Pedestres por zona = viagens a pé + viagens de metrô, trem e ônibus (a caminhada até a estação ou o ponto)
++ 20% das viagens de carro e táxi, da Pesquisa Origem e Destino 2023 do Metrô (tabelas por zona do pacote `odsp`),
+em `ref/od2023_pedestres_zonas.geojson`. Para não exagerar trechos com poucos casos, a taxa é puxada para a média
+da cidade (2 casos "emprestados").
 
 ## Como funciona
 
