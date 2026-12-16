@@ -1,0 +1,27 @@
+2025: 108.1 MB
+2025: abas ['METODOLOGIA', 'DICIONARIO DE DADOS', 'CELULAR_2025']
+/home/runner/work/mapa-roubos-sp-felt/mapa-roubos-sp-felt/scripts/gerar_camada.py:38: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  df = pd.concat([xl.parse(s, dtype=str) for s in xl.sheet_names], ignore_index=True)
+/home/runner/work/mapa-roubos-sp-felt/mapa-roubos-sp-felt/scripts/gerar_camada.py:38: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  df = pd.concat([xl.parse(s, dtype=str) for s in xl.sheet_names], ignore_index=True)
+/home/runner/work/mapa-roubos-sp-felt/mapa-roubos-sp-felt/scripts/gerar_camada.py:38: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  df = pd.concat([xl.parse(s, dtype=str) for s in xl.sheet_names], ignore_index=True)
+2025: 383705 linhas; colunas: METODOLOGIA DE EXTRAÇÃO E INTERPRETAÇÃO DOS DADOS DE OCORRÊNCIAS ENVOLVENDO SUBTRAÇÃO DE CELULARES:, A PRESENTE TABELA TEM POR FINALIDADE ESCLARECER OS CAMPOS CONTIDOS NA BASE DE DADOS, UNNAMED: 1, ID_DELEGACIA, NOME_DEPARTAMENTO, NOME_SECCIONAL, NOME_DELEGACIA, NOME_MUNICIPIO, ANO_BO, NUM_BO, VERSAO, NOME_DEPARTAMENTO_CIRC, NOME_SECCIONAL_CIRC, NOME_DELEGACIA_CIRC, NOME_MUNICIPIO_CIRC, DATA_OCORRENCIA_BO, HORA_OCORRENCIA, DESCRICAO_APRESENTACAO, DATAHORA_REGISTRO_BO, DATA_COMUNICACAO_BO, DATAHORA_IMPRESSAO_BO, DESCR_PERIODO, AUTORIA_BO, FLAG_INTOLERANCIA, TIPO_INTOLERANCIA, FLAG_FLAGRANTE, FLAG_STATUS, DESC_LEI, FLAG_ATO_INFRACIONAL, RUBRICA, DESCR_CONDUTA, DESDOBRAMENTO, CIRCUNSTANCIA, DESCR_TIPOLOCAL, DESCR_SUBTIPOLOCAL, CIDADE, BAIRRO, CEP, LOGRADOURO_VERSAO, LOGRADOURO, NUMERO_LOGRADOURO, LATITUDE, LONGITUDE, CONT_OBJETO, DESCR_MODO_OBJETO, DESCR_TIPO_OBJETO, DESCR_SUBTIPO_OBJETO, DESCR_UNIDADE, QUANTIDADE_OBJETO, MARCA_OBJETO, FLAG_BLOQUEIO, FLAG_DESBLOQUEIO, MES_REGISTRO_BO, ANO_REGISTRO_BO, CMD, BTL, CIA, CD_IBGE
+2026: 81.6 MB
+2026: abas ['METODOLOGIA', 'DICIONARIO DE DADOS', 'CELULAR_2026']
+/home/runner/work/mapa-roubos-sp-felt/mapa-roubos-sp-felt/scripts/gerar_camada.py:38: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  df = pd.concat([xl.parse(s, dtype=str) for s in xl.sheet_names], ignore_index=True)
+/home/runner/work/mapa-roubos-sp-felt/mapa-roubos-sp-felt/scripts/gerar_camada.py:38: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  df = pd.concat([xl.parse(s, dtype=str) for s in xl.sheet_names], ignore_index=True)
+/home/runner/work/mapa-roubos-sp-felt/mapa-roubos-sp-felt/scripts/gerar_camada.py:38: Pandas4Warning: ExcelFile.parse is deprecated. Use pd.read_excel instead.
+  df = pd.concat([xl.parse(s, dtype=str) for s in xl.sheet_names], ignore_index=True)
+2026: 288448 linhas; colunas: METODOLOGIA DE EXTRAÇÃO E INTERPRETAÇÃO DOS DADOS DE OCORRÊNCIAS ENVOLVENDO SUBTRAÇÃO DE CELULARES:, A PRESENTE TABELA TEM POR FINALIDADE ESCLARECER OS CAMPOS CONTIDOS NA BASE DE DADOS, UNNAMED: 1, ID_DELEGACIA, NOME_DEPARTAMENTO, NOME_SECCIONAL, NOME_DELEGACIA, NOME_MUNICIPIO, ANO_BO, NUM_BO, VERSAO, NOME_DEPARTAMENTO_CIRC, NOME_SECCIONAL_CIRC, NOME_DELEGACIA_CIRC, NOME_MUNICIPIO_CIRC, DATA_OCORRENCIA_BO, HORA_OCORRENCIA, DESCRICAO_APRESENTACAO, DATAHORA_REGISTRO_BO, DATA_COMUNICACAO_BO, DATAHORA_IMPRESSAO_BO, DESCR_PERIODO, AUTORIA_BO, FLAG_INTOLERANCIA, TIPO_INTOLERANCIA, FLAG_FLAGRANTE, FLAG_STATUS, DESC_LEI, FLAG_ATO_INFRACIONAL, RUBRICA, DESCR_CONDUTA, DESDOBRAMENTO, CIRCUNSTANCIA, DESCR_TIPOLOCAL, DESCR_SUBTIPOLOCAL, CIDADE, BAIRRO, CEP, LOGRADOURO_VERSAO, LOGRADOURO, NUMERO_LOGRADOURO, LATITUDE, LONGITUDE, CONT_OBJETO, DESCR_MODO_OBJETO, DESCR_TIPO_OBJETO, DESCR_SUBTIPO_OBJETO, DESCR_UNIDADE, QUANTIDADE_OBJETO, MARCA_OBJETO, FLAG_BLOQUEIO, FLAG_DESBLOQUEIO, MES_REGISTRO_BO, ANO_REGISTRO_BO, CMD, BTL, CIA, COD IBGE
+municípios mais frequentes: {'S.PAULO': 386306, 'GUARULHOS': 18782, 'CAMPINAS': 15583, 'S.ANDRE': 13384, 'OSASCO': 12024}
+linhas na capital: 386306
+RUBRICA: {'FURTO (ART. 155)': 193110, 'ROUBO (ART. 157)': 132830, 'PERDA/EXTRAVIO': 41563, 'LOCALIZAÇÃO/APREENSÃO E ENTREGA DE VEÍCULO': 4125, 'ESTELIONATO (ART. 171)': 2298, 'OUTROS NÃO CRIMINAL': 2221, 'LOCALIZAÇÃO/APREENSÃO DE VEÍCULO': 1146, 'LESÃO CORPORAL (ART. 129)': 936}
+dedupe por ['ANO_BO', 'NUM_BO', 'NOME_DELEGACIA']: 325962 -> 287286 boletins
+janela de 12 meses: 2025-11-01 a 2026-10-31 -> 149042 boletins
+com coordenada válida: 134853 de 149042 (90.5%)
+coordenadas com 20+ boletins: 518 (somam 23507 boletins)
+{"fonte": "SSP-SP, Celulares subtraídos (Portal de Estatísticas)", "gerado_em": "2026-12-16", "inicio": "2025-11-01", "fim": "2026-10-31", "boletins": 134853, "roubos": 48844, "furtos": 86009, "hexagonos": 8331, "resolucao_h3": 9}
+top 5 hexágonos: {'89a8100c333ffff': {'total': 1248, 'roubos': 97, 'furtos': 1151, 'max_mesmo_ponto': 715}, '89a8100cc6bffff': {'total': 967, 'roubos': 94, 'furtos': 873, 'max_mesmo_ponto': 455}, '89a8100e80fffff': {'total': 944, 'roubos': 196, 'furtos': 748, 'max_mesmo_ponto': 165}, '89a8100c17bffff': {'total': 662, 'roubos': 157, 'furtos': 505, 'max_mesmo_ponto': 198}, '89a8100c173ffff': {'total': 640, 'roubos': 208, 'furtos': 432, 'max_mesmo_ponto': 139}}
