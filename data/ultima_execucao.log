@@ -20,8 +20,19 @@ limite da cidade: 1524 km²
 segmentos na cidade: 185168
 trechos: 235784
 boletins associados a uma rua: 130078 de 134853 (96.5%)
-trechos com registro: 43543 | arquivo: 20.4 MB
+taxa média: 17.94 casos por milhão de passagens de pedestres
+trechos com registro: 43543 | arquivo: 24.8 MB
 {'1 Muito baixa': 25540, '2 Baixa': 7589, '3 Média': 6374, '4 Alta': 2714, '5 Muito alta': 1326}
+{'1 Muito baixo': 516, '2 Baixo': 29126, '3 Médio': 10748, '4 Alto': 2256, '5 Muito alto': 897}
+                               nome  casos  pedestres_dia  risco_indice
+160382                 Praça da Luz    718          229.0        205.75
+83163      Avenida Mário de Andrade    470          371.0        106.57
+56613   Praça Roberto Gomes Pedrosa    220           54.0         94.32
+62951                Rua Édson Dias    291          205.0         87.67
+83180      Avenida Mário de Andrade    343          331.0         82.79
+168831                  Rua Catiguá    216          161.0         71.38
+161499       Avenida Olavo Fontoura    140           24.0         65.83
+160387                     Rua Mauá    285          364.0         65.48
                                nome  casos  comp_m  casos_100m  pct_mesmo_ponto
 160382                 Praça da Luz    718   118.0      608.47            100.0
 83163      Avenida Mário de Andrade    470   112.0      419.64             97.0
