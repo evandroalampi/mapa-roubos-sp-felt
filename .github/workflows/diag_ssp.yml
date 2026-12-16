@@ -14,7 +14,7 @@ jobs:
       - run: |
           mkdir -p raw
           B=https://www.ssp.sp.gov.br/assets/estatistica/transparencia
-          for u in spDados/SPDadosCriminais_2026.xlsx baseDados/veiculosSub/VeiculosSubtraidos_2026.xlsx baseDados/objetosSub/ObjetosSubtraidos_2026.xlsx; do
+          for u in spDados/SPDadosCriminais_2026.xlsx baseDados/veiculosSub/VeiculosSubtraidos_2026.xlsx; do
             curl -sS -A "Mozilla/5.0" --retry 8 --retry-all-errors --retry-delay 20 -m 900 -o raw/$(basename $u) "$B/$u" -w "$u %{http_code} %{size_download}\n" || true
           done
           for f in raw/*; do [ "$(head -c2 $f)" = "PK" ] || { echo "remove $f"; rm $f; }; done
