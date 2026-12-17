@@ -1,7 +1,22 @@
-# Mapa de roubos e furtos de celular em São Paulo para o Felt
+# Mapa de roubos e furtos no estado de São Paulo para o Felt
 
-Camada atualizada todo mês a partir da base pública **"Celulares subtraídos" da SSP-SP**,
-com os últimos 12 meses disponíveis na cidade de São Paulo.
+Camadas atualizadas todo mês a partir de duas bases públicas da **SSP-SP**, com os últimos 12 meses disponíveis:
+
+- **"Celulares subtraídos"** (`CelularesSubtraidos_AAAA.xlsx`): roubos e furtos de celular.
+- **"SPDadosCriminais"** (`SPDadosCriminais_AAAA.xlsx`): todos os roubos e furtos, com o tipo (a pedestre, veículo etc.).
+
+Cada base sai em camadas da capital (hexágonos, pontos e ruas) e em uma camada de ruas do estado inteiro.
+Na capital e na Grande SP, as ruas trazem também o risco por pedestre (casos divididos pelo fluxo estimado de pedestres).
+
+| arquivo | base | área | o que é |
+|---|---|---|---|
+| `roubos_celulares_sp_h3r9.geojson` | celulares | capital | hexágonos H3 |
+| `ocorrencias_celulares_sp_12m.csv` | celulares | capital | um ponto por boletim |
+| `ruas_celulares_sp.geojson` | celulares | capital | ruas por intensidade e risco por pedestre |
+| `ocorrencias_roubos_furtos_sp_12m.csv` | roubos e furtos | capital | um ponto por ocorrência |
+| `ruas_roubos_furtos_sp.geojson` | roubos e furtos | capital | ruas por intensidade total e por tipo |
+| `ruas_celulares_estado.geojson` | celulares | estado | ruas, capital e todas as demais cidades |
+| `ruas_roubos_furtos_estado.geojson.gz` | roubos e furtos | estado | idem, compactado |
 
 ## URLs para o Felt ("Upload from URL", Live, Every month)
 
@@ -58,19 +73,20 @@ Só entram trechos com pelo menos um registro.
 | pct_roubo, pct_noite, pct_mesmo_ponto, percentil | como nos hexágonos |
 | pedestres_dia | pedestres estimados no trecho por dia (média da zona OD distribuída pelos metros de rua; subestima grandes avenidas) |
 | casos_por_milhao_pedestres | casos ÷ passagens de pedestres no ano × 1 milhão |
-| risco_indice | risco por pedestre suavizado; 1 = média da cidade, 3 = três vezes a média |
+| risco_indice | risco por pedestre suavizado; 1 = média da área (capital, ou Grande SP sem a capital), 3 = três vezes a média |
 | risco | 1 Muito baixo (até 0,75), 2 Baixo (até 1,5), 3 Médio (até 3), 4 Alto (até 6), 5 Muito alto (acima de 6) |
 
 O risco por pedestre segue a ideia do mapadoroubosp.satsfy.cc: divide os casos pela exposição estimada.
 Pedestres por zona = viagens a pé + viagens de metrô, trem e ônibus (a caminhada até a estação ou o ponto)
 + 20% das viagens de carro e táxi, da Pesquisa Origem e Destino 2023 do Metrô (tabelas por zona do pacote `odsp`),
 em `ref/od2023_pedestres_zonas.geojson`. Para não exagerar trechos com poucos casos, a taxa é puxada para a média
-da cidade (2 casos "emprestados").
+da área (2 casos "emprestados"). Fora da Região Metropolitana não há Pesquisa OD, então os campos
+`pedestres_dia`, `casos_por_milhao_pedestres`, `risco_indice` e `risco` ficam vazios.
 
 ## Base total de roubos e furtos
 
-Fonte: planilha geral da SSP (`SPDadosCriminais_AAAA.xlsx`), naturezas ROUBO e FURTO (outros, veículo, carga) na capital,
-nos últimos 12 meses completos. O tipo vem do campo de conduta da SSP:
+Fonte: planilha geral da SSP (`SPDadosCriminais_AAAA.xlsx`), naturezas ROUBO e FURTO (outros, veículo, carga),
+nos últimos 12 meses completos (capital em `ruas_roubos_furtos_sp.geojson`, estado inteiro no `.gz`). O tipo vem do campo de conduta da SSP:
 
 | tipo | o que entra |
 |---|---|
@@ -89,10 +105,22 @@ interior_veiculo e transporte_coletivo. A `intensidade` total usa faixas de 2, 5
 
 ## Como funciona
 
-O GitHub Actions (`.github/workflows/atualizar.yml`) roda no dia 10 de cada mês: baixa as planilhas do ano
-atual e do anterior, filtra roubo e furto na capital, remove linhas repetidas do mesmo boletim
-(cada linha da SSP é um objeto), descarta coordenadas inválidas e grava os arquivos em `data/`.
-Também pode ser rodado à mão em Actions > Atualizar camada SSP > Run workflow.
+O GitHub Actions (`.github/workflows/atualizar.yml`) roda no dia 10 de cada mês, 9h de Brasília, e grava tudo em `data/`.
+Também pode ser rodado à mão em Actions > Atualizar camada SSP > Run workflow (cerca de 12 minutos).
+
+1. Baixa as planilhas do ano atual e do anterior das duas bases (com novas tentativas, porque o servidor da SSP às vezes derruba a conexão).
+2. `scripts/gerar_camada.py`: base de celulares. Filtra roubo e furto, remove linhas repetidas do mesmo boletim
+   (cada linha da SSP é um objeto), descarta coordenadas inválidas e grava os hexágonos e pontos da capital.
+   Os pontos das demais cidades vão para `raw/` e a cobertura de coordenadas por município para `data/regioes/cobertura_celulares.csv`.
+3. `scripts/gerar_ruas.py`: liga cada boletim da capital ao trecho de rua mais próximo (ruas do Overture Maps, release
+   `2026-11-18.0`, lidas direto do S3 público) e calcula intensidade e risco por pedestre.
+4. `scripts/gerar_total.py` e de novo `gerar_ruas.py`: o mesmo para a base de todos os roubos e furtos, com o tipo de cada ocorrência.
+5. `scripts/gerar_ruas_regioes.py`: gera as ruas das demais regiões (definidas em `scripts/regioes.py`) e junta com a
+   capital nos arquivos do estado. Resumo em `data/regioes/resumo.json`.
+
+Os registros de cada execução ficam em `data/ultima_execucao.log`, `data/ultima_execucao_total.log`,
+`data/regioes/ultima_execucao.log` e `data/diagnostico.txt`; período e totais em `data/metadata.json` e `data/metadata_total.json`.
+Se um passo falha, os arquivos anteriores dele continuam publicados.
 
 Cuidados: são só ocorrências registradas (há subnotificação), e o endereço é digitado no BO.
 Fonte: Secretaria da Segurança Pública do Estado de São Paulo. A SSP informa que a base não é estatística oficial.
