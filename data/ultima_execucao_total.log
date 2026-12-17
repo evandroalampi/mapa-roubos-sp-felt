@@ -2,7 +2,8 @@ SPDadosCriminais_2025.xlsx: abas ['JAN-JUN_2025', 'JUL-DEZ_2025'], 1161132 linha
 SPDadosCriminais_2026.xlsx: abas ['JAN-JUN_2026', 'JUL-DEZ_2026'], 910861 linhas
 estado, roubos e furtos: 1443893 | capital: 702611 {'FURTO - OUTROS': 447758, 'ROUBO - OUTROS': 166497, 'FURTO DE VEÍCULO': 69802, 'ROUBO DE VEÍCULO': 15625, 'ROUBO DE CARGA': 2717, 'FURTO DE CARGA': 212}
 departamentos (circunscrição): {'DECAP': 305874, 'DEMACRO': 113193, 'DEINTER 2 - CAMPINAS': 35500, 'DEINTER 3 - RIBEIRAO PRETO': 30824, 'DEINTER 6 - SANTOS': 30317, 'DEINTER 7 - SOROCABA': 23715, 'DEINTER 9 - PIRACICABA': 23168, 'DEINTER 1 - SAO JOSE DOS CAMPOS': 20158, 'DEINTER 4 - BAURU': 14030, 'DEINTER 5 - SAO JOSE DO RIO PRETO': 12325, 'DEINTER 8 - PRESIDENTE PRUDENTE': 6138, 'DEINTER 10 - ARAÇATUBA': 5010}
-regiões: {'outros': 561622, 'capital': 385279, 'grande_sp': 157147, 'campinas': 59289, 'ribeirao_preto': 51579, 'baixada_santista': 46067, 'piracicaba': 41341, 'sorocaba': 37893, 'vale_paraiba': 31739, 'bauru': 25959, 'sj_rio_preto': 23227, 'pres_prudente': 12419, 'aracatuba': 10332}
+sem região pelo departamento: 561622 {'DIPOL - DEPTO DE INTELIGENCIA': 559242, 'DOPE-DEPTO OP POL ESTRAT.': 1291, 'DEIC': 875, 'SECRETARIA DA SEGURANÇA PUBLICA': 104, 'DHPP ': 85, 'DPPC- DEP.POL.PROT A CIDADANIA': 22, 'DENARC - DEPTO INV. SOBRE NARCOTICOS': 2, 'DELEGACIA GERAL DE POLICIA': 1}
+regiões: {'capital': 699921, 'grande_sp': 266681, 'campinas': 87314, 'baixada_santista': 74818, 'ribeirao_preto': 70048, 'piracicaba': 56521, 'sorocaba': 55313, 'vale_paraiba': 46708, 'bauru': 32446, 'sj_rio_preto': 28498, 'pres_prudente': 13953, 'aracatuba': 11672}
 dedupe por BO + natureza: 1443893 -> 1443891
 janela: 2025-11-01 a 2026-10-31 -> 732983 ocorrências
 capital com coordenada válida: 326594 de 361220 (90.4%)
@@ -10,7 +11,7 @@ fora da capital: 370742 ocorrências, 286997 com coordenada no estado
 tipos: {'outros': 443265, 'veiculo': 85969, 'transeunte': 38995, 'estabelecimento': 25150, 'interior_veiculo': 12775, 'transporte_coletivo': 4577, 'carga': 2860}
 condutas em 'outros': {'OUTROS': 248261, '': 177192, 'FIOS E CABOS': 13474, 'RESIDÊNCIA': 3560, 'DERIVAÇÃO CLANDESTINA': 389, 'CONDOMÍNIO RESIDÊNCIAL': 303, 'CARGA': 68, 'VEÍCULO': 18}
 ocorrências com celular: 197891 (32.3%)
-pontos fora da capital gravados: 286997 {'grande_sp': 102479, 'campinas': 31566, 'baixada_santista': 26100, 'outros': 25186, 'ribeirao_preto': 23522, 'piracicaba': 18160, 'sorocaba': 17005, 'vale_paraiba': 16458, 'bauru': 9792, 'sj_rio_preto': 9268, 'pres_prudente': 4121, 'aracatuba': 3340}
+pontos fora da capital gravados: 286997 {'grande_sp': 114223, 'campinas': 34590, 'baixada_santista': 29148, 'ribeirao_preto': 25451, 'piracicaba': 19382, 'sorocaba': 18374, 'vale_paraiba': 17970, 'bauru': 10377, 'sj_rio_preto': 9757, 'pres_prudente': 4262, 'aracatuba': 3463}
 {"fonte": "SSP-SP, SPDadosCriminais (Portal de Estatísticas)", "gerado_em": "2026-12-17", "inicio": "2025-11-01", "fim": "2026-10-31", "ocorrencias": 326594, "roubos": 86006, "furtos": 240588, "por_tipo": {"outros": 249224, "veiculo": 39835, "transeunte": 21388, "estabelecimento": 6163, "interior_veiculo": 5862, "transporte_coletivo": 2759, "carga": 1363}, "com_celular": 134811}
 limite da cidade: 1524 km²
 segmentos na cidade: 185168

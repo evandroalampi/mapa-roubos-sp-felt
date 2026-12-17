@@ -9,27 +9,27 @@
       "municipios": 33
     },
     "roubos_furtos": {
-      "pontos": 3329,
-      "trechos": 1841,
+      "pontos": 3452,
+      "trechos": 1933,
       "arquivo": "ruas_roubos_furtos_aracatuba.geojson",
-      "mb": 1.2,
+      "mb": 1.3,
       "municipios": 43
     }
   },
   "baixada_santista": {
     "nome": "Baixada Santista e Vale do Ribeira (DEINTER 6, Santos)",
     "celulares": {
-      "pontos": 6987,
-      "trechos": 4182,
+      "pontos": 7000,
+      "trechos": 4191,
       "arquivo": "ruas_celulares_baixada_santista.geojson",
       "mb": 1.9,
       "municipios": 22
     },
     "roubos_furtos": {
-      "pontos": 25924,
-      "trechos": 11585,
+      "pontos": 28959,
+      "trechos": 12935,
       "arquivo": "ruas_roubos_furtos_baixada_santista.geojson",
-      "mb": 8.0,
+      "mb": 8.9,
       "municipios": 25
     }
   },
@@ -43,45 +43,45 @@
       "municipios": 53
     },
     "roubos_furtos": {
-      "pontos": 9757,
-      "trechos": 5794,
+      "pontos": 10341,
+      "trechos": 6187,
       "arquivo": "ruas_roubos_furtos_bauru.geojson",
-      "mb": 4.0,
-      "municipios": 75
+      "mb": 4.2,
+      "municipios": 76
     }
   },
   "campinas": {
     "nome": "Campinas (DEINTER 2)",
     "celulares": {
-      "pontos": 7021,
-      "trechos": 4407,
+      "pontos": 7034,
+      "trechos": 4412,
       "arquivo": "ruas_celulares_campinas.geojson",
       "mb": 2.1,
       "municipios": 38
     },
     "roubos_furtos": {
-      "pontos": 31337,
-      "trechos": 16123,
+      "pontos": 34354,
+      "trechos": 17614,
       "arquivo": "ruas_roubos_furtos_campinas.geojson",
-      "mb": 11.4,
-      "municipios": 78
+      "mb": 12.4,
+      "municipios": 75
     }
   },
   "grande_sp": {
     "nome": "Grande São Paulo sem a capital (DEMACRO)",
     "celulares": {
-      "pontos": 30009,
-      "trechos": 18429,
+      "pontos": 30316,
+      "trechos": 18444,
       "arquivo": "ruas_celulares_grande_sp.geojson",
       "mb": 9.1,
       "municipios": 37
     },
     "roubos_furtos": {
-      "pontos": 102174,
-      "trechos": 44553,
+      "pontos": 113845,
+      "trechos": 49280,
       "arquivo": "ruas_roubos_furtos_grande_sp.geojson",
-      "mb": 32.2,
-      "municipios": 44
+      "mb": 35.6,
+      "municipios": 43
     }
   },
   "piracicaba": {
@@ -94,10 +94,10 @@
       "municipios": 48
     },
     "roubos_furtos": {
-      "pontos": 18104,
-      "trechos": 10427,
+      "pontos": 19323,
+      "trechos": 11226,
       "arquivo": "ruas_roubos_furtos_piracicaba.geojson",
-      "mb": 7.2,
+      "mb": 7.7,
       "municipios": 59
     }
   },
@@ -111,10 +111,10 @@
       "municipios": 42
     },
     "roubos_furtos": {
-      "pontos": 4112,
-      "trechos": 2310,
+      "pontos": 4253,
+      "trechos": 2412,
       "arquivo": "ruas_roubos_furtos_pres_prudente.geojson",
-      "mb": 1.6,
+      "mb": 1.7,
       "municipios": 66
     }
   },
@@ -128,10 +128,10 @@
       "municipios": 80
     },
     "roubos_furtos": {
-      "pontos": 23442,
-      "trechos": 12889,
+      "pontos": 25365,
+      "trechos": 13894,
       "arquivo": "ruas_roubos_furtos_ribeirao_preto.geojson",
-      "mb": 8.9,
+      "mb": 9.6,
       "municipios": 95
     }
   },
@@ -145,10 +145,10 @@
       "municipios": 73
     },
     "roubos_furtos": {
-      "pontos": 9235,
-      "trechos": 4572,
+      "pontos": 9723,
+      "trechos": 4860,
       "arquivo": "ruas_roubos_furtos_sj_rio_preto.geojson",
-      "mb": 3.2,
+      "mb": 3.4,
       "municipios": 95
     }
   },
@@ -162,11 +162,11 @@
       "municipios": 67
     },
     "roubos_furtos": {
-      "pontos": 16969,
-      "trechos": 9378,
+      "pontos": 18337,
+      "trechos": 10144,
       "arquivo": "ruas_roubos_furtos_sorocaba.geojson",
-      "mb": 6.6,
-      "municipios": 78
+      "mb": 7.1,
+      "municipios": 79
     }
   },
   "vale_paraiba": {
@@ -179,10 +179,10 @@
       "municipios": 33
     },
     "roubos_furtos": {
-      "pontos": 16369,
-      "trechos": 9441,
+      "pontos": 17876,
+      "trechos": 10313,
       "arquivo": "ruas_roubos_furtos_vale_paraiba.geojson",
-      "mb": 6.6,
+      "mb": 7.3,
       "municipios": 36
     }
   },
