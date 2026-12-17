@@ -10,7 +10,7 @@ Saídas (pasta data/):
 import io, json, re, sys, datetime as dt
 from pathlib import Path
 import pandas as pd, requests, h3
-from regioes import coluna_regiao, coluna_municipio, no_estado, NOMES
+from regioes import coluna_regiao, coluna_municipio, completar_por_municipio, no_estado, NOMES
 
 BASE = "https://www.ssp.sp.gov.br/assets/estatistica/transparencia/baseDados/celularesSub/CelularesSubtraidos_{ano}.xlsx"
 RES = 9
@@ -71,6 +71,9 @@ log("linhas na capital:", int(df._capital.sum()))
 df["municipio"] = coluna_municipio(df, "NOME_MUNICIPIO_CIRC", "NOME_MUNICIPIO")
 df["regiao"] = coluna_regiao(df, "NOME_DEPARTAMENTO_CIRC", "NOME_DEPARTAMENTO")
 log("departamentos (circunscrição):", df.get("NOME_DEPARTAMENTO_CIRC", pd.Series(dtype=str)).value_counts().head(15).to_dict())
+sem = df.regiao == "outros"
+log("sem região pelo departamento:", int(sem.sum()), df.loc[sem, "NOME_DEPARTAMENTO"].value_counts().head(8).to_dict())
+df["regiao"] = completar_por_municipio(df.regiao, df.municipio)
 log("regiões:", df.regiao.value_counts().to_dict())
 
 rub = pega(df, "RUBRICA").astype(str).str.upper()

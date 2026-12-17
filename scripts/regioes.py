@@ -58,3 +58,11 @@ def coluna_municipio(df: pd.DataFrame, *colunas) -> pd.Series:
 
 def no_estado(lat: pd.Series, lon: pd.Series) -> pd.Series:
     return lat.between(*LAT) & lon.between(*LON) & (lat != 0) & (lon != 0)
+
+
+def completar_por_municipio(reg: pd.Series, mun: pd.Series) -> pd.Series:
+    """Linhas sem região reconhecida herdam a região mais comum do seu município."""
+    conhecidas = reg != "outros"
+    mapa = (pd.DataFrame({"mun": mun[conhecidas], "reg": reg[conhecidas]})
+            .groupby("mun").reg.agg(lambda s: s.mode().iat[0]))
+    return reg.where(conhecidas, mun.map(mapa)).fillna("outros")

@@ -9,7 +9,7 @@ Saída: data/ocorrencias_roubos_furtos_sp_12m.csv (um ponto por ocorrência)
 import io, json, sys, datetime as dt
 from pathlib import Path
 import pandas as pd
-from regioes import coluna_regiao, coluna_municipio, no_estado
+from regioes import coluna_regiao, coluna_municipio, completar_por_municipio, no_estado
 
 RAW = Path("raw")
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "data")
@@ -37,6 +37,9 @@ df["regiao"] = coluna_regiao(df, "NOME_DEPARTAMENTO_CIRCUNSCRICAO", "NOME_DEPART
 nat = df.NATUREZA_APURADA.astype(str).str.upper().str.strip()
 log("estado, roubos e furtos:", len(df), "| capital:", int(df._capital.sum()), nat[df._capital].value_counts().to_dict())
 log("departamentos (circunscrição):", df.get("NOME_DEPARTAMENTO_CIRCUNSCRICAO", pd.Series(dtype=str)).value_counts().head(15).to_dict())
+sem = df.regiao == "outros"
+log("sem região pelo departamento:", int(sem.sum()), df.loc[sem, "NOME_DEPARTAMENTO"].value_counts().head(8).to_dict())
+df["regiao"] = completar_por_municipio(df.regiao, df.municipio)
 log("regiões:", df.regiao.value_counts().to_dict())
 
 chave = ["ANO_BO", "NUM_BO", "NOME_DELEGACIA"]
