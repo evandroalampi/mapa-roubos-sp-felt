@@ -5,10 +5,14 @@ Camadas de ruas para o estado de São Paulo fora da capital, uma por região
 Entradas (gravadas por gerar_camada.py e gerar_total.py):
   raw/pontos_celulares_estado.csv  boletins de celular com coordenada, fora da capital
   raw/pontos_total_estado.csv      roubos e furtos com coordenada, fora da capital
-Saídas, em data/regioes/:
-  ruas_celulares_<regiao>.geojson, ruas_roubos_furtos_<regiao>.geojson, resumo.json
+Saídas:
+  data/ruas_celulares_estado.geojson       capital + todas as regiões num arquivo só
+  data/ruas_roubos_furtos_estado.geojson.gz  idem (compactado: passa de 100 MB sem compactar,
+                                           limite do GitHub; o Felt lê .gz direto)
+  data/regioes/resumo.json
+Com --por-regiao, grava também data/regioes/ruas_<base>_<regiao>.geojson.
 """
-import gc, json, sys, time
+import gc, gzip, json, sys, time
 from pathlib import Path
 import pandas as pd, geopandas as gpd
 from gerar_ruas import ler_segmentos, cortar, camada, gravar
@@ -28,7 +32,12 @@ if not bases:
     sys.exit("nenhuma base de pontos do estado em raw/")
 metas = {"celulares": Path("data/metadata.json"), "roubos_furtos": Path("data/metadata_total.json")}
 metas = {k: (json.loads(f.read_text()) if f.exists() else {}) for k, f in metas.items()}
-filtro = (sys.argv[2].split(",") if len(sys.argv) > 2 else None)   # opcional: só algumas regiões
+POR_REGIAO = "--por-regiao" in sys.argv
+args = [a for a in sys.argv[1:] if not a.startswith("--")]
+filtro = (args[1].split(",") if len(args) > 1 else None)   # opcional: só algumas regiões
+ESTADO = OUT.parent
+CAPITAL = {"celulares": ESTADO / "ruas_celulares_sp.geojson", "roubos_furtos": ESTADO / "ruas_roubos_furtos_sp.geojson"}
+partes = {k: [] for k in bases}
 
 regs = sorted(set().union(*[set(b.regiao.unique()) for b in bases.values()]) - {"capital", "outros"})
 resumo = {}
@@ -62,14 +71,48 @@ for reg in regs:
             continue
         print(f"-- {k}: {len(p)} pontos", flush=True)
         camada_k = camada(tr, p, metas.get(k), zonas=(reg == "grande_sp"))
-        saida = OUT / f"ruas_{k}_{reg}.geojson"
-        gravar(camada_k, saida)
+        if POR_REGIAO:
+            gravar(camada_k, OUT / f"ruas_{k}_{reg}.geojson")
         resumo[reg][k] = {"pontos": int(len(p)), "trechos": int(len(camada_k)),
-                          "arquivo": saida.name, "mb": round(saida.stat().st_size / 1e6, 1),
                           "municipios": int(p.municipio.nunique())}
+        partes[k].append(camada_k.assign(regiao=reg))
         del camada_k; gc.collect()
     del tr; gc.collect()
     print(f"{reg}: {time.time() - t0:.0f} s", flush=True)
+
+# ---- arquivo único do estado: capital + regiões ----
+for k, lista in partes.items():
+    if CAPITAL[k].exists():
+        cap = gpd.read_file(CAPITAL[k]).assign(municipio="São Paulo", regiao="capital")
+        for c in cap.select_dtypes(include=["datetime", "datetimetz"]).columns:
+            cap[c] = cap[c].dt.strftime("%Y-%m-%d")
+        lista = [cap] + lista
+        print(f"{k}: capital com {len(cap)} trechos")
+    if not lista:
+        continue
+    est = pd.concat(lista, ignore_index=True)
+    est = gpd.GeoDataFrame(est, geometry="geometry", crs=4326)
+    if "percentil" in est:                       # percentil passa a ser em relação ao estado todo
+        est["percentil"] = (est.casos_100m.rank(pct=True) * 100).round(1)
+    for c in [c for c in est.columns if c.startswith(("n_", "int_")) or c in ("casos", "roubos")]:
+        est[c] = est[c].fillna(0).astype(int)
+    est = est.sort_values("casos_100m")
+    texto = est.to_json(drop_id=True, ensure_ascii=False)
+    base = ESTADO / f"ruas_{k}_estado.geojson"
+    for f in (base, base.with_suffix(".geojson.gz")):
+        f.unlink(missing_ok=True)
+    if k != "roubos_furtos":           # nome fixo para a URL do Felt não mudar
+        assert len(texto.encode()) < 95e6, "arquivo passaria do limite de 100 MB do GitHub"
+        base.write_text(texto); saida = base
+    else:
+        saida = base.with_suffix(".geojson.gz")
+        with gzip.open(saida, "wt", encoding="utf-8", compresslevel=9) as fh:
+            fh.write(texto)
+    print(f"{saida.name}: {len(est)} trechos, {round(len(texto.encode())/1e6)} MB sem compactar, "
+          f"{round(saida.stat().st_size/1e6, 1)} MB no disco", est.regiao.value_counts().to_dict(), flush=True)
+    resumo.setdefault("_estado", {})[k] = {"arquivo": saida.name, "trechos": int(len(est)),
+                                           "mb": round(saida.stat().st_size / 1e6, 1)}
+    del est, texto; gc.collect()
 
 OUT.mkdir(parents=True, exist_ok=True)
 for k in ("celulares", "roubos_furtos"):

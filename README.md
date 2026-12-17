@@ -16,31 +16,22 @@ com os últimos 12 meses disponíveis na cidade de São Paulo.
 
 As URLs só funcionam com o repositório **público**.
 
-## Demais cidades do estado (por região)
+## Estado inteiro (todas as cidades num arquivo só)
 
-Fora da capital, as camadas de ruas são geradas por região (departamento da Polícia Civil do local do fato),
-em `data/regioes/`. Os campos são os mesmos das camadas da capital, mais `municipio`. O risco por pedestre
-só existe na Grande SP (a Pesquisa OD cobre apenas a Região Metropolitana).
+- Ruas, celulares: `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/ruas_celulares_estado.geojson`
+- Ruas, todos os roubos e furtos: `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/ruas_roubos_furtos_estado.geojson.gz`
+  (compactado porque sem compactação passa de 100 MB, o limite de arquivo do GitHub; o Felt lê `.gz` direto)
 
-URL: `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/regioes/ruas_<base>_<regiao>.geojson`,
-com `<base>` = `celulares` ou `roubos_furtos` e `<regiao>`:
+Mesmos campos das camadas da capital, mais `municipio` e `regiao`. A região vem do departamento da Polícia Civil
+do local do fato (`capital`, `grande_sp` = DEMACRO, e os DEINTER: `vale_paraiba` 1, `campinas` 2, `ribeirao_preto` 3,
+`bauru` 4, `sj_rio_preto` 5, `baixada_santista` 6, `sorocaba` 7, `pres_prudente` 8, `piracicaba` 9, `aracatuba` 10);
+BOs registrados por departamentos sem região (ex.: DIPOL, que recebe os BOs online) herdam a região do município.
+O risco por pedestre só existe na capital e na Grande SP (a Pesquisa OD cobre apenas a Região Metropolitana) e é
+relativo à média de cada uma. `percentil` é em relação ao estado todo.
 
-| regiao | área |
-|---|---|
-| grande_sp | Grande São Paulo sem a capital (DEMACRO) |
-| vale_paraiba | Vale do Paraíba e Litoral Norte (DEINTER 1, S. J. dos Campos) |
-| campinas | Campinas (DEINTER 2) |
-| ribeirao_preto | Ribeirão Preto (DEINTER 3) |
-| bauru | Bauru (DEINTER 4) |
-| sj_rio_preto | São José do Rio Preto (DEINTER 5) |
-| baixada_santista | Baixada Santista e Vale do Ribeira (DEINTER 6) |
-| sorocaba | Sorocaba (DEINTER 7) |
-| pres_prudente | Presidente Prudente (DEINTER 8) |
-| piracicaba | Piracicaba (DEINTER 9) |
-| aracatuba | Araçatuba (DEINTER 10) |
-
-`data/regioes/cobertura_celulares.csv` mostra, por município, quantos boletins de celular têm coordenada,
-e `data/regioes/resumo.json` traz pontos, trechos e tamanho de cada arquivo.
+`data/regioes/cobertura_celulares.csv` mostra, por município, quantos boletins de celular têm coordenada, e
+`data/regioes/resumo.json` traz pontos e trechos por região. Para gerar também um arquivo por região:
+`python scripts/gerar_ruas_regioes.py data --por-regiao`.
 
 ## Campos dos hexágonos (H3 resolução 9, ~175 m de lado)
 
