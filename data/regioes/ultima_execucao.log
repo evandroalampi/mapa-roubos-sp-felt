@@ -9,14 +9,13 @@ boletins associados a uma rua: 502 de 508 (98.8%)
 trechos com registro: 375 {'1 Muito baixa': 326, '2 Baixa': 29, '3 Média': 13, '4 Alta': 6, '5 Muito alta': 1}
                                     nome  casos  comp_m  casos_100m  pct_mesmo_ponto
 31485                 Avenida Santa Casa     16    79.0       16.00            100.0
-7853        Avenida Jonas Alves de Mello     12    10.0       12.00            100.0
 14856  Avenida Manoel Parada de Carvalho     12    99.0       12.00            100.0
-5665                                          9    35.0        9.00            100.0
+7853        Avenida Jonas Alves de Mello     12    10.0       12.00            100.0
 25801           Rua Luiz Pereira Barreto      9    94.0        9.00            100.0
+5665                                          9    35.0        9.00            100.0
 44399       Avenida Frei Marcelo Manília      8   102.0        7.84            100.0
 25812                 Avenida dos Araçás      6   101.0        5.94             83.0
 684                Rua Nagib Muhana Zahr      5    99.0        5.00            100.0
-arquivo: data/regioes/ruas_celulares_aracatuba.geojson 0.2 MB
 -- roubos_furtos: 3452 pontos
 boletins associados a uma rua: 3377 de 3452 (97.8%)
 int_transeunte: {0: 1812, 1: 109, 2: 6, 3: 5, 4: 1}
@@ -34,9 +33,8 @@ trechos com registro: 1933 {'1 Muito baixa': 1734, '2 Baixa': 149, '3 Média': 3
 14856  Avenida Manoel Parada de Carvalho     43    99.0       43.00            100.0
 44399       Avenida Frei Marcelo Manília     38   102.0       37.25            100.0
 2970               Rua Presidente Vargas     31    95.0       31.00            100.0
-11547                Rua Duque de Caxias     28    52.0       28.00            100.0
-arquivo: data/regioes/ruas_roubos_furtos_aracatuba.geojson 1.3 MB
-aracatuba: 12 s
+8655                                         28    14.0       28.00            100.0
+aracatuba: 13 s
 
 == Baixada Santista e Vale do Ribeira (DEINTER 6, Santos): 36168 pontos | caixa -48.24,-24.93,-45.99,-23.74
 segmentos na caixa: 119520 | a até 300 m de um boletim: 66865
@@ -48,12 +46,11 @@ trechos com registro: 4191 {'1 Muito baixa': 3068, '2 Baixa': 646, '3 Média': 3
 90137                     Avenida da Orla     49   106.0       46.23            100.0
 47607  Avenida Moisés Cardoso de Oliveira     27   118.0       22.88             93.0
 71244              Avenida Miguel Estefno     21    64.0       21.00             76.0
-66402   Avenida Presidente Castelo Branco     18    47.0       18.00            100.0
 1223                                          18    24.0       18.00            100.0
+66402   Avenida Presidente Castelo Branco     18    47.0       18.00            100.0
 11221      Rua Ana Cândida Sandoval Trigo     18    87.0       18.00            100.0
-65126                                         17    41.0       17.00            100.0
 20133              Avenida Padre Anchieta     17    71.0       17.00             94.0
-arquivo: data/regioes/ruas_celulares_baixada_santista.geojson 1.9 MB
+65126                                         17    41.0       17.00            100.0
 -- roubos_furtos: 28959 pontos
 boletins associados a uma rua: 28267 de 28959 (97.6%)
 int_transeunte: {0: 10842, 1: 1602, 2: 251, 3: 142, 4: 69, 5: 29}
@@ -72,8 +69,7 @@ trechos com registro: 12935 {'1 Muito baixa': 10308, '2 Baixa': 1875, '3 Média'
 71244          Avenida Miguel Estefno     56    64.0       56.00             77.0
 60080                 Rua Frei Gaspar     53    56.0       53.00             55.0
 64943                                     43    86.0       43.00             98.0
-arquivo: data/regioes/ruas_roubos_furtos_baixada_santista.geojson 8.9 MB
-baixada_santista: 17 s
+baixada_santista: 23 s
 
 == Bauru (DEINTER 4): 11809 pontos | caixa -50.81,-23.08,-48.36,-21.51
 segmentos na caixa: 230887 | a até 300 m de um boletim: 94531
@@ -85,12 +81,11 @@ trechos com registro: 1075 {'1 Muito baixa': 922, '2 Baixa': 92, '3 Média': 43,
 80679                  Rua Odon Pessoa de Albuquerque     14   103.0       13.59            100.0
 76277                               Rua Treze de Maio     12   104.0       11.54            100.0
 76296                              Rua Gustavo Maciel      9    80.0        9.00             78.0
+90499  Avenida Industrial Doutor José Erineu Ortigosa      8    78.0        8.00            100.0
 58899                                                      8    23.0        8.00            100.0
 50602                                                      8    15.0        8.00            100.0
-90499  Avenida Industrial Doutor José Erineu Ortigosa      8    78.0        8.00            100.0
 42640                 Avenida Joaquim de Souza Campos      7    12.0        7.00            100.0
 84465             Rua Coronel Joaquim Anselmo Martins      7    71.0        7.00             57.0
-arquivo: data/regioes/ruas_celulares_bauru.geojson 0.5 MB
 -- roubos_furtos: 10341 pontos
 boletins associados a uma rua: 10075 de 10341 (97.4%)
 int_transeunte: {0: 5794, 1: 333, 2: 39, 3: 17, 4: 1, 5: 3}
@@ -104,13 +99,12 @@ trechos com registro: 6187 {'1 Muito baixa': 5505, '2 Baixa': 534, '3 Média': 1
 80679                   Rua Odon Pessoa de Albuquerque     59   103.0       57.28            100.0
 50602                                                      47    15.0       47.00            100.0
 90499   Avenida Industrial Doutor José Erineu Ortigosa     44    78.0       44.00            100.0
-58899                                                      43    23.0       43.00            100.0
 42640                  Avenida Joaquim de Souza Campos     43    12.0       43.00            100.0
+58899                                                      43    23.0       43.00            100.0
 6604                             Rua do Expedicionário     42   105.0       40.00             98.0
 76102                                 Rua Araújo Leite     36   101.0       35.64             97.0
 120782                         Avenida José Alves Mira     34   107.0       31.78            100.0
-arquivo: data/regioes/ruas_roubos_furtos_bauru.geojson 4.2 MB
-bauru: 15 s
+bauru: 18 s
 
 == Campinas (DEINTER 2): 41625 pontos | caixa -47.95,-23.55,-46.25,-22.25
 segmentos na caixa: 620311 | a até 300 m de um boletim: 154520
@@ -124,10 +118,9 @@ trechos com registro: 4412 {'1 Muito baixa': 3576, '2 Baixa': 494, '3 Média': 2
 82971               Avenida Francisco Glicério     48   119.0       40.34             96.0
 50209                                              39    66.0       39.00            100.0
 82786               Rua Visconde do Rio Branco     39   115.0       33.91             87.0
-51625                                              27    65.0       27.00             96.0
 82874                         Rua Barreto Leme     27    86.0       27.00             89.0
+51625                                              27    65.0       27.00             96.0
 205055           Avenida Doutor Fernando Costa     26    34.0       26.00            100.0
-arquivo: data/regioes/ruas_celulares_campinas.geojson 2.1 MB
 -- roubos_furtos: 34354 pontos
 boletins associados a uma rua: 33129 de 34354 (96.4%)
 int_transeunte: {0: 16144, 1: 1221, 2: 125, 3: 71, 4: 32, 5: 21}
@@ -146,8 +139,7 @@ trechos com registro: 17614 {'1 Muito baixa': 14947, '2 Baixa': 1965, '3 Média'
 191217                         Rua José Inácio     72    61.0       72.00            100.0
 82971               Avenida Francisco Glicério     85   119.0       71.43             95.0
 29338                        Acesso Terminal 0     60    94.0       60.00             98.0
-arquivo: data/regioes/ruas_roubos_furtos_campinas.geojson 12.4 MB
-campinas: 22 s
+campinas: 33 s
 
 == Grande São Paulo sem a capital (DEMACRO): 144599 pontos | caixa -47.07,-23.94,-46.03,-23.24
 segmentos na caixa: 401747 | a até 300 m de um boletim: 185497
@@ -165,7 +157,6 @@ trechos com registro: 18444 {'1 Muito baixa': 13772, '2 Baixa': 2711, '3 Média'
 6291              Avenida Dona Anila     52   104.0       50.00             85.0
 227473  Avenida Major Pinheiro Fróes     58   122.0       47.54             88.0
 204938           Rodovia Hélio Smidt     46   101.0       45.54            100.0
-arquivo: data/regioes/ruas_celulares_grande_sp.geojson 9.1 MB
 -- roubos_furtos: 113845 pontos
 boletins associados a uma rua: 110659 de 113845 (97.2%)
 trechos com registro dentro de zonas OD: 0.1%
@@ -185,8 +176,7 @@ trechos com registro: 49280 {'1 Muito baixa': 38837, '2 Baixa': 7367, '3 Média'
 205341                                                     Rodovia Hélio Smidt    157    99.0      157.00            100.0
 202410  Acesso de Embarque do Terminal 2 do Aeroporto Internacional de Cumbica    162   106.0      152.83             95.0
 147608                                                 Rua Serafim Constantino    128   116.0      110.34             83.0
-arquivo: data/regioes/ruas_roubos_furtos_grande_sp.geojson 35.6 MB
-grande_sp: 40 s
+grande_sp: 66 s
 
 == Piracicaba (DEINTER 9): 22558 pontos | caixa -48.15,-23.06,-46.62,-21.44
 segmentos na caixa: 369752 | a até 300 m de um boletim: 142188
@@ -202,8 +192,7 @@ trechos com registro: 2299 {'1 Muito baixa': 1991, '2 Baixa': 188, '3 Média': 9
 31816                  Travessa 7 de Setembro     18    48.0       18.00            100.0
 103359              Avenida Presidente Vargas     17   102.0       16.67            100.0
 71082   Rua Maria Aparecida de Campos Machado     16   108.0       14.81             88.0
-123718                  Avenida Maria Buzolin     13   100.0       13.00            100.0
-arquivo: data/regioes/ruas_celulares_piracicaba.geojson 1.1 MB
+44663   Avenida Professor Benedito de Andrade     13    87.0       13.00            100.0
 -- roubos_furtos: 19323 pontos
 boletins associados a uma rua: 18672 de 19323 (96.6%)
 int_transeunte: {0: 10424, 1: 686, 2: 65, 3: 35, 4: 10, 5: 6}
@@ -222,8 +211,7 @@ trechos com registro: 11226 {'1 Muito baixa': 10012, '2 Baixa': 916, '3 Média':
 54122                Rua Ipiranga     56    86.0       56.00             98.0
 115884                                51    15.0       51.00            100.0
 11969         Rua Valentim Amaral     48   102.0       47.06            100.0
-arquivo: data/regioes/ruas_roubos_furtos_piracicaba.geojson 7.7 MB
-piracicaba: 20 s
+piracicaba: 25 s
 
 == Presidente Prudente (DEINTER 8): 4900 pontos | caixa -53.08,-22.92,-49.98,-21.29
 segmentos na caixa: 169921 | a até 300 m de um boletim: 55843
@@ -240,7 +228,6 @@ trechos com registro: 453 {'1 Muito baixa': 384, '2 Baixa': 44, '3 Média': 18, 
 2110         Avenida Manoel Guirado      9   118.0        7.63            100.0
 53308           Avenida Rui Barbosa      7    94.0        7.00            100.0
 47955        Avenida das Primaveras      5    77.0        5.00            100.0
-arquivo: data/regioes/ruas_celulares_pres_prudente.geojson 0.2 MB
 -- roubos_furtos: 4253 pontos
 boletins associados a uma rua: 3957 de 4253 (93.0%)
 int_transeunte: {0: 2286, 1: 109, 2: 11, 3: 3, 4: 1, 5: 2}
@@ -258,9 +245,8 @@ trechos com registro: 2412 {'1 Muito baixa': 2169, '2 Baixa': 185, '3 Média': 3
 47955        Avenida das Primaveras     29    77.0       29.00            100.0
 22899          Avenida das Américas     27   102.0       26.47            100.0
 24718          Rua Clemente Pereira     28   112.0       25.00            100.0
-38664                Avenida Brasil     24    49.0       24.00            100.0
-arquivo: data/regioes/ruas_roubos_furtos_pres_prudente.geojson 1.7 MB
-pres_prudente: 12 s
+55859           Avenida Rui Barbosa     24    31.0       24.00            100.0
+pres_prudente: 14 s
 
 == Ribeirão Preto (DEINTER 3): 29928 pontos | caixa -49.04,-22.09,-47.15,-20.02
 segmentos na caixa: 312605 | a até 300 m de um boletim: 180196
@@ -277,7 +263,6 @@ trechos com registro: 2721 {'1 Muito baixa': 2269, '2 Baixa': 258, '3 Média': 1
 22786                                        41   116.0       35.34            100.0
 154115    Rodovia Abrão Assed (Marginal)     35   100.0       35.00            100.0
 49821                                        34    88.0       34.00             94.0
-arquivo: data/regioes/ruas_celulares_ribeirao_preto.geojson 1.2 MB
 -- roubos_furtos: 25365 pontos
 boletins associados a uma rua: 24555 de 25365 (96.8%)
 int_transeunte: {0: 13094, 1: 694, 2: 56, 3: 31, 4: 10, 5: 9}
@@ -296,8 +281,7 @@ trechos com registro: 13894 {'1 Muito baixa': 12286, '2 Baixa': 1196, '3 Média'
 49344                       Avenida Faber     99    93.0       99.00             45.0
 61213   Rua Doutor Raul de Rocha Medeiros     94   106.0       88.68            100.0
 218585                Rua Major Claudiano     78   104.0       75.00             99.0
-arquivo: data/regioes/ruas_roubos_furtos_ribeirao_preto.geojson 9.6 MB
-ribeirao_preto: 19 s
+ribeirao_preto: 27 s
 
 == São José do Rio Preto (DEINTER 5): 11462 pontos | caixa -50.97,-21.49,-48.75,-19.96
 segmentos na caixa: 214096 | a até 300 m de um boletim: 82079
@@ -305,16 +289,15 @@ trechos: 104265
 -- celulares: 1703 pontos
 boletins associados a uma rua: 1603 de 1703 (94.1%)
 trechos com registro: 1045 {'1 Muito baixa': 851, '2 Baixa': 122, '3 Média': 49, '4 Alta': 13, '5 Muito alta': 10}
-                                 nome  casos  comp_m  casos_100m  pct_mesmo_ponto
-71549                Rua Pedro Amaral     58    78.0       58.00             67.0
-20063                   Rua São Paulo     28   114.0       24.56            100.0
-5724              Avenida João Amadeu     24    96.0       24.00            100.0
-72012                 Rua Lino Seixas     24    57.0       24.00            100.0
-42120            Rua Achiles Malvezzi     22   100.0       22.00             95.0
-62138   Rua Daniel Antônio de Freitas     20    98.0       20.00             95.0
-71520   Avenida Doutor Alberto Andaló     18   104.0       17.31            100.0
-62078  Avenida João Batista Vetorazzo     17    95.0       17.00            100.0
-arquivo: data/regioes/ruas_celulares_sj_rio_preto.geojson 0.5 MB
+                                nome  casos  comp_m  casos_100m  pct_mesmo_ponto
+71549               Rua Pedro Amaral     58    78.0       58.00             67.0
+20063                  Rua São Paulo     28   114.0       24.56            100.0
+5724             Avenida João Amadeu     24    96.0       24.00            100.0
+72012                Rua Lino Seixas     24    57.0       24.00            100.0
+42120           Rua Achiles Malvezzi     22   100.0       22.00             95.0
+62138  Rua Daniel Antônio de Freitas     20    98.0       20.00             95.0
+71520  Avenida Doutor Alberto Andaló     18   104.0       17.31            100.0
+71232            Praça Paul S Harris     17    49.0       17.00            100.0
 -- roubos_furtos: 9723 pontos
 boletins associados a uma rua: 9382 de 9723 (96.5%)
 int_transeunte: {0: 4412, 1: 358, 2: 47, 3: 27, 4: 9, 5: 7}
@@ -333,8 +316,7 @@ trechos com registro: 4860 {'1 Muito baixa': 4225, '2 Baixa': 438, '3 Média': 1
 20063                       Rua São Paulo     76   114.0       66.67            100.0
 10600  Avenida Expedicionários Brasileiro     60    75.0       60.00            100.0
 71232                 Praça Paul S Harris     49    49.0       49.00            100.0
-arquivo: data/regioes/ruas_roubos_furtos_sj_rio_preto.geojson 3.4 MB
-sj_rio_preto: 15 s
+sj_rio_preto: 18 s
 
 == Sorocaba (DEINTER 7): 21462 pontos | caixa -49.52,-24.53,-47.01,-22.66
 segmentos na caixa: 416069 | a até 300 m de um boletim: 121362
@@ -346,12 +328,11 @@ trechos com registro: 2024 {'1 Muito baixa': 1676, '2 Baixa': 208, '3 Média': 9
 19111            Avenida João Olímpio de Oliveira     31   102.0       30.39            100.0
 96461                   Rua Raymundo José Pereira     23   102.0       22.55            100.0
 159937          Avenida Nicolau Ferreira de Souza     20    30.0       20.00            100.0
-148292  Avenida Engenheiro Carlos Reinaldo Mendes     19    87.0       19.00            100.0
 103782                     Praça dos Agricultores     19     9.0       19.00            100.0
+148292  Avenida Engenheiro Carlos Reinaldo Mendes     19    87.0       19.00            100.0
 127521               Avenida Antonino Dias Bastos     18    88.0       18.00            100.0
 115728                       Rua Pandiá Calógeras     18   109.0       16.51             50.0
 65831                                                 14    33.0       14.00             93.0
-arquivo: data/regioes/ruas_celulares_sorocaba.geojson 1.0 MB
 -- roubos_furtos: 18337 pontos
 boletins associados a uma rua: 17524 de 18337 (95.6%)
 int_transeunte: {0: 9333, 1: 674, 2: 84, 3: 32, 4: 11, 5: 10}
@@ -370,8 +351,7 @@ trechos com registro: 10144 {'1 Muito baixa': 8965, '2 Baixa': 892, '3 Média': 
 97435       Rua Francisco de Barros Leite     49    46.0       49.00            100.0
 114652    Avenida Doutor Afonso Vergueiro     46    99.0       46.00             96.0
 42409           Rua Doutor Júlio de Faria     44    97.0       44.00            100.0
-arquivo: data/regioes/ruas_roubos_furtos_sorocaba.geojson 7.1 MB
-sorocaba: 18 s
+sorocaba: 25 s
 
 == Vale do Paraíba e Litoral Norte (DEINTER 1, S. J. dos Campos): 21494 pontos | caixa -46.18,-23.85,-44.75,-22.52
 segmentos na caixa: 144826 | a até 300 m de um boletim: 90952
@@ -388,7 +368,6 @@ trechos com registro: 2476 {'1 Muito baixa': 2032, '2 Baixa': 294, '3 Média': 1
 120507                    Avenida Júlio Prestes     14    51.0       14.00             71.0
 99088   Rodovia Doutor Manoel Hyppolito do Rego     12   103.0       11.65            100.0
 86354                    Avenida Arcênio Riemma     14   124.0       11.29             86.0
-arquivo: data/regioes/ruas_celulares_vale_paraiba.geojson 1.2 MB
 -- roubos_furtos: 17876 pontos
 boletins associados a uma rua: 17291 de 17876 (96.7%)
 int_transeunte: {0: 9382, 1: 752, 2: 123, 3: 37, 4: 15, 5: 4}
@@ -407,23 +386,22 @@ trechos com registro: 10313 {'1 Muito baixa': 9022, '2 Baixa': 989, '3 Média': 
 99088   Rodovia Doutor Manoel Hyppolito do Rego     28   103.0       27.18            100.0
 125955                       Avenida Godoy Neto     26    76.0       26.00             96.0
 53944                         Praça Afonso Pena     26    74.0       26.00            100.0
-arquivo: data/regioes/ruas_roubos_furtos_vale_paraiba.geojson 7.3 MB
-vale_paraiba: 17 s
+vale_paraiba: 23 s
+celulares: capital com 43542 trechos
+ruas_celulares_estado.geojson: 83057 trechos, 51 MB sem compactar, 50.6 MB no disco {'capital': 43542, 'grande_sp': 18444, 'campinas': 4412, 'baixada_santista': 4191, 'ribeirao_preto': 2721, 'vale_paraiba': 2476, 'piracicaba': 2299, 'sorocaba': 2024, 'bauru': 1075, 'sj_rio_preto': 1045, 'pres_prudente': 453, 'aracatuba': 375}
+roubos_furtos: capital com 83019 trechos
+ruas_roubos_furtos_estado.geojson.gz: 223817 trechos, 179 MB sem compactar, 11.3 MB no disco {'capital': 83019, 'grande_sp': 49280, 'campinas': 17614, 'ribeirao_preto': 13894, 'baixada_santista': 12935, 'piracicaba': 11226, 'vale_paraiba': 10313, 'sorocaba': 10144, 'bauru': 6187, 'sj_rio_preto': 4860, 'pres_prudente': 2412, 'aracatuba': 1933}
 {
  "aracatuba": {
   "nome": "Araçatuba (DEINTER 10)",
   "celulares": {
    "pontos": 508,
    "trechos": 375,
-   "arquivo": "ruas_celulares_aracatuba.geojson",
-   "mb": 0.2,
    "municipios": 33
   },
   "roubos_furtos": {
    "pontos": 3452,
    "trechos": 1933,
-   "arquivo": "ruas_roubos_furtos_aracatuba.geojson",
-   "mb": 1.3,
    "municipios": 43
   }
  },
@@ -432,15 +410,11 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 7000,
    "trechos": 4191,
-   "arquivo": "ruas_celulares_baixada_santista.geojson",
-   "mb": 1.9,
    "municipios": 22
   },
   "roubos_furtos": {
    "pontos": 28959,
    "trechos": 12935,
-   "arquivo": "ruas_roubos_furtos_baixada_santista.geojson",
-   "mb": 8.9,
    "municipios": 25
   }
  },
@@ -449,15 +423,11 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 1430,
    "trechos": 1075,
-   "arquivo": "ruas_celulares_bauru.geojson",
-   "mb": 0.5,
    "municipios": 53
   },
   "roubos_furtos": {
    "pontos": 10341,
    "trechos": 6187,
-   "arquivo": "ruas_roubos_furtos_bauru.geojson",
-   "mb": 4.2,
    "municipios": 76
   }
  },
@@ -466,15 +436,11 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 7034,
    "trechos": 4412,
-   "arquivo": "ruas_celulares_campinas.geojson",
-   "mb": 2.1,
    "municipios": 38
   },
   "roubos_furtos": {
    "pontos": 34354,
    "trechos": 17614,
-   "arquivo": "ruas_roubos_furtos_campinas.geojson",
-   "mb": 12.4,
    "municipios": 75
   }
  },
@@ -483,15 +449,11 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 30316,
    "trechos": 18444,
-   "arquivo": "ruas_celulares_grande_sp.geojson",
-   "mb": 9.1,
    "municipios": 37
   },
   "roubos_furtos": {
    "pontos": 113845,
    "trechos": 49280,
-   "arquivo": "ruas_roubos_furtos_grande_sp.geojson",
-   "mb": 35.6,
    "municipios": 43
   }
  },
@@ -500,15 +462,11 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 3173,
    "trechos": 2299,
-   "arquivo": "ruas_celulares_piracicaba.geojson",
-   "mb": 1.1,
    "municipios": 48
   },
   "roubos_furtos": {
    "pontos": 19323,
    "trechos": 11226,
-   "arquivo": "ruas_roubos_furtos_piracicaba.geojson",
-   "mb": 7.7,
    "municipios": 59
   }
  },
@@ -517,15 +475,11 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 638,
    "trechos": 453,
-   "arquivo": "ruas_celulares_pres_prudente.geojson",
-   "mb": 0.2,
    "municipios": 42
   },
   "roubos_furtos": {
    "pontos": 4253,
    "trechos": 2412,
-   "arquivo": "ruas_roubos_furtos_pres_prudente.geojson",
-   "mb": 1.7,
    "municipios": 66
   }
  },
@@ -534,15 +488,11 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 4469,
    "trechos": 2721,
-   "arquivo": "ruas_celulares_ribeirao_preto.geojson",
-   "mb": 1.2,
    "municipios": 80
   },
   "roubos_furtos": {
    "pontos": 25365,
    "trechos": 13894,
-   "arquivo": "ruas_roubos_furtos_ribeirao_preto.geojson",
-   "mb": 9.6,
    "municipios": 95
   }
  },
@@ -551,15 +501,11 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 1703,
    "trechos": 1045,
-   "arquivo": "ruas_celulares_sj_rio_preto.geojson",
-   "mb": 0.5,
    "municipios": 73
   },
   "roubos_furtos": {
    "pontos": 9723,
    "trechos": 4860,
-   "arquivo": "ruas_roubos_furtos_sj_rio_preto.geojson",
-   "mb": 3.4,
    "municipios": 95
   }
  },
@@ -568,15 +514,11 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 3083,
    "trechos": 2024,
-   "arquivo": "ruas_celulares_sorocaba.geojson",
-   "mb": 1.0,
    "municipios": 67
   },
   "roubos_furtos": {
    "pontos": 18337,
    "trechos": 10144,
-   "arquivo": "ruas_roubos_furtos_sorocaba.geojson",
-   "mb": 7.1,
    "municipios": 79
   }
  },
@@ -585,16 +527,24 @@ vale_paraiba: 17 s
   "celulares": {
    "pontos": 3515,
    "trechos": 2476,
-   "arquivo": "ruas_celulares_vale_paraiba.geojson",
-   "mb": 1.2,
    "municipios": 33
   },
   "roubos_furtos": {
    "pontos": 17876,
    "trechos": 10313,
-   "arquivo": "ruas_roubos_furtos_vale_paraiba.geojson",
-   "mb": 7.3,
    "municipios": 36
+  }
+ },
+ "_estado": {
+  "celulares": {
+   "arquivo": "ruas_celulares_estado.geojson",
+   "trechos": 83057,
+   "mb": 50.6
+  },
+  "roubos_furtos": {
+   "arquivo": "ruas_roubos_furtos_estado.geojson.gz",
+   "trechos": 223817,
+   "mb": 11.3
   }
  },
  "_periodo": {
