@@ -38270,7 +38270,7 @@ lat,lon,data,hora,faixa,crime,tipo,celular,bairro,local
 -23.47531918955081,-46.62376854878828,2025-12-29,21:25,Noite,roubo,outros,1,Mandaqui,Via Pública
 -23.48180820756801,-46.63146782454459,2025-12-30,11:10,Manhã,roubo,outros,0,Mandaqui,Via Pública
 -23.37415466099998,-46.57563867499994,2025-12-29,20:15,Noite,roubo,outros,0,Tremembe,Via Pública
--23.4703429,-46.6098669,2025-11-26,21:00,Noite,roubo,veiculo,0,Barro Branco (Zona Norte),Via Pública
+-23.4703429,-46.6098669,2025-11-26,21:00,Noite,roubo,veiculo,1,Barro Branco (Zona Norte),Via Pública
 -23.484827,-46.691406,2025-11-29,,Manhã,furto,outros,0,Itaberaba,Outros
 -23.50089957459016,-46.69757615678282,2025-11-29,,Tarde,furto,outros,1,Freguesia Do O,Via Pública
 -23.48976979723708,-46.68663378603013,2025-11-25,18:30,Noite,furto,outros,0,Freguesia Do O,Via Pública
@@ -94297,7 +94297,7 @@ lat,lon,data,hora,faixa,crime,tipo,celular,bairro,local
 -23.69101255505548,-46.78684494088131,2026-02-19,,Madrugada,roubo,outros,1,Jardim Angela,Via Pública
 -23.6959347,-46.7837736,2026-01-26,04:34,Madrugada,roubo,transeunte,1,Parque Novo Santo Amaro,Via Pública
 -23.69158975225283,-46.77742870505872,2026-02-22,21:30,Noite,roubo,outros,1,Jardim Angela,Via Pública
--23.6970717,-46.79933519999999,2026-02-23,,,roubo,outros,0,Jardim Guaruja,Via Pública
+-23.6970717,-46.79933519999999,2026-02-23,,,roubo,outros,1,Jardim Guaruja,Via Pública
 -23.68644014283984,-46.77820669921222,2026-02-23,22:10,Noite,roubo,outros,1,Jardim Angela,Via Pública
 -23.67677812221091,-46.7826967878935,2026-02-23,22:05,Noite,roubo,outros,0,Capao Redondo,Via Pública
 -23.6863160769312,-46.78504038147427,2026-02-24,00:00,Madrugada,roubo,outros,0,Capao Redondo,Via Pública
@@ -272686,7 +272686,7 @@ lat,lon,data,hora,faixa,crime,tipo,celular,bairro,local
 -23.5745275,-46.63762879999999,2026-09-25,,Madrugada,furto,outros,0,Liberdade,Via Pública
 -23.5928,-46.6304,2026-09-28,18:00,Noite,furto,outros,1,Vila Mariana,Via Pública
 -23.5622622,-46.6213099,2026-09-28,,Noite,furto,outros,0,Cambuci,Via Pública
--23.566381,-46.6268942,2026-09-28,04:00,Madrugada,furto,outros,0,Aclimação,Via Pública
+-23.566381,-46.6268942,2026-09-28,04:00,Madrugada,furto,outros,1,Aclimação,Via Pública
 -23.5731947,-46.6327034,2026-09-29,,Tarde,furto,outros,1,Aclimação,Via Pública
 -23.5814208,-46.6353891,2026-08-18,22:54,Noite,furto,outros,0,Vila Mariana,Via Pública
 -23.5814208,-46.6353891,2026-09-29,22:55,Noite,furto,outros,0,Vila Mariana,Via Pública

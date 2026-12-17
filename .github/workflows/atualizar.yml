@@ -41,6 +41,11 @@ jobs:
         run: |
           python scripts/gerar_total.py data 2>&1 | tee data/ultima_execucao_total.log; [ ${PIPESTATUS[0]} = 0 ] || exit 1
           python scripts/gerar_ruas.py data/ocorrencias_roubos_furtos_sp_12m.csv data/ruas_roubos_furtos_sp.geojson 2>&1 | tee -a data/ultima_execucao_total.log; exit ${PIPESTATUS[0]}
+      - name: Gerar ruas das demais regiões do estado
+        continue-on-error: true
+        run: |
+          mkdir -p data/regioes
+          python scripts/gerar_ruas_regioes.py data 2>&1 | tee data/regioes/ultima_execucao.log; exit ${PIPESTATUS[0]}
       - name: Publicar dados
         if: always()
         run: |

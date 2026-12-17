@@ -1,6 +1,6 @@
 {
   "fonte": "SSP-SP, SPDadosCriminais (Portal de Estatísticas)",
-  "gerado_em": "2026-12-16",
+  "gerado_em": "2026-12-17",
   "inicio": "2025-11-01",
   "fim": "2026-10-31",
   "ocorrencias": 326594,
@@ -15,5 +15,5 @@
     "transporte_coletivo": 2759,
     "carga": 1363
   },
-  "com_celular": 134808
+  "com_celular": 134811
 }

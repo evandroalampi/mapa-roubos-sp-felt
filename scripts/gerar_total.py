@@ -9,6 +9,7 @@ Saída: data/ocorrencias_roubos_furtos_sp_12m.csv (um ponto por ocorrência)
 import io, json, sys, datetime as dt
 from pathlib import Path
 import pandas as pd
+from regioes import coluna_regiao, coluna_municipio, completar_por_municipio, no_estado
 
 RAW = Path("raw")
 OUT = Path(sys.argv[1] if len(sys.argv) > 1 else "data")
@@ -28,11 +29,18 @@ arqs = sorted(RAW.glob("SPDadosCriminais_*.xlsx"))
 if not arqs:
     sys.exit("nenhuma planilha SPDadosCriminais em raw/")
 df = pd.concat([ler(f) for f in arqs], ignore_index=True)
-df = df[df.NOME_MUNICIPIO.astype(str).str.upper().str.strip() == "S.PAULO"]
 nat = df.NATUREZA_APURADA.astype(str).str.upper().str.strip()
 df = df[nat.str.startswith(("ROUBO", "FURTO"))].copy()
+df["_capital"] = df.NOME_MUNICIPIO.astype(str).str.upper().str.strip() == "S.PAULO"
+df["municipio"] = coluna_municipio(df, "NOME_MUNICIPIO_CIRCUNSCRICAO", "NOME_MUNICIPIO")
+df["regiao"] = coluna_regiao(df, "NOME_DEPARTAMENTO_CIRCUNSCRICAO", "NOME_DEPARTAMENTO")
 nat = df.NATUREZA_APURADA.astype(str).str.upper().str.strip()
-log("capital, roubos e furtos:", len(df), nat.value_counts().to_dict())
+log("estado, roubos e furtos:", len(df), "| capital:", int(df._capital.sum()), nat[df._capital].value_counts().to_dict())
+log("departamentos (circunscrição):", df.get("NOME_DEPARTAMENTO_CIRCUNSCRICAO", pd.Series(dtype=str)).value_counts().head(15).to_dict())
+sem = df.regiao == "outros"
+log("sem região pelo departamento:", int(sem.sum()), df.loc[sem, "NOME_DEPARTAMENTO"].value_counts().head(8).to_dict())
+df["regiao"] = completar_por_municipio(df.regiao, df.municipio)
+log("regiões:", df.regiao.value_counts().to_dict())
 
 chave = ["ANO_BO", "NUM_BO", "NOME_DELEGACIA"]
 antes = len(df); df = df.drop_duplicates(subset=chave + ["NATUREZA_APURADA"])
@@ -42,7 +50,7 @@ nat = df.NATUREZA_APURADA.astype(str).str.upper().str.strip()
 df["data"] = pd.to_datetime(df.DATA_OCORRENCIA_BO, errors="coerce")
 fim = df.data.max().normalize()
 # o mês mais recente pode estar incompleto: usa o último mês com ao menos 70% da média
-mens = df.groupby(df.data.dt.to_period("M")).size()
+mens = df[df._capital].groupby(df.data.dt.to_period("M")).size()
 ult = mens[mens >= 0.7 * mens.tail(6).median()].index.max()
 fim = min(fim, ult.to_timestamp(how="end").normalize())
 ini = (fim - pd.DateOffset(months=12)) + pd.Timedelta(days=1)
@@ -51,9 +59,13 @@ log(f"janela: {ini.date()} a {fim.date()} -> {len(df)} ocorrências")
 
 num = lambda s: pd.to_numeric(s.astype(str).str.replace(",", ".", regex=False), errors="coerce")
 df["lat"], df["lon"] = num(df.LATITUDE), num(df.LONGITUDE)
-ok = df.lat.between(-24.1, -23.3) & df.lon.between(-46.9, -46.3)
-log(f"com coordenada válida: {ok.sum()} de {len(df)} ({100*ok.mean():.1f}%)")
-df = df[ok].copy()
+ok = df._capital & df.lat.between(-24.1, -23.3) & df.lon.between(-46.9, -46.3)
+log(f"capital com coordenada válida: {ok.sum()} de {int(df._capital.sum())} ({100*ok.sum()/max(1, df._capital.sum()):.1f}%)")
+fora = (df.regiao != "capital") & (df.municipio != "S.PAULO") & ~ok
+ok_estado = no_estado(df.lat, df.lon)
+log(f"fora da capital: {int(fora.sum())} ocorrências, {int((fora & ok_estado).sum())} com coordenada no estado")
+df["_cap"] = ok
+df = df[ok | (fora & ok_estado)].copy()
 nat = df.NATUREZA_APURADA.astype(str).str.upper().str.strip()
 cond = df.DESCR_CONDUTA.fillna("").astype(str).str.strip().str.upper()
 
@@ -93,6 +105,11 @@ df["bairro"] = df.BAIRRO.fillna("").astype(str).str.title()
 df["local"] = df.DESCR_TIPOLOCAL.fillna("").astype(str).str.title()
 cols = ["lat", "lon", "data", "hora", "faixa", "crime", "tipo", "celular", "bairro", "local"]
 OUT.mkdir(exist_ok=True)
+df["municipio"] = df.municipio.str.title()
+est = df[~df._cap]
+est.assign(data=est.data.dt.date)[cols + ["municipio", "regiao"]].to_csv(RAW / "pontos_total_estado.csv", index=False)
+log(f"pontos fora da capital gravados: {len(est)}", est.regiao.value_counts().to_dict())
+df = df[df._cap].copy()
 df.assign(data=df.data.dt.date)[cols].to_csv(OUT / "ocorrencias_roubos_furtos_sp_12m.csv", index=False)
 meta = {"fonte": "SSP-SP, SPDadosCriminais (Portal de Estatísticas)", "gerado_em": str(dt.date.today()),
         "inicio": str(ini.date()), "fim": str(fim.date()), "ocorrencias": int(len(df)),
