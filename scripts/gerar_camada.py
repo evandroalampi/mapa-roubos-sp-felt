@@ -10,6 +10,7 @@ Saídas (pasta data/):
 import io, json, re, sys, datetime as dt
 from pathlib import Path
 import pandas as pd, requests, h3
+from regioes import coluna_regiao, coluna_municipio, no_estado, NOMES
 
 BASE = "https://www.ssp.sp.gov.br/assets/estatistica/transparencia/baseDados/celularesSub/CelularesSubtraidos_{ano}.xlsx"
 RES = 9
@@ -64,9 +65,13 @@ df = pd.concat(partes, ignore_index=True)
 
 mun = pega(df, "NOME_MUNICIPIO", "CIDADE", "MUNICIPIO").astype(str).str.upper().str.strip()
 log("municípios mais frequentes:", mun.value_counts().head(5).to_dict())
-capital = mun.str.fullmatch(r"S(AO|ÃO|\.)\s?PAULO")
-df = df[capital].copy()
-log("linhas na capital:", len(df))
+df["_capital"] = mun.str.fullmatch(r"S(AO|ÃO|\.)\s?PAULO")
+log("linhas na capital:", int(df._capital.sum()))
+# estado inteiro: município e região do local do fato (circunscrição)
+df["municipio"] = coluna_municipio(df, "NOME_MUNICIPIO_CIRC", "NOME_MUNICIPIO")
+df["regiao"] = coluna_regiao(df, "NOME_DEPARTAMENTO_CIRC", "NOME_DEPARTAMENTO")
+log("departamentos (circunscrição):", df.get("NOME_DEPARTAMENTO_CIRC", pd.Series(dtype=str)).value_counts().head(15).to_dict())
+log("regiões:", df.regiao.value_counts().to_dict())
 
 rub = pega(df, "RUBRICA").astype(str).str.upper()
 log("RUBRICA:", rub.value_counts().head(8).to_dict())
@@ -86,9 +91,22 @@ df = df[(df.data >= ini) & (df.data <= fim)]
 log(f"janela de 12 meses: {ini.date()} a {fim.date()} -> {len(df)} boletins")
 
 df["lat"], df["lon"] = num(pega(df, "LATITUDE")), num(pega(df, "LONGITUDE"))
-ok = df.lat.between(-24.1, -23.3) & df.lon.between(-46.9, -46.3) & ~((df.lat == 0) | (df.lon == 0))
-log(f"com coordenada válida: {ok.sum()} de {len(df)} ({100*ok.mean():.1f}%)")
-df = df[ok].copy()
+ok_estado = no_estado(df.lat, df.lon)
+fora_capital = (df.regiao != "capital") & (df.municipio != "S.PAULO")
+# cobertura de coordenadas por município, fora da capital
+cob = (df[fora_capital].assign(com_coord=ok_estado[fora_capital])
+       .groupby(["regiao", "municipio"]).agg(boletins=("com_coord", "size"), com_coordenada=("com_coord", "sum")))
+cob["pct_coordenada"] = (100 * cob.com_coordenada / cob.boletins).round(1)
+cob = cob.reset_index().sort_values("boletins", ascending=False)
+cob["regiao_nome"] = cob.regiao.map(NOMES)
+(OUT / "regioes").mkdir(exist_ok=True)
+cob.to_csv(OUT / "regioes" / "cobertura_celulares.csv", index=False)
+log(f"fora da capital: {int(fora_capital.sum())} boletins, {int((fora_capital & ok_estado).sum())} com coordenada no estado")
+log("cobertura por região:", cob.groupby("regiao")[["boletins", "com_coordenada"]].sum().to_dict("index"))
+ok = df._capital & df.lat.between(-24.1, -23.3) & df.lon.between(-46.9, -46.3) & ~((df.lat == 0) | (df.lon == 0))
+log(f"capital com coordenada válida: {ok.sum()} de {int(df._capital.sum())} ({100*ok.sum()/max(1, df._capital.sum()):.1f}%)")
+df["_cap"] = ok
+df = df[ok | (fora_capital & ok_estado)].copy()
 
 per = df["DESCR_PERIODO"].fillna("").astype(str).str.strip().str.upper() if "DESCR_PERIODO" in df.columns else pd.Series("", index=df.index)
 log("DESCR_PERIODO:", per.value_counts().head(6).to_dict())
@@ -110,6 +128,12 @@ df["noite"] = df["faixa"].isin(["Noite", "Madrugada"])
 log("boletins com hora:", int(hh.notna().sum()), "| faixa:", df.faixa.value_counts().to_dict())
 df["bairro"] = df["BAIRRO"].fillna("").astype(str).str.title() if "BAIRRO" in df.columns else ""
 df["local"] = df["DESCR_SUBTIPOLOCAL"].astype(str).str.title() if "DESCR_SUBTIPOLOCAL" in df.columns else ""
+df["municipio"] = df.municipio.str.title()
+cols = ["lat", "lon", "tipo", "data", "hora", "faixa", "bairro", "local"]
+est = df[~df._cap]
+est.assign(data=est.data.dt.date)[cols + ["municipio", "regiao"]].to_csv("raw/pontos_celulares_estado.csv", index=False)
+log(f"pontos fora da capital gravados: {len(est)}")
+df = df[df._cap].copy()
 df["h3"] = [h3.latlng_to_cell(a, b, RES) for a, b in zip(df.lat, df.lon)]
 
 pts = df.groupby(["lat", "lon"]).size()
@@ -136,7 +160,6 @@ for h, r in g.iterrows():
             "percentil": float(r.rank_pct), "inicio": str(ini.date()), "fim": str(fim.date())}})
 (OUT / "roubos_celulares_sp_h3r9.geojson").write_text(json.dumps({"type": "FeatureCollection", "features": feats}, separators=(",", ":")))
 
-cols = ["lat", "lon", "tipo", "data", "hora", "faixa", "bairro", "local"]
 df.assign(data=df.data.dt.date)[cols].to_csv(OUT / "ocorrencias_celulares_sp_12m.csv", index=False)
 
 meta = {"fonte": "SSP-SP, Celulares subtraídos (Portal de Estatísticas)", "gerado_em": str(hoje),

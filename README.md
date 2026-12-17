@@ -16,6 +16,32 @@ com os últimos 12 meses disponíveis na cidade de São Paulo.
 
 As URLs só funcionam com o repositório **público**.
 
+## Demais cidades do estado (por região)
+
+Fora da capital, as camadas de ruas são geradas por região (departamento da Polícia Civil do local do fato),
+em `data/regioes/`. Os campos são os mesmos das camadas da capital, mais `municipio`. O risco por pedestre
+só existe na Grande SP (a Pesquisa OD cobre apenas a Região Metropolitana).
+
+URL: `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/regioes/ruas_<base>_<regiao>.geojson`,
+com `<base>` = `celulares` ou `roubos_furtos` e `<regiao>`:
+
+| regiao | área |
+|---|---|
+| grande_sp | Grande São Paulo sem a capital (DEMACRO) |
+| vale_paraiba | Vale do Paraíba e Litoral Norte (DEINTER 1, S. J. dos Campos) |
+| campinas | Campinas (DEINTER 2) |
+| ribeirao_preto | Ribeirão Preto (DEINTER 3) |
+| bauru | Bauru (DEINTER 4) |
+| sj_rio_preto | São José do Rio Preto (DEINTER 5) |
+| baixada_santista | Baixada Santista e Vale do Ribeira (DEINTER 6) |
+| sorocaba | Sorocaba (DEINTER 7) |
+| pres_prudente | Presidente Prudente (DEINTER 8) |
+| piracicaba | Piracicaba (DEINTER 9) |
+| aracatuba | Araçatuba (DEINTER 10) |
+
+`data/regioes/cobertura_celulares.csv` mostra, por município, quantos boletins de celular têm coordenada,
+e `data/regioes/resumo.json` traz pontos, trechos e tamanho de cada arquivo.
+
 ## Campos dos hexágonos (H3 resolução 9, ~175 m de lado)
 
 | campo | significado |
