@@ -19725,12 +19725,10 @@ lat,lon,tipo,data,hora,faixa,bairro,local
 -23.6042690259166,-46.5360548723333,roubo,2025-12-27,07:15,Manhã,Sao Lucas,Via Pública
 -23.601749707,-46.5259504489999,roubo,2025-12-26,19:30,Noite,Sapopemba,Via Pública
 -23.6064506,-46.5077001,furto,2025-12-29,,Manhã,Conjunto Habitacional Teotonio Vilela,Metroviário E Ferroviário Metropolitano
--23.5146947,-46.5784256,roubo,2025-12-12,18:30,Noite,Parque Novo Mundo,Acostamento
 -23.4799661019999,-46.4686385009999,roubo,2025-12-29,22:15,Noite,Cumbica,Via Pública
 -23.4846371,-46.3769061,furto,2025-12-11,,Tarde,Jardim Miragaia,Via Pública
 -23.5776944,-46.7909831,roubo,2025-12-12,05:30,Madrugada,Jardim Boa Vista (Zona Oeste),Via Pública
 -23.582764566,-46.794611204,roubo,2025-12-09,,Noite,Conceicao,Outros
--23.5776944,-46.7909831,roubo,2025-12-18,,Madrugada,Jardim Boa Vista (Zona Oeste),Via Pública
 -23.6499636077365,-46.5944550595743,roubo,2025-12-09,,Manhã,Sacoma,Via Pública
 -23.6085332,-46.5461158,furto,2025-12-29,19:00,Noite,Vila California,Via Pública
 -23.6496448,-46.7927802,roubo,2025-12-03,00:30,Madrugada,Pirajussara,Via Pública
@@ -74846,7 +74844,6 @@ lat,lon,tipo,data,hora,faixa,bairro,local
 -23.4799661019999,-46.4686385009999,roubo,2026-05-05,17:40,Tarde,Cumbica,Acostamento
 -23.4799661019999,-46.4686385009999,roubo,2026-05-05,20:01,Noite,Cumbica,Via Pública
 -23.4799661019999,-46.4686385009999,roubo,2026-05-19,21:00,Noite,Cumbica,Acostamento
--23.4799661019999,-46.4686385009999,roubo,2026-05-26,21:50,Noite,Cumbica,Via Pública
 -23.5622567,-46.7734395,roubo,2026-05-24,15:50,Tarde,Jardim D'Abril,Via Pública
 -23.7327934,-46.7976082,roubo,2026-05-02,21:00,Noite,Chácara Sonho Azul,Via Pública
 -23.596721728,-46.759334867,roubo,2026-05-19,17:10,Tarde,Centro,Via Pública
@@ -134848,7 +134845,6 @@ lat,lon,tipo,data,hora,faixa,bairro,local
 -23.6252206,-46.4800433,roubo,2026-10-13,,Noite,Jardim Sonia Maria,Via Pública
 -23.6252206,-46.4800433,roubo,2026-10-13,20:05,Noite,Jardim Sonia Maria,Via Pública
 -23.7236429,-46.7899234,roubo,2026-10-08,01:30,Madrugada,Parque Santa Barbara,Via Pública
--23.789473,-46.7220894,roubo,2026-10-27,13:40,Tarde,Jardim Santa Júlia,Via Pública
 -23.6239544,-46.7690257,roubo,2026-10-24,,Tarde,Jardim Sao Mateus,Via Pública
 -23.6290562,-46.6614385,furto,2026-10-07,10:06,Manhã,Campo Belo,Aeroportuário
 -23.6256024,-46.6584716,furto,2026-10-16,,Tarde,Campo Belo,Via Pública

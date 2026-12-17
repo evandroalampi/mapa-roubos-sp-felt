@@ -1,26 +1,30 @@
 SPDadosCriminais_2025.xlsx: abas ['JAN-JUN_2025', 'JUL-DEZ_2025'], 1161132 linhas
 SPDadosCriminais_2026.xlsx: abas ['JAN-JUN_2026', 'JUL-DEZ_2026'], 910861 linhas
-capital, roubos e furtos: 702611 {'FURTO - OUTROS': 447758, 'ROUBO - OUTROS': 166497, 'FURTO DE VEÍCULO': 69802, 'ROUBO DE VEÍCULO': 15625, 'ROUBO DE CARGA': 2717, 'FURTO DE CARGA': 212}
-dedupe por BO + natureza: 702611 -> 702611
-janela: 2025-11-01 a 2026-10-31 -> 361220 ocorrências
-com coordenada válida: 326594 de 361220 (90.4%)
-tipos: {'outros': 249224, 'veiculo': 39835, 'transeunte': 21388, 'estabelecimento': 6163, 'interior_veiculo': 5862, 'transporte_coletivo': 2759, 'carga': 1363}
-condutas em 'outros': {'OUTROS': 137837, '': 109068, 'FIOS E CABOS': 1723, 'RESIDÊNCIA': 348, 'DERIVAÇÃO CLANDESTINA': 195, 'CONDOMÍNIO RESIDÊNCIAL': 29, 'CARGA': 20, 'VEÍCULO': 4}
-ocorrências com celular: 134808 (41.3%)
-{"fonte": "SSP-SP, SPDadosCriminais (Portal de Estatísticas)", "gerado_em": "2026-12-16", "inicio": "2025-11-01", "fim": "2026-10-31", "ocorrencias": 326594, "roubos": 86006, "furtos": 240588, "por_tipo": {"outros": 249224, "veiculo": 39835, "transeunte": 21388, "estabelecimento": 6163, "interior_veiculo": 5862, "transporte_coletivo": 2759, "carga": 1363}, "com_celular": 134808}
+estado, roubos e furtos: 1443893 | capital: 702611 {'FURTO - OUTROS': 447758, 'ROUBO - OUTROS': 166497, 'FURTO DE VEÍCULO': 69802, 'ROUBO DE VEÍCULO': 15625, 'ROUBO DE CARGA': 2717, 'FURTO DE CARGA': 212}
+departamentos (circunscrição): {'DECAP': 305874, 'DEMACRO': 113193, 'DEINTER 2 - CAMPINAS': 35500, 'DEINTER 3 - RIBEIRAO PRETO': 30824, 'DEINTER 6 - SANTOS': 30317, 'DEINTER 7 - SOROCABA': 23715, 'DEINTER 9 - PIRACICABA': 23168, 'DEINTER 1 - SAO JOSE DOS CAMPOS': 20158, 'DEINTER 4 - BAURU': 14030, 'DEINTER 5 - SAO JOSE DO RIO PRETO': 12325, 'DEINTER 8 - PRESIDENTE PRUDENTE': 6138, 'DEINTER 10 - ARAÇATUBA': 5010}
+regiões: {'outros': 561622, 'capital': 385279, 'grande_sp': 157147, 'campinas': 59289, 'ribeirao_preto': 51579, 'baixada_santista': 46067, 'piracicaba': 41341, 'sorocaba': 37893, 'vale_paraiba': 31739, 'bauru': 25959, 'sj_rio_preto': 23227, 'pres_prudente': 12419, 'aracatuba': 10332}
+dedupe por BO + natureza: 1443893 -> 1443891
+janela: 2025-11-01 a 2026-10-31 -> 732983 ocorrências
+capital com coordenada válida: 326594 de 361220 (90.4%)
+fora da capital: 370742 ocorrências, 286997 com coordenada no estado
+tipos: {'outros': 443265, 'veiculo': 85969, 'transeunte': 38995, 'estabelecimento': 25150, 'interior_veiculo': 12775, 'transporte_coletivo': 4577, 'carga': 2860}
+condutas em 'outros': {'OUTROS': 248261, '': 177192, 'FIOS E CABOS': 13474, 'RESIDÊNCIA': 3560, 'DERIVAÇÃO CLANDESTINA': 389, 'CONDOMÍNIO RESIDÊNCIAL': 303, 'CARGA': 68, 'VEÍCULO': 18}
+ocorrências com celular: 197891 (32.3%)
+pontos fora da capital gravados: 286997 {'grande_sp': 102479, 'campinas': 31566, 'baixada_santista': 26100, 'outros': 25186, 'ribeirao_preto': 23522, 'piracicaba': 18160, 'sorocaba': 17005, 'vale_paraiba': 16458, 'bauru': 9792, 'sj_rio_preto': 9268, 'pres_prudente': 4121, 'aracatuba': 3340}
+{"fonte": "SSP-SP, SPDadosCriminais (Portal de Estatísticas)", "gerado_em": "2026-12-17", "inicio": "2025-11-01", "fim": "2026-10-31", "ocorrencias": 326594, "roubos": 86006, "furtos": 240588, "por_tipo": {"outros": 249224, "veiculo": 39835, "transeunte": 21388, "estabelecimento": 6163, "interior_veiculo": 5862, "transporte_coletivo": 2759, "carga": 1363}, "com_celular": 134811}
 limite da cidade: 1524 km²
 segmentos na cidade: 185168
 trechos: 235784
 boletins associados a uma rua: 317218 de 326594 (97.1%)
+trechos com registro dentro de zonas OD: 99.9%
 taxa média: 43.75 casos por milhão de passagens de pedestres
 int_transeunte: {0: 72928, 1: 6926, 2: 1541, 3: 878, 4: 462, 5: 284}
 int_veiculo: {0: 58274, 1: 17713, 2: 4019, 3: 2155, 4: 695, 5: 163}
 int_interior_veiculo: {0: 78871, 1: 3376, 2: 480, 3: 201, 4: 68, 5: 23}
 int_estabelecimento: {0: 79090, 1: 2943, 2: 573, 3: 291, 4: 100, 5: 22}
 int_transporte_coletivo: {0: 81432, 1: 1200, 2: 190, 3: 121, 4: 53, 5: 23}
-int_celular: {0: 39551, 1: 25498, 2: 7570, 3: 5219, 4: 2865, 5: 2316}
-trechos com registro: 83019 | arquivo: 63.5 MB
-{'1 Muito baixa': 55032, '2 Baixa': 16414, '3 Média': 7659, '4 Alta': 2941, '5 Muito alta': 973}
+int_celular: {0: 39549, 1: 25499, 2: 7571, 3: 5219, 4: 2865, 5: 2316}
+trechos com registro: 83019 {'1 Muito baixa': 55032, '2 Baixa': 16414, '3 Média': 7659, '4 Alta': 2941, '5 Muito alta': 973}
 {'1 Muito baixo': 5931, '2 Baixo': 54619, '3 Médio': 16262, '4 Alto': 4506, '5 Muito alto': 1701}
                                nome  casos  pedestres_dia  risco_indice
 160382                 Praça da Luz    857          229.0        151.86
@@ -40,3 +44,4 @@ trechos com registro: 83019 | arquivo: 63.5 MB
 168831                  Rua Catiguá    326    95.0      326.00             94.0
 160387                     Rua Mauá    449   141.0      318.44             92.0
 62951                Rua Édson Dias    341   114.0      299.12             45.0
+arquivo: data/ruas_roubos_furtos_sp.geojson 63.5 MB

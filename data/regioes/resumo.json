@@ -1,0 +1,199 @@
+{
+  "aracatuba": {
+    "nome": "Araçatuba (DEINTER 10)",
+    "celulares": {
+      "pontos": 508,
+      "trechos": 375,
+      "arquivo": "ruas_celulares_aracatuba.geojson",
+      "mb": 0.2,
+      "municipios": 33
+    },
+    "roubos_furtos": {
+      "pontos": 3329,
+      "trechos": 1841,
+      "arquivo": "ruas_roubos_furtos_aracatuba.geojson",
+      "mb": 1.2,
+      "municipios": 43
+    }
+  },
+  "baixada_santista": {
+    "nome": "Baixada Santista e Vale do Ribeira (DEINTER 6, Santos)",
+    "celulares": {
+      "pontos": 6987,
+      "trechos": 4182,
+      "arquivo": "ruas_celulares_baixada_santista.geojson",
+      "mb": 1.9,
+      "municipios": 22
+    },
+    "roubos_furtos": {
+      "pontos": 25924,
+      "trechos": 11585,
+      "arquivo": "ruas_roubos_furtos_baixada_santista.geojson",
+      "mb": 8.0,
+      "municipios": 25
+    }
+  },
+  "bauru": {
+    "nome": "Bauru (DEINTER 4)",
+    "celulares": {
+      "pontos": 1430,
+      "trechos": 1075,
+      "arquivo": "ruas_celulares_bauru.geojson",
+      "mb": 0.5,
+      "municipios": 53
+    },
+    "roubos_furtos": {
+      "pontos": 9757,
+      "trechos": 5794,
+      "arquivo": "ruas_roubos_furtos_bauru.geojson",
+      "mb": 4.0,
+      "municipios": 75
+    }
+  },
+  "campinas": {
+    "nome": "Campinas (DEINTER 2)",
+    "celulares": {
+      "pontos": 7021,
+      "trechos": 4407,
+      "arquivo": "ruas_celulares_campinas.geojson",
+      "mb": 2.1,
+      "municipios": 38
+    },
+    "roubos_furtos": {
+      "pontos": 31337,
+      "trechos": 16123,
+      "arquivo": "ruas_roubos_furtos_campinas.geojson",
+      "mb": 11.4,
+      "municipios": 78
+    }
+  },
+  "grande_sp": {
+    "nome": "Grande São Paulo sem a capital (DEMACRO)",
+    "celulares": {
+      "pontos": 30009,
+      "trechos": 18429,
+      "arquivo": "ruas_celulares_grande_sp.geojson",
+      "mb": 9.1,
+      "municipios": 37
+    },
+    "roubos_furtos": {
+      "pontos": 102174,
+      "trechos": 44553,
+      "arquivo": "ruas_roubos_furtos_grande_sp.geojson",
+      "mb": 32.2,
+      "municipios": 44
+    }
+  },
+  "piracicaba": {
+    "nome": "Piracicaba (DEINTER 9)",
+    "celulares": {
+      "pontos": 3173,
+      "trechos": 2299,
+      "arquivo": "ruas_celulares_piracicaba.geojson",
+      "mb": 1.1,
+      "municipios": 48
+    },
+    "roubos_furtos": {
+      "pontos": 18104,
+      "trechos": 10427,
+      "arquivo": "ruas_roubos_furtos_piracicaba.geojson",
+      "mb": 7.2,
+      "municipios": 59
+    }
+  },
+  "pres_prudente": {
+    "nome": "Presidente Prudente (DEINTER 8)",
+    "celulares": {
+      "pontos": 638,
+      "trechos": 453,
+      "arquivo": "ruas_celulares_pres_prudente.geojson",
+      "mb": 0.2,
+      "municipios": 42
+    },
+    "roubos_furtos": {
+      "pontos": 4112,
+      "trechos": 2310,
+      "arquivo": "ruas_roubos_furtos_pres_prudente.geojson",
+      "mb": 1.6,
+      "municipios": 66
+    }
+  },
+  "ribeirao_preto": {
+    "nome": "Ribeirão Preto (DEINTER 3)",
+    "celulares": {
+      "pontos": 4469,
+      "trechos": 2721,
+      "arquivo": "ruas_celulares_ribeirao_preto.geojson",
+      "mb": 1.2,
+      "municipios": 80
+    },
+    "roubos_furtos": {
+      "pontos": 23442,
+      "trechos": 12889,
+      "arquivo": "ruas_roubos_furtos_ribeirao_preto.geojson",
+      "mb": 8.9,
+      "municipios": 95
+    }
+  },
+  "sj_rio_preto": {
+    "nome": "São José do Rio Preto (DEINTER 5)",
+    "celulares": {
+      "pontos": 1703,
+      "trechos": 1045,
+      "arquivo": "ruas_celulares_sj_rio_preto.geojson",
+      "mb": 0.5,
+      "municipios": 73
+    },
+    "roubos_furtos": {
+      "pontos": 9235,
+      "trechos": 4572,
+      "arquivo": "ruas_roubos_furtos_sj_rio_preto.geojson",
+      "mb": 3.2,
+      "municipios": 95
+    }
+  },
+  "sorocaba": {
+    "nome": "Sorocaba (DEINTER 7)",
+    "celulares": {
+      "pontos": 3083,
+      "trechos": 2024,
+      "arquivo": "ruas_celulares_sorocaba.geojson",
+      "mb": 1.0,
+      "municipios": 67
+    },
+    "roubos_furtos": {
+      "pontos": 16969,
+      "trechos": 9378,
+      "arquivo": "ruas_roubos_furtos_sorocaba.geojson",
+      "mb": 6.6,
+      "municipios": 78
+    }
+  },
+  "vale_paraiba": {
+    "nome": "Vale do Paraíba e Litoral Norte (DEINTER 1, S. J. dos Campos)",
+    "celulares": {
+      "pontos": 3515,
+      "trechos": 2476,
+      "arquivo": "ruas_celulares_vale_paraiba.geojson",
+      "mb": 1.2,
+      "municipios": 33
+    },
+    "roubos_furtos": {
+      "pontos": 16369,
+      "trechos": 9441,
+      "arquivo": "ruas_roubos_furtos_vale_paraiba.geojson",
+      "mb": 6.6,
+      "municipios": 36
+    }
+  },
+  "_periodo": {
+    "celulares": {
+      "inicio": "2025-11-01",
+      "fim": "2026-10-31"
+    },
+    "roubos_furtos": {
+      "inicio": "2025-11-01",
+      "fim": "2026-10-31"
+    }
+  }
+}

@@ -6,28 +6,33 @@
 2026: 288349 linhas; colunas: ID_DELEGACIA, NOME_DEPARTAMENTO, NOME_SECCIONAL, NOME_DELEGACIA, NOME_MUNICIPIO, ANO_BO, NUM_BO, VERSAO, NOME_DEPARTAMENTO_CIRC, NOME_SECCIONAL_CIRC, NOME_DELEGACIA_CIRC, NOME_MUNICIPIO_CIRC, DATA_OCORRENCIA_BO, HORA_OCORRENCIA, DESCRICAO_APRESENTACAO, DATAHORA_REGISTRO_BO, DATA_COMUNICACAO_BO, DATAHORA_IMPRESSAO_BO, DESCR_PERIODO, AUTORIA_BO, FLAG_INTOLERANCIA, TIPO_INTOLERANCIA, FLAG_FLAGRANTE, FLAG_STATUS, DESC_LEI, FLAG_ATO_INFRACIONAL, RUBRICA, DESCR_CONDUTA, DESDOBRAMENTO, CIRCUNSTANCIA, DESCR_TIPOLOCAL, DESCR_SUBTIPOLOCAL, CIDADE, BAIRRO, CEP, LOGRADOURO_VERSAO, LOGRADOURO, NUMERO_LOGRADOURO, LATITUDE, LONGITUDE, CONT_OBJETO, DESCR_MODO_OBJETO, DESCR_TIPO_OBJETO, DESCR_SUBTIPO_OBJETO, DESCR_UNIDADE, QUANTIDADE_OBJETO, MARCA_OBJETO, FLAG_BLOQUEIO, FLAG_DESBLOQUEIO, MES_REGISTRO_BO, ANO_REGISTRO_BO, CMD, BTL, CIA, COD IBGE
 municípios mais frequentes: {'S.PAULO': 386306, 'GUARULHOS': 18782, 'CAMPINAS': 15583, 'S.ANDRE': 13384, 'OSASCO': 12024}
 linhas na capital: 386306
-RUBRICA: {'FURTO (ART. 155)': 193110, 'ROUBO (ART. 157)': 132830, 'PERDA/EXTRAVIO': 41563, 'LOCALIZAÇÃO/APREENSÃO E ENTREGA DE VEÍCULO': 4125, 'ESTELIONATO (ART. 171)': 2298, 'OUTROS NÃO CRIMINAL': 2221, 'LOCALIZAÇÃO/APREENSÃO DE VEÍCULO': 1146, 'LESÃO CORPORAL (ART. 129)': 936}
-dedupe por ['ANO_BO', 'NUM_BO', 'NOME_DELEGACIA']: 325962 -> 287286 boletins
-janela de 12 meses: 2025-11-01 a 2026-10-31 -> 149042 boletins
-com coordenada válida: 134853 de 149042 (90.5%)
-DESCR_PERIODO: {'': 81132, 'A NOITE': 16118, 'A TARDE': 15373, 'PELA MANHÃ': 12887, 'DE MADRUGADA': 8960, 'EM HORA INCERTA': 383}
+departamentos (circunscrição): {'DECAP': 386561, 'DEMACRO': 124089, 'DEINTER 2 - CAMPINAS': 33051, 'DEINTER 6 - SANTOS': 30010, 'DEINTER 3 - RIBEIRAO PRETO': 21408, 'DEINTER 1 - SAO JOSE DOS CAMPOS': 17432, 'DEINTER 9 - PIRACICABA': 17257, 'DEINTER 7 - SOROCABA': 17116, 'DEINTER 4 - BAURU': 8284, 'DEINTER 5 - SAO JOSE DO RIO PRETO': 8009, 'DEINTER 8 - PRESIDENTE PRUDENTE': 4042, 'DEINTER 10 - ARAÇATUBA': 3185, 'DOPE-DEPTO OP POL ESTRAT.': 1537, 'PRODESP': 2, 'DIPOL - DEPTO DE INTELIGENCIA': 1}
+regiões: {'capital': 386561, 'grande_sp': 124089, 'campinas': 33051, 'baixada_santista': 30010, 'ribeirao_preto': 21408, 'vale_paraiba': 17432, 'piracicaba': 17257, 'sorocaba': 17116, 'bauru': 8284, 'sj_rio_preto': 8009, 'pres_prudente': 4042, 'aracatuba': 3185, 'outros': 1540}
+RUBRICA: {'FURTO (ART. 155)': 301231, 'ROUBO (ART. 157)': 228322, 'PERDA/EXTRAVIO': 95426, 'LOCALIZAÇÃO/APREENSÃO E ENTREGA DE VEÍCULO': 10150, 'OUTROS NÃO CRIMINAL': 4831, 'ESTELIONATO (ART. 171)': 4061, 'LESÃO CORPORAL (ART. 129)': 3006, 'LOCALIZAÇÃO/APREENSÃO DE VEÍCULO': 2819}
+dedupe por ['ANO_BO', 'NUM_BO', 'NOME_DELEGACIA']: 529650 -> 443543 boletins
+janela de 12 meses: 2025-11-01 a 2026-10-31 -> 225682 boletins
+fora da capital: 76487 boletins, 63077 com coordenada no estado
+cobertura por região: {'aracatuba': {'boletins': 819, 'com_coordenada': 508}, 'baixada_santista': {'boletins': 8342, 'com_coordenada': 7007}, 'bauru': {'boletins': 2150, 'com_coordenada': 1432}, 'campinas': {'boletins': 8315, 'com_coordenada': 7024}, 'grande_sp': {'boletins': 34272, 'com_coordenada': 30149}, 'outros': {'boletins': 356, 'com_coordenada': 347}, 'piracicaba': {'boletins': 4252, 'com_coordenada': 3177}, 'pres_prudente': {'boletins': 1028, 'com_coordenada': 638}, 'ribeirao_preto': {'boletins': 5896, 'com_coordenada': 4477}, 'sj_rio_preto': {'boletins': 2324, 'com_coordenada': 1705}, 'sorocaba': {'boletins': 4222, 'com_coordenada': 3088}, 'vale_paraiba': {'boletins': 4511, 'com_coordenada': 3525}}
+capital com coordenada válida: 134849 de 149038 (90.5%)
+DESCR_PERIODO: {'': 119994, 'A NOITE': 22943, 'A TARDE': 21651, 'PELA MANHÃ': 18045, 'DE MADRUGADA': 13885, 'EM HORA INCERTA': 1310}
 amostra de horas: ['09:20:00', '11:30:00', '', '', '']
-boletins com hora: 81132 | faixa: {'Noite': 48278, 'Tarde': 37417, 'Manhã': 29272, 'Madrugada': 19503, '': 383}
+boletins com hora: 119994 | faixa: {'Noite': 69113, 'Tarde': 53869, 'Manhã': 42223, 'Madrugada': 31313, '': 1310}
+pontos fora da capital gravados: 62979
 coordenadas com 20+ boletins: 518 (somam 23507 boletins)
-{"fonte": "SSP-SP, Celulares subtraídos (Portal de Estatísticas)", "gerado_em": "2026-12-16", "inicio": "2025-11-01", "fim": "2026-10-31", "boletins": 134853, "roubos": 48844, "furtos": 86009, "hexagonos": 8331, "resolucao_h3": 9}
+{"fonte": "SSP-SP, Celulares subtraídos (Portal de Estatísticas)", "gerado_em": "2026-12-17", "inicio": "2025-11-01", "fim": "2026-10-31", "boletins": 134849, "roubos": 48840, "furtos": 86009, "hexagonos": 8330, "resolucao_h3": 9}
 top 5 hexágonos: {'89a8100c333ffff': {'total': 1248, 'roubos': 97, 'furtos': 1151, 'max_mesmo_ponto': 715}, '89a8100cc6bffff': {'total': 967, 'roubos': 94, 'furtos': 873, 'max_mesmo_ponto': 455}, '89a8100e80fffff': {'total': 944, 'roubos': 196, 'furtos': 748, 'max_mesmo_ponto': 165}, '89a8100c17bffff': {'total': 662, 'roubos': 157, 'furtos': 505, 'max_mesmo_ponto': 198}, '89a8100c173ffff': {'total': 640, 'roubos': 208, 'furtos': 432, 'max_mesmo_ponto': 139}}
 limite da cidade: 1524 km²
 segmentos na cidade: 185168
 trechos: 235784
-boletins associados a uma rua: 130078 de 134853 (96.5%)
+boletins associados a uma rua: 130074 de 134849 (96.5%)
+trechos com registro dentro de zonas OD: 99.9%
 taxa média: 17.94 casos por milhão de passagens de pedestres
-trechos com registro: 43543 | arquivo: 24.8 MB
-{'1 Muito baixa': 25540, '2 Baixa': 7589, '3 Média': 6374, '4 Alta': 2714, '5 Muito alta': 1326}
-{'1 Muito baixo': 516, '2 Baixo': 29126, '3 Médio': 10748, '4 Alto': 2256, '5 Muito alto': 897}
+trechos com registro: 43542 {'1 Muito baixa': 25539, '2 Baixa': 7590, '3 Média': 6373, '4 Alta': 2714, '5 Muito alta': 1326}
+{'1 Muito baixo': 516, '2 Baixo': 29125, '3 Médio': 10748, '4 Alto': 2256, '5 Muito alto': 897}
                                nome  casos  pedestres_dia  risco_indice
 160382                 Praça da Luz    718          229.0        205.75
 83163      Avenida Mário de Andrade    470          371.0        106.57
-56613   Praça Roberto Gomes Pedrosa    220           54.0         94.32
+56613   Praça Roberto Gomes Pedrosa    220           54.0         94.33
 62951                Rua Édson Dias    291          205.0         87.67
 83180      Avenida Mário de Andrade    343          331.0         82.79
 168831                  Rua Catiguá    216          161.0         71.38
@@ -42,3 +47,4 @@ trechos com registro: 43543 | arquivo: 24.8 MB
 168831                  Rua Catiguá    216    95.0      216.00             96.0
 155581             Avenida Paulista    224   110.0      203.64             96.0
 160387                     Rua Mauá    285   141.0      202.13             92.0
+arquivo: data/ruas_celulares_sp.geojson 24.8 MB
