@@ -1,25 +1,25 @@
 bases: ['roubo-celular', 'roubo-bicicleta', 'roubo-veiculo', 'furto-celular', 'furto-bicicleta', 'furto-veiculo', 'roubo-em-transporte-coletivo', 'roubo-em-residecia', 'roubo-em-comercio', 'roubo-a-pessoa', 'furto-em-residencia', 'furto-em-transporte-coletivo', 'furto-em-comercio', 'furto-a-pessoa', 'roubo-a-pessoa-em-via-publica']
-roubo-celular: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-roubo-bicicleta: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-roubo-veiculo: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-furto-celular: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-furto-bicicleta: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-furto-veiculo: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-roubo-em-transporte-coletivo: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-roubo-em-residecia: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-roubo-em-comercio: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-roubo-a-pessoa: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-furto-em-residencia: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-furto-em-transporte-coletivo: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-furto-em-comercio: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
-furto-a-pessoa: ignorada, sem as colunas ['MUNICIPIO', 'N OCORRENCIA']
+roubo-celular: 32482 linhas
+roubo-bicicleta: 1556 linhas
+roubo-veiculo: 6239 linhas
+furto-celular: 25661 linhas
+furto-bicicleta: 7728 linhas
+furto-veiculo: 12204 linhas
+roubo-em-transporte-coletivo: 4942 linhas
+roubo-em-residecia: 778 linhas
+roubo-em-comercio: 1850 linhas
+roubo-a-pessoa: 34479 linhas
+furto-em-residencia: 14356 linhas
+furto-em-transporte-coletivo: 6149 linhas
+furto-em-comercio: 12908 linhas
+furto-a-pessoa: 10421 linhas
 roubo-a-pessoa-em-via-publica: 11640 linhas
-ocorrências únicas: 11640 linhas -> 11640
-janela: 2022-12-10 a 2023-12-09 -> 4802 ocorrências
+ocorrências únicas: 183393 linhas -> 127567
+janela: 2025-01-01 a 2025-12-31 -> 35957 ocorrências
 CNEFE: 1279983 pontos de endereço
 municípios no CNEFE: 78, com nome: 78
-precisão: {'bairro': 2248, 'rua_bairro': 1888, 'rua_perto_bairro': 266, 'rua': 206, 'municipio': 194}
-por município: {'SERRA': {'ocorrencias': 1377, 'na_rua': 618, 'pct_na_rua': 44.9}, 'CARIACICA': {'ocorrencias': 942, 'na_rua': 429, 'pct_na_rua': 45.5}, 'VILA VELHA': {'ocorrencias': 848, 'na_rua': 456, 'pct_na_rua': 53.8}, 'VITORIA': {'ocorrencias': 695, 'na_rua': 372, 'pct_na_rua': 53.5}, 'LINHARES': {'ocorrencias': 171, 'na_rua': 86, 'pct_na_rua': 50.3}, 'CACHOEIRO DE ITAPEMIRIM': {'ocorrencias': 158, 'na_rua': 94, 'pct_na_rua': 59.5}, 'GUARAPARI': {'ocorrencias': 129, 'na_rua': 60, 'pct_na_rua': 46.5}, 'SAO MATEUS': {'ocorrencias': 124, 'na_rua': 71, 'pct_na_rua': 57.3}, 'VIANA': {'ocorrencias': 115, 'na_rua': 55, 'pct_na_rua': 47.8}, 'ARACRUZ': {'ocorrencias': 23, 'na_rua': 10, 'pct_na_rua': 43.5}, 'SOORETAMA': {'ocorrencias': 23, 'na_rua': 12, 'pct_na_rua': 52.2}, 'MARATAIZES': {'ocorrencias': 16, 'na_rua': 5, 'pct_na_rua': 31.2}}
-ruas não encontradas mais frequentes: {'CARIACICA | VIA PUBLICA': 10, 'SERRA | CASA': 9, 'CARIACICA | ROD BR 101 CONTORNO': 8, 'CARIACICA | ROD GOVERNADOR JOSE SETTE': 7, 'CARIACICA | RUA NAO CADASTRADA': 6, 'CARIACICA | RUA PRINCIPAL': 6, 'SERRA | AV PRINCIPAL': 4, 'SERRA | NAO CADASTRADA': 4, 'VITORIA | PONTO DE ONIBUS': 4, 'CARIACICA | ROD GOV JOSE SETTE': 4, 'VILA VELHA | RUA SAO LUIZ': 3, 'VITORIA | RUA NAO INFORMADA': 3, 'LINHARES | RUA NAO CADASTRADA': 3, 'CARIACICA | RODOVIA JOSE SETTE': 3, 'VILA VELHA | RUA NAO CADASTRADA': 3, 'VITORIA | AVENIDA BEIRA MAR': 3, 'VILA VELHA | AV LUCIANO DAS NEVES': 3, 'CARIACICA | RODOVIA JOSE SETE': 3, 'SERRA | SERRA': 3, 'CARIACICA | PRACA CEU': 3, 'SERRA | RUA NAO CADASTRADA': 2, 'SERRA | AV JOSE RATO': 2, 'CARIACICA | NAO CADASTRADA': 2, 'VILA VELHA | PONTO DE ONIBUS': 2, 'SERRA | PONTO DE ONIBUS': 2, 'CARIACICA | NAO SOUBE INFORMAR': 2, 'CARIACICA | PRACINHA DE ITACIBA': 2, 'SERRA | RODOVIA 101': 2, 'VILA VELHA | RODOVIA DO SOL': 2, 'SERRA | AV BELO HORIZONTE': 2}
-{"fonte": "SESP-ES, bases de roubo e furto (dados.es.gov.br), geocodificadas pelo nome da rua com o CNEFE 2022", "gerado_em": "2026-12-21", "inicio": "2022-12-10", "fim": "2023-12-09", "ocorrencias": 4802, "na_rua": 2360, "precisao": {"bairro": 2248, "rua_bairro": 1888, "rua_perto_bairro": 266, "rua": 206, "municipio": 194}, "por_tipo": {"transeunte": 4802}, "com_celular": 0}
-trechos de rua: 69354
+precisão: {'rua_bairro': 16821, 'bairro': 12797, 'municipio': 2239, 'rua_perto_bairro': 2232, 'rua': 1868}
+por município: {'VILA VELHA': {'ocorrencias': 7123, 'na_rua': 4478, 'pct_na_rua': 62.9}, 'SERRA': {'ocorrencias': 6633, 'na_rua': 3431, 'pct_na_rua': 51.7}, 'VITORIA': {'ocorrencias': 6148, 'na_rua': 3992, 'pct_na_rua': 64.9}, 'CARIACICA': {'ocorrencias': 5460, 'na_rua': 3067, 'pct_na_rua': 56.2}, 'LINHARES': {'ocorrencias': 1344, 'na_rua': 771, 'pct_na_rua': 57.4}, 'GUARAPARI': {'ocorrencias': 1263, 'na_rua': 754, 'pct_na_rua': 59.7}, 'CACHOEIRO DE ITAPEMIRIM': {'ocorrencias': 980, 'na_rua': 635, 'pct_na_rua': 64.8}, 'COLATINA': {'ocorrencias': 596, 'na_rua': 393, 'pct_na_rua': 65.9}, 'SAO MATEUS': {'ocorrencias': 552, 'na_rua': 227, 'pct_na_rua': 41.1}, 'ARACRUZ': {'ocorrencias': 530, 'na_rua': 324, 'pct_na_rua': 61.1}, 'MARATAIZES': {'ocorrencias': 509, 'na_rua': 318, 'pct_na_rua': 62.5}, 'VIANA': {'ocorrencias': 389, 'na_rua': 207, 'pct_na_rua': 53.2}}
+ruas não encontradas mais frequentes: {'CARIACICA | VIA PUBLICA': 54, 'CARIACICA | VIA PÚBLICA': 41, 'VILA VELHA | AV ESTUDANTE JOSE JULIO DE SOUZA': 35, 'CARIACICA | ROD GOV JOSE SETTE': 34, 'VILA VELHA | NÃO SABE INFORMAR': 32, 'VITORIA | AV BEIRA MAR': 29, 'CARIACICA | RUA PRINCIPAL': 25, 'CARIACICA | ROD BR 101 CONTORNO': 25, 'VILA VELHA | AV JERONIMO MONTEIRO': 24, 'VILA VELHA | AV LUCIANO DAS NEVES': 23, 'SERRA | NAO CADASTRADA': 23, 'CARIACICA | ROD GOVERNADOR JOSE SETTE': 22, 'VITORIA | AVENIDA BEIRA MAR': 19, 'VILA VELHA | RUA SAO PAULO': 19, 'SERRA | TERMINAL DE CARAPINA': 19, 'CARIACICA | RODOVIA DO CONTORNO': 18, 'VILA VELHA | CASA': 17, 'VILA VELHA | AV ESTUD JOSE JULIO DE SOUZA': 16, 'SERRA | RUA NÃO INFORMADA': 16, 'CACHOEIRO DE ITAPEMIRIM | ZONA RURAL': 15, 'VILA VELHA | VIA PUBLICA': 15, 'VILA VELHA | NAO CADASTRADA': 15, 'COLATINA | AVENIDA BEIRA RIO': 14, 'VILA VELHA | AVENIDA LUCIANO DAS NEVES': 13, 'CARIACICA | RODOVIA JOSE SETE': 13, 'VITORIA | PRAÇA DO PAPA': 13, 'VILA VELHA | RUA NAO CADASTRADA': 13, 'SERRA | BR101': 13, 'VILA VELHA | RUA PRESIDENTE LIMA': 13, 'VITORIA | NAO CADASTRADA': 13}
+{"fonte": "SESP-ES, bases de roubo e furto (dados.es.gov.br), geocodificadas pelo nome da rua com o CNEFE 2022", "gerado_em": "2026-12-21", "inicio": "2025-01-01", "fim": "2025-12-31", "ocorrencias": 35957, "na_rua": 20921, "precisao": {"rua_bairro": 16821, "bairro": 12797, "municipio": 2239, "rua_perto_bairro": 2232, "rua": 1868}, "por_tipo": {"transeunte": 11625, "outros": 11590, "veiculo": 5177, "estabelecimento": 4390, "transporte_coletivo": 3175}, "com_celular": 14760}
+trechos de rua: 151253
