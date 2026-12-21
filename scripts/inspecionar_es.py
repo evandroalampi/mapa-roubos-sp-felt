@@ -1,58 +1,43 @@
-"""Inspeciona os conjuntos de dados da SESP-ES no portal dados.es.gov.br (CKAN):
-lista os datasets, baixa uma amostra de cada CSV e grava colunas e primeiras linhas em ref/es/."""
-import io, json, sys
+"""Inspeciona as bases de roubo/furto da SESP-ES (dados.es.gov.br): baixa os CSVs inteiros e grava
+período, contagem por mês, preenchimento de logradouro/bairro e municípios em ref/es/estatisticas.txt."""
+import io, sys
 from pathlib import Path
 import pandas as pd, requests
 
-API = "https://dados.es.gov.br/api/3/action"
 OUT = Path("ref/es"); OUT.mkdir(parents=True, exist_ok=True)
 H = {"User-Agent": "Mozilla/5.0"}
+rec = pd.read_csv(OUT / "recursos.csv")
+rec = rec[rec.dataset.str.match(r"^(roubo|furto)-") & ~rec.dataset.str.contains("2023")]
 log = []
 def p(*a):
     s = " ".join(str(x) for x in a); print(s, flush=True); log.append(s)
-
-r = requests.get(f"{API}/package_search", params={"fq": "organization:sesp-secretaria-de-estado-da-seguranca-publica-e-defesa-social", "rows": 1000}, headers=H, timeout=60)
-p("package_search:", r.status_code)
-pk = r.json()["result"]["results"]
-p("datasets:", len(pk))
-lista = []
-for d in pk:
-    for res in d.get("resources", []):
-        lista.append({"dataset": d["name"], "titulo": d["title"], "recurso": res.get("name"), "formato": res.get("format"),
-                      "url": res.get("url"), "modificado": res.get("last_modified") or res.get("metadata_modified"),
-                      "tamanho": res.get("size")})
-pd.DataFrame(lista).to_csv(OUT / "recursos.csv", index=False)
-for d in pk:
-    p(f"- {d['name']}: {d['title']} ({len(d.get('resources', []))} recursos) tags={[t['name'] for t in d.get('tags', [])]}")
-
-# amostra: um CSV por dataset (o mais recente), primeiros 2 MB
-for d in pk:
-    rs = [x for x in d.get("resources", []) if str(x.get("format", "")).upper() in ("CSV", "XLSX", "XLS")]
-    if not rs:
-        continue
-    rs.sort(key=lambda x: (x.get("name") or ""), reverse=True)
-    res = rs[0]
+todos = []
+for _, r in rec.iterrows():
     try:
-        with requests.get(res["url"], headers=H, timeout=120, stream=True) as rr:
-            raw = b""
-            for ch in rr.iter_content(1 << 16):
-                raw += ch
-                if len(raw) > 2_000_000: break
-        if str(res.get("format")).upper() == "CSV":
-            txt = None
-            for enc in ("utf-8-sig", "latin-1"):
-                try: txt = raw.decode(enc); break
-                except UnicodeDecodeError: pass
-            txt = txt.rsplit("\n", 1)[0]
-            sep = ";" if txt.count(";") > txt.count(",") else ","
-            df = pd.read_csv(io.StringIO(txt), sep=sep, dtype=str, on_bad_lines="skip")
-        else:
-            df = pd.read_excel(io.BytesIO(raw), dtype=str, nrows=200) if len(raw) < 2_000_000 else pd.DataFrame()
-        p(f"\n## {d['name']} / {res.get('name')} ({len(raw)/1e6:.1f} MB lidos)\ncolunas: {list(df.columns)}")
-        p(df.head(5).to_string()[:3000])
-        for c in df.columns:
-            if any(k in c.upper() for k in ("LAT", "LON", "LOGRAD", "BAIRRO", "MUNIC", "RUA", "ENDERE", "TIPO", "NATUREZA", "INCIDENTE")):
-                p(f"  {c}: preenchido {df[c].notna().mean():.0%}; exemplos {df[c].dropna().unique()[:6].tolist()}")
+        b = requests.get(r.url, headers=H, timeout=300).content
+        txt = None
+        for enc in ("utf-8-sig", "latin-1"):
+            try: txt = b.decode(enc); break
+            except UnicodeDecodeError: pass
+        sep = ";" if txt[:5000].count(";") > txt[:5000].count(",") else ","
+        df = pd.read_csv(io.StringIO(txt), sep=sep, dtype=str, on_bad_lines="skip")
+        df.columns = [c.strip().upper() for c in df.columns]
+        d = pd.to_datetime(df["DATA DO FATO"], dayfirst=True, errors="coerce")
+        lg = df["LOGRADOURO"].fillna("").str.strip().str.upper()
+        sem = lg.isin(["", "S/I", "NAO INFORMADA", "NÃO INFORMADA", "SEM INFORMACAO", "SEM INFORMAÇÃO", "NAO INFORMADO"]) | (lg.str.len() < 4)
+        p(f"\n## {r.dataset}: {len(df)} linhas, {len(b)/1e6:.1f} MB, sep '{sep}'")
+        p(f"período: {d.min()} a {d.max()} | sem data: {d.isna().mean():.1%} | logradouro sem informação: {sem.mean():.1%}")
+        p("por ano:", d.dt.year.value_counts().sort_index().to_dict())
+        p("últimos meses:", d.dt.to_period("M").value_counts().sort_index().tail(8).astype(int).to_dict())
+        p("TIPO DE LOCAL:", df.get("TIPO DE LOCAL", pd.Series(dtype=str)).value_counts().head(6).to_dict())
+        p("municípios:", df["MUNICÍPIO"].value_counts().head(8).to_dict())
+        p("nº ocorrência único:", df["Nº OCORRÊNCIA"].nunique())
+        todos.append(df.assign(base=r.dataset, _data=d, _sem=sem))
     except Exception as e:
-        p(f"\n## {d['name']}: erro {e.__class__.__name__}: {e}")
-(OUT / "inspecao.txt").write_text("\n".join(log))
+        p(f"\n## {r.dataset}: erro {e.__class__.__name__}: {e}")
+t = pd.concat(todos)
+p("\n## total:", len(t), "| ocorrências únicas:", t["Nº OCORRÊNCIA"].nunique())
+u = t.drop_duplicates("Nº OCORRÊNCIA")
+p("Grande Vitória (5 municípios):", u["MUNICÍPIO"].str.upper().isin(["VITORIA", "VILA VELHA", "SERRA", "CARIACICA", "VIANA"]).sum())
+p("amostra de logradouros (Vitória):", u[u["MUNICÍPIO"].str.upper() == "VITORIA"]["LOGRADOURO"].value_counts().head(25).to_dict())
+(OUT / "estatisticas.txt").write_text("\n".join(log))
