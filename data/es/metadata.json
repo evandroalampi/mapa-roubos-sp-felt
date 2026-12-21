@@ -4,13 +4,13 @@
   "inicio": "2025-01-01",
   "fim": "2025-12-31",
   "ocorrencias": 35957,
-  "na_rua": 20921,
+  "na_rua": 20991,
   "precisao": {
-    "rua_bairro": 16821,
-    "bairro": 12797,
-    "municipio": 2239,
-    "rua_perto_bairro": 2232,
-    "rua": 1868
+    "rua_bairro": 17042,
+    "bairro": 12744,
+    "municipio": 2222,
+    "rua_perto_bairro": 2140,
+    "rua": 1809
   },
   "por_tipo": {
     "transeunte": 11625,
