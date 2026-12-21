@@ -1,0 +1,54 @@
+bases: ['roubo-celular', 'roubo-bicicleta', 'roubo-veiculo', 'furto-celular', 'furto-bicicleta', 'furto-veiculo', 'roubo-em-transporte-coletivo', 'roubo-em-residecia', 'roubo-em-comercio', 'roubo-a-pessoa', 'furto-em-residencia', 'furto-em-transporte-coletivo', 'furto-em-comercio', 'furto-a-pessoa', 'roubo-a-pessoa-em-via-publica']
+roubo-celular: 32482 linhas
+roubo-bicicleta: 1556 linhas
+roubo-veiculo: 6239 linhas
+furto-celular: 25661 linhas
+furto-bicicleta: 7728 linhas
+furto-veiculo: 12204 linhas
+roubo-em-transporte-coletivo: 4942 linhas
+roubo-em-residecia: 778 linhas
+roubo-em-comercio: 1850 linhas
+roubo-a-pessoa: 34479 linhas
+furto-em-residencia: 14356 linhas
+furto-em-transporte-coletivo: 6149 linhas
+furto-em-comercio: 12908 linhas
+furto-a-pessoa: 10421 linhas
+roubo-a-pessoa-em-via-publica: 11640 linhas
+ocorrências únicas: 183393 linhas -> 127567
+janela: 2025-01-01 a 2025-12-31 -> 35957 ocorrências
+CNEFE: 1279983 pontos de endereço
+municípios no CNEFE: 78, com nome: 78
+precisão: {'rua_bairro': 16821, 'bairro': 12797, 'municipio': 2239, 'rua_perto_bairro': 2232, 'rua': 1868}
+por município: {'VILA VELHA': {'ocorrencias': 7123, 'na_rua': 4478, 'pct_na_rua': 62.9}, 'SERRA': {'ocorrencias': 6633, 'na_rua': 3431, 'pct_na_rua': 51.7}, 'VITORIA': {'ocorrencias': 6148, 'na_rua': 3992, 'pct_na_rua': 64.9}, 'CARIACICA': {'ocorrencias': 5460, 'na_rua': 3067, 'pct_na_rua': 56.2}, 'LINHARES': {'ocorrencias': 1344, 'na_rua': 771, 'pct_na_rua': 57.4}, 'GUARAPARI': {'ocorrencias': 1263, 'na_rua': 754, 'pct_na_rua': 59.7}, 'CACHOEIRO DE ITAPEMIRIM': {'ocorrencias': 980, 'na_rua': 635, 'pct_na_rua': 64.8}, 'COLATINA': {'ocorrencias': 596, 'na_rua': 393, 'pct_na_rua': 65.9}, 'SAO MATEUS': {'ocorrencias': 552, 'na_rua': 227, 'pct_na_rua': 41.1}, 'ARACRUZ': {'ocorrencias': 530, 'na_rua': 324, 'pct_na_rua': 61.1}, 'MARATAIZES': {'ocorrencias': 509, 'na_rua': 318, 'pct_na_rua': 62.5}, 'VIANA': {'ocorrencias': 389, 'na_rua': 207, 'pct_na_rua': 53.2}}
+ruas não encontradas mais frequentes: {'CARIACICA | VIA PUBLICA': 54, 'CARIACICA | VIA PÚBLICA': 41, 'VILA VELHA | AV ESTUDANTE JOSE JULIO DE SOUZA': 35, 'CARIACICA | ROD GOV JOSE SETTE': 34, 'VILA VELHA | NÃO SABE INFORMAR': 32, 'VITORIA | AV BEIRA MAR': 29, 'CARIACICA | RUA PRINCIPAL': 25, 'CARIACICA | ROD BR 101 CONTORNO': 25, 'VILA VELHA | AV JERONIMO MONTEIRO': 24, 'VILA VELHA | AV LUCIANO DAS NEVES': 23, 'SERRA | NAO CADASTRADA': 23, 'CARIACICA | ROD GOVERNADOR JOSE SETTE': 22, 'VITORIA | AVENIDA BEIRA MAR': 19, 'VILA VELHA | RUA SAO PAULO': 19, 'SERRA | TERMINAL DE CARAPINA': 19, 'CARIACICA | RODOVIA DO CONTORNO': 18, 'VILA VELHA | CASA': 17, 'VILA VELHA | AV ESTUD JOSE JULIO DE SOUZA': 16, 'SERRA | RUA NÃO INFORMADA': 16, 'CACHOEIRO DE ITAPEMIRIM | ZONA RURAL': 15, 'VILA VELHA | VIA PUBLICA': 15, 'VILA VELHA | NAO CADASTRADA': 15, 'COLATINA | AVENIDA BEIRA RIO': 14, 'VILA VELHA | AVENIDA LUCIANO DAS NEVES': 13, 'CARIACICA | RODOVIA JOSE SETE': 13, 'VITORIA | PRAÇA DO PAPA': 13, 'VILA VELHA | RUA NAO CADASTRADA': 13, 'SERRA | BR101': 13, 'VILA VELHA | RUA PRESIDENTE LIMA': 13, 'VITORIA | NAO CADASTRADA': 13}
+{"fonte": "SESP-ES, bases de roubo e furto (dados.es.gov.br), geocodificadas pelo nome da rua com o CNEFE 2022", "gerado_em": "2026-12-21", "inicio": "2025-01-01", "fim": "2025-12-31", "ocorrencias": 35957, "na_rua": 20921, "precisao": {"rua_bairro": 16821, "bairro": 12797, "municipio": 2239, "rua_perto_bairro": 2232, "rua": 1868}, "por_tipo": {"transeunte": 11625, "outros": 11590, "veiculo": 5177, "estabelecimento": 4390, "transporte_coletivo": 3175}, "com_celular": 14760}
+trechos de rua: 151253
+boletins associados a uma rua: 20543 de 20921 (98.2%)
+int_transeunte: {0: 8358, 1: 3669, 2: 512, 3: 157, 4: 63, 5: 21}
+int_veiculo: {0: 9942, 1: 2566, 2: 197, 3: 58, 4: 11, 5: 6}
+int_estabelecimento: {0: 10535, 1: 1826, 2: 254, 3: 119, 4: 34, 5: 12}
+int_transporte_coletivo: {0: 12121, 1: 479, 2: 96, 3: 54, 4: 27, 5: 3}
+int_celular: {0: 7236, 1: 4592, 2: 589, 3: 233, 4: 90, 5: 40}
+trechos com registro: 12780 {'1 Muito baixa': 11439, '2 Baixa': 1026, '3 Média': 233, '4 Alta': 75, '5 Muito alta': 7}
+                                         nome  casos  comp_m  casos_100m  pct_mesmo_ponto
+63740              Avenida Antônio Gil Veloso     87   107.0       81.31             21.0
+37994                 Avenida Expedito Garcia     40    89.0       40.00             10.0
+83716                        Rua Ary Siqueira     38    72.0       38.00             97.0
+83859              Avenida Saturnino de Brito     38    51.0       38.00            100.0
+38148                 Avenida Expedito Garcia     37    99.0       37.00             14.0
+53420                           Avenida Ceará     36    88.0       36.00             39.0
+37836                    Avenida Mário Gurgel     35    54.0       35.00             37.0
+66054  Avenida Marechal Mascarenhas de Moraes     30    74.0       30.00             40.0
+arquivo: data/es/ruas_roubos_furtos_es.geojson 8.2 MB
+boletins associados a uma rua: 7721 de 7864 (98.2%)
+trechos com registro: 5544 {'1 Muito baixa': 4592, '2 Baixa': 589, '3 Média': 273, '4 Alta': 70, '5 Muito alta': 20}
+                                         nome  casos  comp_m  casos_100m  pct_mesmo_ponto
+63740              Avenida Antônio Gil Veloso     31   107.0       28.97             23.0
+66054  Avenida Marechal Mascarenhas de Moraes     28    74.0       28.00             39.0
+38280                 Rua Waldemar Siepierski     30   117.0       25.64             83.0
+66045  Avenida Marechal Mascarenhas de Moraes     23    88.0       23.00             52.0
+38300                      Rua Alfredo Alcuri     22    81.0       22.00            100.0
+66108  Avenida Marechal Mascarenhas de Moraes     22   108.0       20.37             64.0
+66022  Avenida Marechal Mascarenhas de Moraes     20    98.0       20.00             50.0
+61440               Avenida Luciano das Neves     20    93.0       20.00             25.0
+arquivo: data/es/ruas_celulares_es.geojson 2.6 MB

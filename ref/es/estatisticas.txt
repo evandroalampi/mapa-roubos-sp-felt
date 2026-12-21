@@ -1,0 +1,124 @@
+
+## roubo-celular: 32482 linhas, 8.8 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 29.7%
+por ano: {2023: 14647, 2024: 10550, 2025: 7285}
+últimos meses: {Period('2025-05', 'M'): 647, Period('2025-06', 'M'): 681, Period('2025-07', 'M'): 633, Period('2025-08', 'M'): 505, Period('2025-09', 'M'): 513, Period('2025-10', 'M'): 533, Period('2025-11', 'M'): 526, Period('2025-12', 'M'): 489}
+TIPO DE LOCAL: {'VIA PÚBLICA': 24174, 'VEÍCULO': 2597, 'OUTRO LOCAL': 1586, 'COMÉRCIO': 1180, 'RESIDÊNCIA': 1022, 'TRANSP COLETIVO': 674}
+municípios: {'SERRA': 8984, 'CARIACICA': 6984, 'VILA VELHA': 6880, 'VITORIA': 4433, 'LINHARES': 1030, 'GUARAPARI': 727, 'VIANA': 643, 'SAO MATEUS': 618}
+nº ocorrência único: 29731
+
+## roubo-bicicleta: 1556 linhas, 0.4 MB, sep ';'
+período: 2023-01-02 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 25.4%
+por ano: {2023: 510, 2024: 477, 2025: 569}
+últimos meses: {Period('2025-05', 'M'): 46, Period('2025-06', 'M'): 45, Period('2025-07', 'M'): 31, Period('2025-08', 'M'): 54, Period('2025-09', 'M'): 48, Period('2025-10', 'M'): 48, Period('2025-11', 'M'): 74, Period('2025-12', 'M'): 59}
+TIPO DE LOCAL: {'VIA PÚBLICA': 1308, 'RESIDÊNCIA': 70, 'OUTRO LOCAL': 64, 'RODOVIA ESTADUAL': 53, 'COMÉRCIO': 28, 'ESCOLA': 8}
+municípios: {'VILA VELHA': 718, 'SERRA': 284, 'VITORIA': 265, 'LINHARES': 102, 'CARIACICA': 73, 'GUARAPARI': 55, 'SAO MATEUS': 11, 'MARATAIZES': 6}
+nº ocorrência único: 1517
+
+## roubo-veiculo: 6239 linhas, 1.8 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 22.7%
+por ano: {2023: 2730, 2024: 2008, 2025: 1501}
+últimos meses: {Period('2025-05', 'M'): 146, Period('2025-06', 'M'): 143, Period('2025-07', 'M'): 136, Period('2025-08', 'M'): 97, Period('2025-09', 'M'): 111, Period('2025-10', 'M'): 95, Period('2025-11', 'M'): 119, Period('2025-12', 'M'): 104}
+TIPO DE LOCAL: {'VIA PÚBLICA': 5137, 'RESIDÊNCIA': 342, 'VEÍCULO': 314, 'OUTRO LOCAL': 141, 'COMÉRCIO': 114, 'RODOVIA ESTADUAL': 81}
+municípios: {'CARIACICA': 1755, 'SERRA': 1479, 'VILA VELHA': 1227, 'SAO MATEUS': 211, 'VITORIA': 206, 'LINHARES': 178, 'VIANA': 124, 'CACHOEIRO DE ITAPEMIRIM': 115}
+nº ocorrência único: 6116
+
+## furto-celular: 25661 linhas, 7.0 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 24.1%
+por ano: {2023: 8259, 2024: 8757, 2025: 8645}
+últimos meses: {Period('2025-05', 'M'): 802, Period('2025-06', 'M'): 623, Period('2025-07', 'M'): 726, Period('2025-08', 'M'): 798, Period('2025-09', 'M'): 624, Period('2025-10', 'M'): 706, Period('2025-11', 'M'): 687, Period('2025-12', 'M'): 597}
+TIPO DE LOCAL: {'VIA PÚBLICA': 7184, 'COMÉRCIO': 4489, 'RESIDÊNCIA': 4069, 'OUTRO LOCAL': 2815, 'VEÍCULO': 1852, 'TRANSP COLETIVO': 1645}
+municípios: {'VITORIA': 5124, 'SERRA': 4088, 'CARIACICA': 3804, 'VILA VELHA': 3653, 'GUARAPARI': 1143, 'LINHARES': 953, 'CACHOEIRO DE ITAPEMIRIM': 665, 'SAO MATEUS': 634}
+nº ocorrência único: 24133
+
+## furto-bicicleta: 7728 linhas, 2.0 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 9.1%
+por ano: {2023: 2763, 2024: 2549, 2025: 2416}
+últimos meses: {Period('2025-05', 'M'): 204, Period('2025-06', 'M'): 254, Period('2025-07', 'M'): 210, Period('2025-08', 'M'): 242, Period('2025-09', 'M'): 224, Period('2025-10', 'M'): 192, Period('2025-11', 'M'): 186, Period('2025-12', 'M'): 148}
+TIPO DE LOCAL: {'RESIDÊNCIA': 2997, 'VIA PÚBLICA': 1829, 'COMÉRCIO': 1665, 'OUTRO LOCAL': 662, 'ESCOLA': 142, 'REPARTICAO PUBLICA': 93}
+municípios: {'VILA VELHA': 2202, 'VITORIA': 1814, 'SERRA': 1152, 'LINHARES': 538, 'GUARAPARI': 459, 'CARIACICA': 208, 'MARATAIZES': 139, 'ARACRUZ': 139}
+nº ocorrência único: 7537
+
+## furto-veiculo: 12204 linhas, 3.6 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 11.9%
+por ano: {2023: 4176, 2024: 4182, 2025: 3846}
+últimos meses: {Period('2025-05', 'M'): 322, Period('2025-06', 'M'): 313, Period('2025-07', 'M'): 341, Period('2025-08', 'M'): 329, Period('2025-09', 'M'): 290, Period('2025-10', 'M'): 322, Period('2025-11', 'M'): 308, Period('2025-12', 'M'): 344}
+TIPO DE LOCAL: {'VIA PÚBLICA': 8774, 'RESIDÊNCIA': 1644, 'OUTRO LOCAL': 651, 'COMÉRCIO': 585, 'VEÍCULO': 314, 'REPARTICAO PUBLICA': 63}
+municípios: {'SERRA': 2656, 'VILA VELHA': 1873, 'VITORIA': 1703, 'CARIACICA': 1405, 'LINHARES': 396, 'CACHOEIRO DE ITAPEMIRIM': 360, 'GUARAPARI': 335, 'SAO MATEUS': 320}
+nº ocorrência único: 12012
+
+## roubo-em-transporte-coletivo: 4942 linhas, 1.3 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-30 00:00:00 | sem data: 0.0% | logradouro sem informação: 44.5%
+por ano: {2023: 2554, 2024: 1661, 2025: 727}
+últimos meses: {Period('2025-05', 'M'): 56, Period('2025-06', 'M'): 43, Period('2025-07', 'M'): 75, Period('2025-08', 'M'): 40, Period('2025-09', 'M'): 27, Period('2025-10', 'M'): 45, Period('2025-11', 'M'): 63, Period('2025-12', 'M'): 41}
+TIPO DE LOCAL: {'VEÍCULO': 2357, 'VIA PÚBLICA': 919, 'TRANSP COLETIVO': 854, 'OUTRO LOCAL': 445, 'EMBARCAÇÃO': 119, 'RODOVIA FEDERAL': 117}
+municípios: {'SERRA': 2550, 'VITORIA': 1230, 'CARIACICA': 693, 'VILA VELHA': 327, 'GUARAPARI': 44, 'VIANA': 36, 'LINHARES': 22, 'SOORETAMA': 8}
+nº ocorrência único: 4933
+
+## roubo-em-residecia: 778 linhas, 0.2 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 8.1%
+por ano: {2023: 317, 2024: 273, 2025: 188}
+últimos meses: {Period('2025-05', 'M'): 12, Period('2025-06', 'M'): 25, Period('2025-07', 'M'): 12, Period('2025-08', 'M'): 11, Period('2025-09', 'M'): 11, Period('2025-10', 'M'): 10, Period('2025-11', 'M'): 17, Period('2025-12', 'M'): 19}
+TIPO DE LOCAL: {'RESIDÊNCIA': 686, 'VIA PÚBLICA': 61, 'OUTRO LOCAL': 19, 'COMÉRCIO': 8, 'ESCRITORIO': 2, 'RODOVIA ESTADUAL': 1}
+municípios: {'VILA VELHA': 86, 'SERRA': 84, 'CARIACICA': 74, 'SAO MATEUS': 58, 'VITORIA': 56, 'GUARAPARI': 44, 'LINHARES': 37, 'JAGUARE': 23}
+nº ocorrência único: 773
+
+## roubo-em-comercio: 1850 linhas, 0.5 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-30 00:00:00 | sem data: 0.0% | logradouro sem informação: 6.1%
+por ano: {2023: 841, 2024: 632, 2025: 377}
+últimos meses: {Period('2025-05', 'M'): 31, Period('2025-06', 'M'): 25, Period('2025-07', 'M'): 30, Period('2025-08', 'M'): 34, Period('2025-09', 'M'): 17, Period('2025-10', 'M'): 41, Period('2025-11', 'M'): 20, Period('2025-12', 'M'): 40}
+TIPO DE LOCAL: {'COMÉRCIO': 1602, 'VIA PÚBLICA': 108, 'OUTRO LOCAL': 54, 'RESIDÊNCIA': 20, 'CONSULTORIO': 14, 'CASA DE SHOW/EVENTOS': 10}
+municípios: {'VILA VELHA': 368, 'VITORIA': 346, 'SERRA': 331, 'CARIACICA': 178, 'LINHARES': 88, 'GUARAPARI': 87, 'SAO MATEUS': 48, 'CACHOEIRO DE ITAPEMIRIM': 45}
+nº ocorrência único: 1845
+
+## roubo-a-pessoa: 34479 linhas, 9.2 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 29.9%
+por ano: {2023: 15153, 2024: 11007, 2025: 8319}
+últimos meses: {Period('2025-05', 'M'): 769, Period('2025-06', 'M'): 776, Period('2025-07', 'M'): 732, Period('2025-08', 'M'): 577, Period('2025-09', 'M'): 619, Period('2025-10', 'M'): 601, Period('2025-11', 'M'): 574, Period('2025-12', 'M'): 520}
+TIPO DE LOCAL: {'VIA PÚBLICA': 30451, 'OUTRO LOCAL': 1557, 'RODOVIA ESTADUAL': 550, 'RESIDÊNCIA': 453, 'COMÉRCIO': 391, 'VEÍCULO': 303}
+municípios: {'SERRA': 8441, 'VILA VELHA': 7416, 'CARIACICA': 7109, 'VITORIA': 5237, 'LINHARES': 1231, 'CACHOEIRO DE ITAPEMIRIM': 856, 'GUARAPARI': 797, 'SAO MATEUS': 777}
+nº ocorrência único: 34385
+
+## furto-em-residencia: 14356 linhas, 3.9 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 5.4%
+por ano: {2023: 5874, 2024: 4445, 2025: 4037}
+últimos meses: {Period('2025-05', 'M'): 323, Period('2025-06', 'M'): 322, Period('2025-07', 'M'): 338, Period('2025-08', 'M'): 337, Period('2025-09', 'M'): 282, Period('2025-10', 'M'): 342, Period('2025-11', 'M'): 287, Period('2025-12', 'M'): 265}
+TIPO DE LOCAL: {'RESIDÊNCIA': 12864, 'OUTRO LOCAL': 618, 'VIA PÚBLICA': 572, 'COMÉRCIO': 152, 'REPARTICAO PUBLICA': 35, 'ESCRITORIO': 22}
+municípios: {'VILA VELHA': 1787, 'SERRA': 1562, 'VITORIA': 1336, 'CARIACICA': 1119, 'CACHOEIRO DE ITAPEMIRIM': 732, 'SAO MATEUS': 658, 'LINHARES': 574, 'MARATAIZES': 547}
+nº ocorrência único: 14340
+
+## furto-em-transporte-coletivo: 6149 linhas, 1.6 MB, sep ';'
+período: 2023-01-02 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 46.6%
+por ano: {2023: 1698, 2024: 1992, 2025: 2459}
+últimos meses: {Period('2025-05', 'M'): 181, Period('2025-06', 'M'): 183, Period('2025-07', 'M'): 316, Period('2025-08', 'M'): 296, Period('2025-09', 'M'): 235, Period('2025-10', 'M'): 186, Period('2025-11', 'M'): 134, Period('2025-12', 'M'): 145}
+TIPO DE LOCAL: {'TRANSP COLETIVO': 2446, 'VEÍCULO': 1856, 'VIA PÚBLICA': 829, 'OUTRO LOCAL': 644, 'EMBARCAÇÃO': 232, 'RODOVIA ESTADUAL': 56}
+municípios: {'VITORIA': 1903, 'CARIACICA': 1620, 'SERRA': 1344, 'VILA VELHA': 940, 'GUARAPARI': 90, 'CACHOEIRO DE ITAPEMIRIM': 53, 'SAO MATEUS': 46, 'VIANA': 41}
+nº ocorrência único: 6125
+
+## furto-em-comercio: 12908 linhas, 3.5 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 9.5%
+por ano: {2023: 4525, 2024: 4355, 2025: 4028}
+últimos meses: {Period('2025-05', 'M'): 337, Period('2025-06', 'M'): 316, Period('2025-07', 'M'): 394, Period('2025-08', 'M'): 319, Period('2025-09', 'M'): 343, Period('2025-10', 'M'): 326, Period('2025-11', 'M'): 345, Period('2025-12', 'M'): 315}
+TIPO DE LOCAL: {'COMÉRCIO': 10459, 'OUTRO LOCAL': 682, 'VIA PÚBLICA': 660, 'CASA DE SHOW/EVENTOS': 344, 'INDUSTRIA': 206, 'RESIDÊNCIA': 130}
+municípios: {'VILA VELHA': 2473, 'SERRA': 2158, 'VITORIA': 2112, 'CARIACICA': 1093, 'CACHOEIRO DE ITAPEMIRIM': 656, 'GUARAPARI': 606, 'LINHARES': 482, 'SAO MATEUS': 460}
+nº ocorrência único: 12886
+
+## furto-a-pessoa: 10421 linhas, 2.8 MB, sep ';'
+período: 2023-01-01 00:00:00 a 2025-12-31 00:00:00 | sem data: 0.0% | logradouro sem informação: 32.0%
+por ano: {2023: 3795, 2024: 3280, 2025: 3346}
+últimos meses: {Period('2025-05', 'M'): 213, Period('2025-06', 'M'): 232, Period('2025-07', 'M'): 257, Period('2025-08', 'M'): 365, Period('2025-09', 'M'): 213, Period('2025-10', 'M'): 232, Period('2025-11', 'M'): 229, Period('2025-12', 'M'): 221}
+TIPO DE LOCAL: {'VIA PÚBLICA': 8069, 'OUTRO LOCAL': 899, 'COMÉRCIO': 433, 'CASA DE SHOW/EVENTOS': 297, 'RESIDÊNCIA': 138, 'VEÍCULO': 130}
+municípios: {'VITORIA': 2469, 'VILA VELHA': 1850, 'SERRA': 1477, 'CARIACICA': 1387, 'SAO MATEUS': 404, 'GUARAPARI': 374, 'LINHARES': 369, 'CACHOEIRO DE ITAPEMIRIM': 342}
+nº ocorrência único: 10402
+
+## roubo-a-pessoa-em-via-publica: 11640 linhas, 2.2 MB, sep ','
+período: 2023-01-01 00:00:00 a 2023-12-09 00:00:00 | sem data: 58.7% | logradouro sem informação: 31.5%
+por ano: {2023.0: 4802}
+últimos meses: {Period('2023-05', 'M'): 373, Period('2023-06', 'M'): 377, Period('2023-07', 'M'): 406, Period('2023-08', 'M'): 404, Period('2023-09', 'M'): 383, Period('2023-10', 'M'): 419, Period('2023-11', 'M'): 396, Period('2023-12', 'M'): 398}
+TIPO DE LOCAL: {'VIA PUBLICA': 10242, 'OUTRO LOCAL': 545, 'RODOVIA ESTADUAL': 201, 'RESIDENCIA': 153, 'VEICULO': 124, 'COMERCIO': 123}
+
+## roubo-a-pessoa-em-via-publica: erro KeyError: 'MUNICÍPIO'
+
+## total: 171753 | ocorrências únicas: 127567
+Grande Vitória (5 municípios): 90510
+amostra de logradouros (Vitória): {'S/I': 4642, 'AV DANTE MICHELINE': 424, 'AV FERNANDO FERRARI': 294, 'AV NOSSA SENHORA DA PENHA': 229, 'AV VITORIA': 210, 'AV AMERICO BUAIZ': 177, 'AV JERONIMO MONTEIRO': 169, 'AVENIDA FERNANDO FERRARI': 151, 'AV MARUIPE': 120, 'AVENIDA NOSSA SENHORA DA PENHA': 118, 'AVENIDA DANTE MICHELINI': 102, 'RETA DA PENHA': 97, 'AV. FERNANDO FERRARI': 96, 'AV RIO BRANCO': 94, 'Av. Mal. Mascarenhas de Moraes': 93, 'AV SATURNINO DE BRITO': 91, 'AV DANTE MICHELINI': 89, 'AV. DÁRIO LOURENÇO DE SOUZA': 88, 'AV MARECHAL MASCARENHAS DE MORAES': 86, 'RUA PEDRO NOLASCO': 84, 'RUA': 83, 'AV ALEXANDRE BUAIZ': 78, 'AV PRINCESA ISABEL': 75, 'RUA CARLOS MARTINS': 74, 'AVENIDA VITORIA': 72}

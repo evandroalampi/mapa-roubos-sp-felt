@@ -1,0 +1,709 @@
+package_search: 200
+datasets: 42
+- homicidios-de-mulheres-e-feminicidios_2026: Homicídios de Mulheres e Feminicídios_2026 (1 recursos) tags=[]
+- violencia-contra-mulher_lei-maria-da-penha_2022_2025: Violência Contra Mulher_Lei Maria da Penha_2022_2025 (1 recursos) tags=[]
+- violencia-contra-mulher_lei-maria-da-penha_2026: Violência Contra Mulher_Lei Maria da Penha_2026 (1 recursos) tags=[]
+- homicidios-de-mulheres-e-feminicidios_2017_2025: Homicídios de Mulheres e Feminicídios_2017_2025 (1 recursos) tags=[]
+- homicido-feminicidio: HOMICÍDIOS E FEMINICIDIOS (1 recursos) tags=['FEMINICÍDIO', 'HOMICÍDIO', 'sesp']
+- violencia-domestica: VIOLÊNCIA DOMÉSTICA (1 recursos) tags=['lei maria da penha', 'sesp', 'violencia domestica', 'vitima']
+- crimes-informaticos: CRIMES INFORMATICOS (1 recursos) tags=['crime', 'informaticos', 'sesp']
+- estelionato-fraude: ESTELIONATO E FRAUDE (1 recursos) tags=['estelionato', 'fraude', 'sesp']
+- roubo-celular: ROUBO DE CELULAR (1 recursos) tags=['celular', 'roubo', 'sesp']
+- roubo-bicicleta: ROUBO DE BICICLETA (1 recursos) tags=['bicicleta', 'roubo', 'sesp']
+- roubo-veiculo: ROUBO DE VEÍCULO (1 recursos) tags=['roubo', 'sesp', 'veiculo']
+- furto-celular: FURTO DE CELULAR (1 recursos) tags=['celular', 'furto', 'sesp']
+- furto-bicicleta: FURTO DE BICICLETA (1 recursos) tags=['bicicleta', 'furto', 'sesp']
+- furto-veiculo: FURTO DE VEÍCULO (1 recursos) tags=['furto', 'sesp', 'veiculo']
+- roubo-em-transporte-coletivo: ROUBO EM TRANSPORTE COLETIVO (1 recursos) tags=['coletivo', 'roubo', 'sesp']
+- furto-a-pessoa-em-via-publica-jan-a-set-2023: FURTO A PESSOA EM VIA PÚBLICA - JAN A SET 2023 (1 recursos) tags=[]
+- roubo-em-residecia: ROUBO EM RESIDÊNCIA (1 recursos) tags=['residencia', 'roubo', 'sesp']
+- roubo-em-comercio: ROUBO EM COMERCIO (1 recursos) tags=['comercio', 'roubo', 'sesp']
+- roubo-a-pessoa: ROUBO A PESSOA (1 recursos) tags=['pessoa', 'roubo', 'sesp']
+- furto-em-residencia: FURTO EM RESIDENCIA (1 recursos) tags=['furto', 'residencia', 'sesp']
+- furto-em-transporte-coletivo: FURTO EM TRANSPORTE COLETIVO (1 recursos) tags=['coletivo', 'furto', 'segurança pública', 'sesp']
+- furto-em-comercio: FURTO EM COMÉRCIO (1 recursos) tags=['comercio', 'furto', 'sesp']
+- furto-a-pessoa: FURTO A PESSOA (1 recursos) tags=['furto', 'pessoa', 'sesp']
+- violencia-contra-mulher-2022_2023: Violencia Contra Mulher 2022_2023 (1 recursos) tags=['Mulher', 'Ocorrência', 'violencia domestica']
+- roubo-a-pessoa-em-via-publica: ROUBO A PESSOA EM VIA PUBLICA - JAN A SET 2023 (1 recursos) tags=[]
+- roubo-a-pessoa-em-via-publica-jan-e-fev-2023: ROUBO A PESSOA EM VIA PÚBLICA - JAN E FEV 2023 (1 recursos) tags=['segurança pública']
+- roubo-de-veiculos-jan-a-set-2023: ROUBO DE VEÍCULOS - JAN A SET 2023 (1 recursos) tags=[]
+- roubo-em-estabelecimento-comercial-jan-a-set-2023: ROUBO EM ESTABELECIMENTO COMERCIAL - JAN A SET 2023 (1 recursos) tags=[]
+- roubo-em-estabelecimento-comercial-jan-e-fev-2023: ROUBO EM ESTABELECIMENTO COMERCIAL - JAN E FEV 2023 (1 recursos) tags=['segurança pública']
+- roubo-em-residencia-jan-e-fev-2023: ROUBO EM RESIDENCIA - JAN E FEV 2023 (1 recursos) tags=['segurança pública']
+- violencia-contra-mulher_2025: VIOLENCIA CONTRA MULHER_2025 (1 recursos) tags=['Mulher', 'Ocorrência', 'violencia domestica']
+- violencia-domestica_2024: VIOLENCIA DOMESTICA_2024 (1 recursos) tags=['lei maria da penha', 'violencia domestica']
+- violencia-domestica_2025: VIOLENCIA DOMESTICA_2025 (1 recursos) tags=['lei maria da penha', 'violencia domestica']
+- crimes-informaticos-jan-a-set-2023: CRIMES INFORMÁTICOS - JAN A SET 2023 (1 recursos) tags=[]
+- desaparecido-e-localizados-2019_2024: desaparecido e localizados 2019_2024 (1 recursos) tags=['desaparecidos', 'segurança pública']
+- estelionatos_2025: ESTELIONATOS_2025 (1 recursos) tags=['estelionato']
+- homicidios-de-janeiro-a-dezembro-de-2023: Homicídios de Janeiro a Dezembro de 2023 (1 recursos) tags=[]
+- homicidios-dolosos-jan-a-set-2023: HOMICÍDIOS DOLOSOS - JAN A SET 2023 (1 recursos) tags=[]
+- homicidios-dolosos_2024: HOMICÍDIOS DOLOSOS_2024 (1 recursos) tags=['HOMICÍDIO', 'SESP']
+- homicidios-e-feminicidios-de-mulheres_2017_2023: HOMICÍDIOS E FEMINICÍDIOS DE MULHERES_2017_2023 (1 recursos) tags=['FEMINICÍDIO', 'HOMICÍDIO', 'Mulher', 'Ocorrência']
+- homicidios-e-feminicidios-de-mulheres_2025: HOMICÍDIOS E FEMINICÍDIOS DE MULHERES_2025 (1 recursos) tags=['FEMINICÍDIO', 'HOMICÍDIO', 'Mulher', 'Ocorrência']
+- microdados-anuario-de-seguranca-2024: Microdados Anuário de Segurança 2024 (1 recursos) tags=['anuário', 'segurança pública']
+
+## homicidios-de-mulheres-e-feminicidios_2026 / Homicídios de Mulheres e Feminicídios_2026.xlsx (0.0 MB lidos)
+colunas: ['CIO_NUM', 'DATA', 'DIA', 'MES', 'ANO', 'SEMANA', 'HORA', 'SEXO', 'CUTIS', 'IDADE', 'MUNICÍPIO', 'BAIRRO', 'MEIOS', 'TIPO', 'REL VIT AUT']
+    CIO_NUM                 DATA DIA MES   ANO SEMANA      HORA      SEXO  CUTIS IDADE                MUNICÍPIO                  BAIRRO         MEIOS              TIPO    REL VIT AUT
+0  60144126  2026-01-05 00:00:00   5   1  2026      2  14:00:10  FEMININO  PARDA    50  CACHOEIRO DE ITAPEMIRIM                BURARAMA  OUTROS MEIOS       FEMINICÍDIO    COMPANHEIRO
+1  60228242  2026-01-14 00:00:00  14   1  2026      4  02:32:55  FEMININO    NaN    43               VILA VELHA                JABURUNA  ARMA DE FOGO  HOMICÍDIO DOLOSO  NÃO INFORMADO
+2  60268514  2026-01-18 00:00:00  18   1  2026      1  03:18:39  FEMININO  PRETA   NaN               SAO MATEUS                  GURIRI  OUTROS MEIOS  HOMICÍDIO DOLOSO  NÃO INFORMADO
+3  60327439  2026-01-23 00:00:00  23   1  2026      6  23:49:45  FEMININO  PARDA    56                    SERRA  BAIRRO DAS LARANJEIRAS   ARMA BRANCA       FEMINICÍDIO         MARIDO
+4  60328004  2026-01-24 00:00:00  24   1  2026      7  01:21:36  FEMININO  PARDA    27                    SERRA        VISTA DA SERRA I  ARMA DE FOGO  HOMICÍDIO DOLOSO  NÃO INFORMADO
+  MUNICÍPIO: preenchido 100%; exemplos ['CACHOEIRO DE ITAPEMIRIM', 'VILA VELHA', 'SAO MATEUS', 'SERRA', 'CASTELO', 'CARIACICA']
+  BAIRRO: preenchido 100%; exemplos ['BURARAMA', 'JABURUNA', 'GURIRI', 'BAIRRO DAS LARANJEIRAS', 'VISTA DA SERRA I', 'CENTRO']
+  TIPO: preenchido 100%; exemplos ['FEMINICÍDIO', 'HOMICÍDIO DOLOSO', 'FEMINICIDIO']
+
+## violencia-contra-mulher_lei-maria-da-penha_2022_2025 / Dados Violência Contra Mulher_2022_2025.xlsx (2.0 MB lidos)
+colunas: []
+Empty DataFrame
+Columns: []
+Index: []
+
+## violencia-contra-mulher_lei-maria-da-penha_2026 / Violência Contra Mulher_Lei Maria da Penha_2026 (1.3 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'TIPO DE ENVOLVIMENTO', 'IDADE', 'SEXO', 'CÚTIS', 'RELIGIÃO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'MUNICÍPIO', 'BAIRRO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA         DATA DO FATO   HORA DO FATO TIPO DE ENVOLVIMENTO IDADE      SEXO    CÚTIS RELIGIÃO               GRUPO DE INCIDENTE                                       TIPO DE INCIDENTE                MUNICÍPIO                 BAIRRO TIPO DE LOCAL
+0      60109603  2026-01-01 00:00:00       16:33:00               VITIMA   S/I  FEMININO    NEGRA      S/I                  CRIMES DIVERSOS       CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  CACHOEIRO DE ITAPEMIRIM            NOVO PARQUE    RESIDÊNCIA
+1      60109985  2026-01-01 00:00:00       17:14:00               VITIMA   S/I  FEMININO  AMARELA      S/I                  CRIMES DIVERSOS       CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006   BARRA DE SAO FRANCISCO    BAIRRO VILA LUCIENE    RESIDÊNCIA
+2      60187873  2026-01-01 00:00:00       22:30:00               VITIMA   S/I  FEMININO      S/I      S/I           CRIMES CONTRA A PESSOA             CRIMES CONTRA A PESSOA: AMEAÇA: PERSEGUIÇÃO                GUARAPARI         PRAIA DO MORRO  AMBIENTE WEB
+3      60984492  2026-01-01 00:00:00  Indeterminada               VITIMA     7  FEMININO   BRANCA      S/I  CRIMES CONTRA DIGNIDADE  SEXUAL  CRIMES CONTRA DIGNIDADE  SEXUAL: ESTUPRO DE VULNERÁVEL                    SERRA  RESIDENCIAL JACARAIPE    RESIDÊNCIA
+4      60145668  2026-01-01 00:00:00  Indeterminada               VITIMA    10  FEMININO   BRANCA      S/I           CRIMES CONTRA A PESSOA                  CRIMES CONTRA A PESSOA: LESÃO CORPORAL  CACHOEIRO DE ITAPEMIRIM             MONTE BELO    RESIDÊNCIA
+  TIPO DE ENVOLVIMENTO: preenchido 100%; exemplos ['VITIMA']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS', 'CRIMES CONTRA A PESSOA', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL', 'CONTRAVENÇÕES']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006', 'CRIMES CONTRA A PESSOA: AMEAÇA: PERSEGUIÇÃO', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL: ESTUPRO DE VULNERÁVEL', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL: VIOLAÇÃO SEXUAL MEDIANTE FRAUDE: IMPORTUNAÇÃO SEXUAL', 'CONTRAVENÇÕES: VIAS DE FATO: CONTRA MULHER - LEI MARIA PENHA']
+  MUNICÍPIO: preenchido 100%; exemplos ['CACHOEIRO DE ITAPEMIRIM', 'BARRA DE SAO FRANCISCO', 'GUARAPARI', 'SERRA', 'VILA VELHA', 'BOA ESPERANCA']
+  BAIRRO: preenchido 100%; exemplos ['NOVO PARQUE', 'BAIRRO VILA LUCIENE', 'PRAIA DO MORRO', 'RESIDENCIAL JACARAIPE', 'MONTE BELO', 'GLORIA']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['RESIDÊNCIA', 'AMBIENTE WEB', 'OUTRO LOCAL', 'VIA PÚBLICA', 'CASA DE SHOW/EVENTOS', 'VEÍCULO']
+
+## homicidios-de-mulheres-e-feminicidios_2017_2025 / Homicídios de Mulheres e Feminicídios_2017_2025.xlsx (0.1 MB lidos)
+colunas: ['CIO_NUM', 'DATA', 'DIA', 'MES', 'ANO', 'SEMANA', 'HORA', 'SEXO', 'CUTIS', 'IDADE', 'MUNICÍPIO', 'BAIRRO', 'MEIOS', 'TIPO', 'REL VIT AUT']
+    CIO_NUM                 DATA DIA MES   ANO SEMANA      HORA      SEXO   CUTIS IDADE     MUNICÍPIO           BAIRRO         MEIOS              TIPO    REL VIT AUT
+0  31245338  2017-01-03 00:00:00   3   1  2017      3  10:50:00  FEMININO   PARDA    29    SAO MATEUS           GURIRI   ARMA BRANCA       FEMINICÍDIO      EX-MARIDO
+1  31300457  2017-01-08 00:00:00   8   1  2017      1  00:43:00  FEMININO  BRANCA    15         SERRA  CANTINHO DO CEU  ARMA DE FOGO  HOMICÍDIO DOLOSO  NÃO INFORMADO
+2  31338085  2017-01-11 00:00:00  11   1  2017      4  11:12:00  FEMININO   PARDA    36  NOVA VENECIA            ALTOE   ARMA BRANCA       FEMINICÍDIO      EX-MARIDO
+3  31397082  2017-01-16 00:00:00  16   1  2017      2  15:29:00  FEMININO   PARDA    40     CARIACICA       CAMPO BELO  ARMA DE FOGO  HOMICÍDIO DOLOSO  NÃO INFORMADO
+4  31463300  2017-01-22 00:00:00  22   1  2017      1  04:17:00  FEMININO   PARDA    46        FUNDAO          DIRECAO  ARMA DE FOGO  HOMICÍDIO DOLOSO  NÃO INFORMADO
+  MUNICÍPIO: preenchido 100%; exemplos ['SAO MATEUS', 'SERRA', 'NOVA VENECIA', 'CARIACICA', 'FUNDAO', 'MARATAIZES']
+  BAIRRO: preenchido 100%; exemplos ['GURIRI', 'CANTINHO DO CEU', 'ALTOE', 'CAMPO BELO', 'DIRECAO', 'CENTRAL CARAPINA']
+  TIPO: preenchido 100%; exemplos ['FEMINICÍDIO', 'HOMICÍDIO DOLOSO']
+
+## homicido-feminicidio / HOMICÍDIOS E FEMINICÍDIOS (0.4 MB lidos)
+colunas: ['Nº OCORRENCIA', 'DATA', 'HORA', 'TIPIFICACAO', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'IDADE', 'GENERO', 'COR', 'MEIOS', 'TIPO LOCAL']
+  Nº OCORRENCIA        DATA      HORA       TIPIFICACAO  MUNICÍPIO                      BAIRRO                  LOGRADOURO IDADE         GENERO     COR               MEIOS                      TIPO LOCAL
+0      49842515  01/01/2023  15:52:48  Homicídio Doloso    VITORIA                      CENTRO  RUA PADRE JOSE DE ANCHIETA    53  1 - Masculino   NEGRA  Objeto Contundente                     Via Pública
+1      49839526  01/01/2023  06:40:27  Homicídio Doloso  CARIACICA                     ITACIBA       RUA NILTON BALESTRERO    19  1 - Masculino   PARDA        Arma de Fogo                     Via Pública
+2      49844682  01/01/2023  20:45:54  Homicídio Doloso   LINHARES              NOVA ESPERANÇA                RUA PINDAIBA    17   2 - Feminino   NEGRA        Arma de Fogo                     Via Pública
+3      49842144  01/01/2023  14:52:40  Homicídio Doloso  CARIACICA                    OPERARIO         RUA DOS PROFESSORES    20  1 - Masculino   PARDA        Arma de Fogo                     Via Pública
+4      49838810  01/01/2023  04:32:06  Homicídio Doloso      SERRA  PARQUE RESIDENCIAL TUBARAO                  RUA PARANA    27  1 - Masculino  BRANCA        Arma de Fogo  Praça / Parques / Área Pública
+  MUNICÍPIO: preenchido 100%; exemplos ['VITORIA', 'CARIACICA', 'LINHARES', 'SERRA', 'ECOPORANGA', 'PEDRO CANARIO']
+  BAIRRO: preenchido 100%; exemplos ['CENTRO', 'ITACIBA', 'NOVA ESPERANÇA', 'OPERARIO', 'PARQUE RESIDENCIAL TUBARAO', 'SANTA LUZIA DO NORTE']
+  LOGRADOURO: preenchido 100%; exemplos ['RUA PADRE JOSE DE ANCHIETA', 'RUA NILTON BALESTRERO', 'RUA PINDAIBA', 'RUA DOS PROFESSORES', 'RUA PARANA', 'RUA NÃO CADASTRADA']
+  TIPO LOCAL: preenchido 100%; exemplos ['Via Pública', 'Praça / Parques / Área Pública', 'Estabelecimento Comercial', 'Domicílio', 'Terreno Baldio / Construção / Mata', "Curso D'água"]
+
+## violencia-domestica / VIOLÊNCIA DOMÉSTICA (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. ENVOLVIDO', 'TIPO DE ENVOLVIMENTO', 'IDADE', 'SEXO', 'ORIENTAÇÃO SEXUAL', 'CÚTIS', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. ENVOLVIDO TIPO DE ENVOLVIMENTO IDADE       SEXO ORIENTAÇÃO SEXUAL          CÚTIS CÓD. INCIDENTE CÓD. GRUPO INCIDENTE      GRUPO DE INCIDENTE                                                              TIPO DE INCIDENTE                AGÊNCIA                            UNIDADE                  UNIDADE ORIGEM PC  UF MUNICÍPIO         BAIRRO                 LOGRADOURO TIPO DE LOCAL
+0      49837694   01/01/2023     00:00:00      01/01/2023        02:51:45              BU       10183873               VITIMA   S/I        S/I               S/I          NEGRA            G14                    G         CRIMES DIVERSOS                              CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  POLICIA MILITAR DO ES   19ª CIA INDEPENDENTE (PINHEIROS)   19ª CIA INDEPENDENTE (PINHEIROS)  ES  MONTANHA         LAJEDO             RUA MONTE ALTO   VIA PÚBLICA
+1      49851204   01/01/2023     18:03:00      02/01/2023        14:13:03              BU       10186856               VITIMA   S/I  MASCULINO               S/I  INDETERMINADA            G14                    G         CRIMES DIVERSOS                              CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006    POLICIA CIVIL DO ES  16ª DELEGACIA REGIONAL - LINHARES  16ª DELEGACIA REGIONAL - LINHARES  ES  LINHARES    OUTRO LOCAL                        S/I   OUTRO LOCAL
+2      49852298   01/01/2023     22:00:00      02/01/2023        16:20:26              BU       10187438               VITIMA     7  MASCULINO     HETEROSSEXUAL         BRANCA          A07A1                    A  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE: CONTRA MULHER - LEI MARIA PENHA    POLICIA CIVIL DO ES                       DEAM VITÓRIA                       DEAM VITÓRIA  ES   VITORIA  SANTOS DUMONT     RUA ALAMEDA IRACI LEAL    RESIDÊNCIA
+3      49845339   01/01/2023     22:10:00      01/01/2023        23:21:33            BABU       10185194               VITIMA    16   FEMININO     NÃO INFORMADO  INDETERMINADA            G14                    G         CRIMES DIVERSOS                              CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  POLICIA MILITAR DO ES  8º BPM/1ª CIA - 1º PEL - COLATINA  8º BPM/1ª CIA - 1º PEL - COLATINA  ES  COLATINA       COLUMBIA                RUA COLIBRI    RESIDÊNCIA
+4      49845031   01/01/2023     21:20:00      01/01/2023        21:32:36              BU       10185039               VITIMA    17  MASCULINO     HETEROSSEXUAL         BRANCA            G14                    G         CRIMES DIVERSOS                              CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006    POLICIA CIVIL DO ES   13ª DELEGACIA REGIONAL - ARACRUZ   13ª DELEGACIA REGIONAL - ARACRUZ  ES   ARACRUZ      VILA RICA  RUA MANOEL ROCHA COUTINHO   VIA PÚBLICA
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  TIPO DE ENVOLVIMENTO: preenchido 100%; exemplos ['VITIMA']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['G14', 'A07A1', 'A07F', 'A13B', 'A17A', 'A11D']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['G', 'A', 'B', 'H', 'Z', 'C']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS', 'CRIMES CONTRA A PESSOA', 'CRIMES CONTRA PATRIMÔNIO', 'CONTRAVENÇÕES', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE: CONTRA MULHER - LEI MARIA PENHA', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL: CONTRA MULHER - LEI MARIA PENHA', 'CRIMES CONTRA A PESSOA: AMEAÇA: CONTRA MULHER - LEI MARIA PENHA', 'CRIMES CONTRA A PESSOA: DESCUMPRIMENTO DA MEDIDA PROTETIVA: CONTRA MULHER - LEI MARIA DA PENHA', 'CRIMES CONTRA A PESSOA: CALÚNIA, DIFAMAÇÃO E INJÚRIA: CONTRA MULHER - LEI MARIA PENHA']
+  MUNICÍPIO: preenchido 100%; exemplos ['MONTANHA', 'LINHARES', 'VITORIA', 'COLATINA', 'ARACRUZ', 'SAO MATEUS']
+  BAIRRO: preenchido 100%; exemplos ['LAJEDO', 'OUTRO LOCAL', 'SANTOS DUMONT', 'COLUMBIA', 'VILA RICA', 'GURIRI']
+  LOGRADOURO: preenchido 100%; exemplos ['RUA MONTE ALTO', 'S/I', 'RUA ALAMEDA IRACI LEAL', 'RUA COLIBRI', 'RUA MANOEL ROCHA COUTINHO', 'RUA LINHARES']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'OUTRO LOCAL', 'RESIDÊNCIA', 'AMBIENTE WEB', 'COMÉRCIO', 'HOSPITAL']
+
+## crimes-informaticos / CRIMES INFORMATICOS (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO   HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE GRUPO DE INCIDENTE                     TIPO DE INCIDENTE              AGÊNCIA                                    UNIDADE                          UNIDADE ORIGEM PC  UF  MUNICÍPIO              BAIRRO                     LOGRADOURO       TIPO DE LOCAL
+0      49848166   01/01/2023       07:50:00      02/01/2023        06:25:43              BU            G17                    G    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMÁTICOS  POLICIA CIVIL DO ES          5ª DELEGACIA REGIONAL - GUARAPARI          5ª DELEGACIA REGIONAL - GUARAPARI  ES  GUARAPARI           PALMEIRAS  EUGENIO BODART,VILLAGE DO SOL        AMBIENTE WEB
+1      53354988   01/01/2023  Indeterminada      04/01/2024        12:26:32              BU            G17                    G    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMÁTICOS  POLICIA CIVIL DO ES  DEL ESP REPRESSAO AOS CRIMES CIBERNETICOS  DEL ESP REPRESSAO AOS CRIMES CIBERNETICOS  ES      SERRA        HELIO FERRAZ              TV RIO ITABAPOANA        AMBIENTE WEB
+2      49850499   02/01/2023  Indeterminada      02/01/2023        12:44:52              BU            G17                    G    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMÁTICOS  POLICIA CIVIL DO ES                      16° DISTRITO POLICIAL                      16° DISTRITO POLICIAL  ES  CARIACICA  MORADA DE SANTA FE                 RUA HILDA RHOR          RESIDÊNCIA
+3      49852077   02/01/2023       15:30:00      02/01/2023        15:52:33              BU            G17                    G    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMÁTICOS  POLICIA CIVIL DO ES           13ª DELEGACIA REGIONAL - ARACRUZ           13ª DELEGACIA REGIONAL - ARACRUZ  ES    ARACRUZ              CENTRO                            S/I  REPARTICAO PUBLICA
+4      49858072   02/01/2023       10:57:00      03/01/2023        08:56:20              BU            G17                    G    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMÁTICOS  POLICIA CIVIL DO ES                      16° DISTRITO POLICIAL                      16° DISTRITO POLICIAL  ES  CARIACICA         SANTA LUZIA              RUA GNERAL OSÓRIO        AMBIENTE WEB
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['G17']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['G']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS: CRIMES INFORMÁTICOS']
+  MUNICÍPIO: preenchido 100%; exemplos ['GUARAPARI', 'SERRA', 'CARIACICA', 'ARACRUZ', 'ALFREDO CHAVES', 'VITORIA']
+  BAIRRO: preenchido 100%; exemplos ['PALMEIRAS', 'HELIO FERRAZ', 'MORADA DE SANTA FE', 'CENTRO', 'SANTA LUZIA', 'CAROLINA']
+  LOGRADOURO: preenchido 100%; exemplos ['EUGENIO BODART,VILLAGE DO SOL', 'TV RIO ITABAPOANA', 'RUA HILDA RHOR', 'S/I', 'RUA GNERAL OSÓRIO', 'ZONA RURAL']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['AMBIENTE WEB', 'RESIDÊNCIA', 'REPARTICAO PUBLICA', 'OUTRO LOCAL', 'AGÊNCIA BANCÁRIA', 'COMÉRCIO']
+
+## estelionato-fraude / ESTELIONATO E FRAUDE (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                             TIPO DE INCIDENTE              AGÊNCIA                             UNIDADE                   UNIDADE ORIGEM PC  UF   MUNICÍPIO               BAIRRO              LOGRADOURO TIPO DE LOCAL
+0      49841153   01/01/2023     11:00:00      01/01/2023        12:28:44              BU            B06                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  POLICIA CIVIL DO ES  2ª DELEGACIA REGIONAL - VILA VELHA  2ª DELEGACIA REGIONAL - VILA VELHA  ES  VILA VELHA  JOCKEY DE ITAPARICA             ROD. DO SOL   VIA PÚBLICA
+1      49841843   01/01/2023     10:00:00      01/01/2023        14:14:12              BU            B06                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  POLICIA CIVIL DO ES  2ª DELEGACIA REGIONAL - VILA VELHA  2ª DELEGACIA REGIONAL - VILA VELHA  ES  VILA VELHA               ATAIDE                   RUA C    RESIDÊNCIA
+2      49848319   01/01/2023     04:00:00      02/01/2023        07:18:44              BU            B06                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  POLICIA CIVIL DO ES                8° DISTRITO POLICIAL                8° DISTRITO POLICIAL  ES  VILA VELHA       SANTA PAULA II                     S/I  AMBIENTE WEB
+3      49848948   01/01/2023     10:44:00      02/01/2023        09:24:47              BU            B06                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  POLICIA CIVIL DO ES      6ª DELEGACIA REGIONAL - ALEGRE      6ª DELEGACIA REGIONAL - ALEGRE  ES      ALEGRE            GUARAREMA  RUA ANA BORGES BARBOSA  AMBIENTE WEB
+4      49850284   01/01/2023     18:00:00      02/01/2023        12:16:16              BU            B06                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  POLICIA CIVIL DO ES                       DP MARATAIZES                       DP MARATAIZES  ES  MARATAIZES            JACARANDA                     S/I  AMBIENTE WEB
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B06']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE']
+  MUNICÍPIO: preenchido 100%; exemplos ['VILA VELHA', 'ALEGRE', 'MARATAIZES', 'SERRA', 'VITORIA', 'SAO MATEUS']
+  BAIRRO: preenchido 100%; exemplos ['JOCKEY DE ITAPARICA', 'ATAIDE', 'SANTA PAULA II', 'GUARAREMA', 'JACARANDA', 'ANDRE CARLONI']
+  LOGRADOURO: preenchido 100%; exemplos ['ROD. DO SOL', 'RUA C', 'S/I', 'RUA ANA BORGES BARBOSA', 'RUA MARIA ELEONORA PEREIRA', 'RUA TANCREDO NEVES']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'RESIDÊNCIA', 'AMBIENTE WEB', 'OUTRO LOCAL', 'COMÉRCIO', 'AGÊNCIA BANCÁRIA']
+
+## roubo-celular / ROUBO DE CELULAR (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. SEQ.', 'TIPO OBJETO', 'AÇÃO OBJETO', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL', 'TIPO', 'MARCA', 'MODELO']
+  Nº OCORRÊNCIA DATA DO FATO   HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. SEQ.            TIPO OBJETO AÇÃO OBJETO CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE              AGÊNCIA                             UNIDADE                   UNIDADE ORIGEM PC  UF   MUNICÍPIO                BAIRRO           LOGRADOURO TIPO DE LOCAL TIPO     MARCA     MODELO
+0      49838192   01/01/2023       00:05:00      01/01/2023        03:31:46              BU    418984  APARELHOS TELEFONICOS     ROUBADO           B02A                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES   5ª DELEGACIA REGIONAL - GUARAPARI   5ª DELEGACIA REGIONAL - GUARAPARI  ES   GUARAPARI        PRAIA DO MORRO    AVENIDA BEIRA MAR   OUTRO LOCAL  S/I     APPLE  IPHONE 12
+1      49841493   01/01/2023  Indeterminada      01/01/2023        13:09:29              BU    419002  APARELHOS TELEFONICOS     ROUBADO            B02                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES  2ª DELEGACIA REGIONAL - VILA VELHA  2ª DELEGACIA REGIONAL - VILA VELHA  ES  VILA VELHA        PRAIA DA COSTA         AV SÃO PAULO   VIA PÚBLICA  S/I   SAMSUNG       A 32
+2      49842731   01/01/2023       01:30:00      01/01/2023        16:30:41              BU    419006  APARELHOS TELEFONICOS     ROUBADO           B02A                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES               11° DISTRITO POLICIAL               11° DISTRITO POLICIAL  ES       SERRA  ENSEADA DE JACARAIPE      RUA ABIDO SAADE   VIA PÚBLICA  S/I  MOTOROLA       G 42
+3      49845009   01/01/2023       20:30:00      01/01/2023        21:30:03              BU    419014  APARELHOS TELEFONICOS     ROUBADO           B02A                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES  2ª DELEGACIA REGIONAL - VILA VELHA  2ª DELEGACIA REGIONAL - VILA VELHA  ES  VILA VELHA               ARIBIRI                  S/I   VIA PÚBLICA  S/I   SAMSUNG   GALAX 10
+4      49848277   01/01/2023       13:00:00      02/01/2023        07:04:17              BU    419027  APARELHOS TELEFONICOS     ROUBADO           B02C                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES       3ª DELEGACIA REGIONAL - SERRA       3ª DELEGACIA REGIONAL - SERRA  ES     VITORIA       JARDIM DA PENHA  AV FERNANDO FERRARI       VEÍCULO  S/I        LG        S/I
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  TIPO OBJETO: preenchido 100%; exemplos ['APARELHOS TELEFONICOS']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B02A', 'B02', 'B02C', 'B02D', 'B01', 'B02H1']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B', 'Z', 'G', 'A', 'H', 'C']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CRIMES DIVERSOS', 'CRIMES CONTRA A PESSOA', 'CONTRAVENÇÕES', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL']
+  MUNICÍPIO: preenchido 100%; exemplos ['GUARAPARI', 'VILA VELHA', 'SERRA', 'VITORIA', 'CONCEICAO DA BARRA', 'MARATAIZES']
+  BAIRRO: preenchido 100%; exemplos ['PRAIA DO MORRO', 'PRAIA DA COSTA', 'ENSEADA DE JACARAIPE', 'ARIBIRI', 'JARDIM DA PENHA', 'CASTELANDIA']
+  LOGRADOURO: preenchido 100%; exemplos ['AVENIDA BEIRA MAR', 'AV SÃO PAULO', 'RUA ABIDO SAADE', 'S/I', 'AV FERNANDO FERRARI', 'AV. DR. OLIVIO LIRA']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['OUTRO LOCAL', 'VIA PÚBLICA', 'VEÍCULO', 'COMÉRCIO', 'RODOVIA ESTADUAL', 'CASA DE SHOW/EVENTOS']
+  TIPO: preenchido 100%; exemplos ['S/I']
+
+## roubo-bicicleta / ROUBO DE BICICLETA (0.4 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. SEQ.', 'TIPO OBJETO', 'AÇÃO OBJETO', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL', 'TIPO', 'MARCA', 'MODELO']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. SEQ. TIPO OBJETO AÇÃO OBJETO CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE              AGÊNCIA                             UNIDADE                   UNIDADE ORIGEM PC  UF   MUNICÍPIO               BAIRRO      LOGRADOURO TIPO DE LOCAL TIPO      MARCA                                                                                   MODELO
+0      49848836   02/01/2023     03:40:00      02/01/2023        09:10:07              BU     39335   BICICLETA     ROUBADO           B02A                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES  2ª DELEGACIA REGIONAL - VILA VELHA  2ª DELEGACIA REGIONAL - VILA VELHA  ES  VILA VELHA               GLORIA             S/I   VIA PÚBLICA  S/I  SEM MARCA                                               QUADRO MONARK, MODELO ANTIGO, COR VERMELHO
+1      49858454   02/01/2023     10:30:00      03/01/2023        09:43:47              BU     39352   BICICLETA     ROUBADO           B02A                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES       3ª DELEGACIA REGIONAL - SERRA       3ª DELEGACIA REGIONAL - SERRA  ES     VITORIA      JARDIM DA PENHA    RUA DO CANAL   VIA PÚBLICA  S/I      SENSE                                                                            MOUNTAIN BIKE
+2      49859033   02/01/2023     21:30:00      03/01/2023        10:51:16              BU     39353   BICICLETA     ROUBADO           B02A                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES  9ª DELEGACIA REGIONAL - ITAPEMIRIM  9ª DELEGACIA REGIONAL - ITAPEMIRIM  ES  MARATAIZES  BARRA DE ITAPEMIRIM   AV. PRINCIPAL   VIA PÚBLICA  S/I      GTSM1                                                                                MASCULINO
+3      49871881   02/01/2023     21:40:00      04/01/2023        16:30:50              BU     39369   BICICLETA     ROUBADO           B02A                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES                       DP MARATAIZES                       DP MARATAIZES  ES  MARATAIZES  BARRA DE ITAPEMIRIM             S/I   VIA PÚBLICA  S/I      GTSM1  BIcicleta GTS PRO M5 Intense aro 29 19" 24v freios de disco mecânico cor preto/vermelho
+4      49996679   02/01/2023     10:12:00      18/01/2023        12:13:33              BU     39553   BICICLETA     ROUBADO            B02                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES               16° DISTRITO POLICIAL               16° DISTRITO POLICIAL  ES   CARIACICA       VILA PALESTINA  RUA DA CRUZADA   OUTRO LOCAL  S/I      CALOI                                                                               nao lembro
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  TIPO OBJETO: preenchido 100%; exemplos ['BICICLETA']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B02A', 'B02', 'B02H2', 'B01G', 'B02G', 'B01A']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B', 'A', 'G', 'Z']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO', 'CRIMES CONTRA A PESSOA', 'CRIMES DIVERSOS', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS']
+  MUNICÍPIO: preenchido 100%; exemplos ['VILA VELHA', 'VITORIA', 'MARATAIZES', 'CARIACICA', 'GUARAPARI', 'SERRA']
+  BAIRRO: preenchido 100%; exemplos ['GLORIA', 'JARDIM DA PENHA', 'BARRA DE ITAPEMIRIM', 'VILA PALESTINA', 'ILHA DAS FLORES', 'SAO CONRADO']
+  LOGRADOURO: preenchido 100%; exemplos ['S/I', 'RUA DO CANAL', 'AV. PRINCIPAL', 'RUA DA CRUZADA', 'AV RUBENS RANGEL', 'AV RADIUM']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'OUTRO LOCAL', 'RESIDÊNCIA', 'REPARTICAO PUBLICA', 'RODOVIA ESTADUAL', 'FLORESTA']
+  TIPO: preenchido 100%; exemplos ['S/I']
+
+## roubo-veiculo / ROUBO DE VEÍCULO (1.8 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. SEQ.', 'TIPO OBJETO', 'AÇÃO OBJETO', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL', 'TIPO', 'MARCA', 'MODELO', 'COR VEÍCULO', 'UTILIDADE DO VEÍCULO']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. SEQ. TIPO OBJETO AÇÃO OBJETO CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                AGÊNCIA                                             UNIDADE                                   UNIDADE ORIGEM PC  UF   MUNICÍPIO         BAIRRO              LOGRADOURO TIPO DE LOCAL         TIPO       MARCA           MODELO COR VEÍCULO UTILIDADE DO VEÍCULO
+0      49842613   01/01/2023     16:11:00      01/01/2023        16:30:46            BABU    795635     VEICULO     ROUBADO           B02H                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA MILITAR DO ES                                    5º BPM - ARACRUZ                                    5º BPM - ARACRUZ  ES     ARACRUZ  BARRA DO SAHY      AV ADEMAR DOS REIS   VIA PÚBLICA    AUTOMÓVEL  VOLKSWAGEN          GOL 1.0      BRANCO                OUTRO
+1      49844377   01/01/2023     20:00:00      01/01/2023        21:16:23            BABU    795668     VEICULO     ROUBADO           B02G                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA MILITAR DO ES                                 10º BPM - GUARAPARI                                 10º BPM - GUARAPARI  ES   GUARAPARI        AMARELO           NAO INFORMADA    RESIDÊNCIA    AUTOMÓVEL        FIAT  SIENA FIRE FLEX    VERMELHO                OUTRO
+2      49846038   01/01/2023     20:00:00      01/01/2023        23:54:36              BU    795655     VEICULO     ROUBADO           B02H                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES                       3ª DELEGACIA REGIONAL - SERRA                       3ª DELEGACIA REGIONAL - SERRA  ES       SERRA       ELDORADO   RUA RIO SAO FRANCISCO   VIA PÚBLICA    AUTOMÓVEL     HYUNDAI     AZERA 3.0 V6      BRANCO                OUTRO
+3      49846902   01/01/2023     19:00:00      02/01/2023        01:48:02              BU    795662     VEICULO     ROUBADO           B02H                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES                   4ª DELEGACIA REGIONAL - CARIACICA                   4ª DELEGACIA REGIONAL - CARIACICA  ES   CARIACICA  SAO FRANCISCO     RUA DOS FOX MARIANE   VIA PÚBLICA  MOTOCICLETA       HONDA    CG 125 FAN ES       PRETO                OUTRO
+4      49850633   01/01/2023     22:40:00      02/01/2023        12:57:28              BU    795701     VEICULO     ROUBADO           B02H                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES  DEL ESPEC DE CRIMES DE FURTOS E ROUBOS DE VEÍCULOS  DEL ESPEC DE CRIMES DE FURTOS E ROUBOS DE VEÍCULOS  ES  VILA VELHA           IBES  PRAÇA ASSIS CHATOBRIAN   VIA PÚBLICA    AUTOMÓVEL        FORD     KA SE 1.0 HA      BRANCO                OUTRO
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BABU', 'BU']
+  TIPO OBJETO: preenchido 100%; exemplos ['VEICULO']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B02H', 'B02G', 'B02H1', 'B02H3', 'B02H3B', 'B02H3A']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B', 'Z', 'A', 'G', 'I', 'D']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CRIMES CONTRA A PESSOA', 'CRIMES DIVERSOS', 'OCORRÊNCIAS DE TRÂNSITO', 'CRIME CONTRA A ADMINISTRAÇÃO PÚBLICA']
+  MUNICÍPIO: preenchido 100%; exemplos ['ARACRUZ', 'GUARAPARI', 'SERRA', 'CARIACICA', 'VILA VELHA', 'SAO MATEUS']
+  BAIRRO: preenchido 100%; exemplos ['BARRA DO SAHY', 'AMARELO', 'ELDORADO', 'SAO FRANCISCO', 'IBES', 'VILA CAJUEIRO']
+  LOGRADOURO: preenchido 100%; exemplos ['AV ADEMAR DOS REIS', 'NAO INFORMADA', 'RUA RIO SAO FRANCISCO', 'RUA DOS FOX MARIANE', 'PRAÇA ASSIS CHATOBRIAN', 'S/I']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'RESIDÊNCIA', 'RODOVIA ESTADUAL', 'OUTRO LOCAL', 'FLORESTA', 'VEÍCULO']
+  TIPO: preenchido 100%; exemplos ['AUTOMÓVEL', 'MOTOCICLETA', 'CAMINHONETE', 'MOTONETA', 'QUADRICICLO', 'CAMIONETA']
+
+## furto-celular / FURTO DE CELULAR (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. SEQ.', 'TIPO OBJETO', 'AÇÃO OBJETO', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL', 'TIPO', 'MARCA', 'MODELO']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. SEQ.            TIPO OBJETO AÇÃO OBJETO CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                AGÊNCIA                UNIDADE      UNIDADE ORIGEM PC  UF           MUNICÍPIO                   BAIRRO               LOGRADOURO TIPO DE LOCAL TIPO     MARCA    MODELO
+0      49841640   01/01/2023     13:36:00      01/01/2023        13:38:03            BABU    419003  APARELHOS TELEFONICOS     FURTADO          B01H1                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA MILITAR DO ES       5º BPM - ARACRUZ       5º BPM - ARACRUZ  ES              FUNDAO             PRAIA GRANDE             RUA MUCURICI   VIA PÚBLICA  S/I   SAMSUNG  S10LPLUS
+1      49849141   01/01/2023     16:00:00      02/01/2023        09:56:07              BU    419049  APARELHOS TELEFONICOS     FURTADO           B01A                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES              DP GUACUI              DP GUACUI  ES              GUACUI                   CENTRO    RUA GUELMAR VALADARES   VIA PÚBLICA  S/I   SAMSUNG       A11
+2      49849353   01/01/2023     12:30:00      02/01/2023        10:25:30              BU    419052  APARELHOS TELEFONICOS     FURTADO           B01A                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES  DP CONCEICAO DA BARRA  DP CONCEICAO DA BARRA  ES  CONCEICAO DA BARRA              OUTRO LOCAL                      S/I   OUTRO LOCAL  S/I  MOTOROLA       S/I
+3      49849555   01/01/2023     07:53:00      02/01/2023        10:47:53              BU    419060  APARELHOS TELEFONICOS     FURTADO           B01G                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES         DP RIO BANANAL         DP RIO BANANAL  ES         RIO BANANAL  SAO JORGE DO TIRADENTES           TREVO TAMANINI    RESIDÊNCIA  S/I        LG     K 41S
+4      49849670   01/01/2023     12:40:00      02/01/2023        11:04:18              BU    419068  APARELHOS TELEFONICOS     FURTADO            B01                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES   2° DISTRITO POLICIAL   2° DISTRITO POLICIAL  ES             VITORIA                 GURIGICA  RUA MARIA PAIXÃO SANTOS      COMÉRCIO  S/I   SAMSUNG     A20 S
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BABU', 'BU']
+  TIPO OBJETO: preenchido 100%; exemplos ['APARELHOS TELEFONICOS']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B01H1', 'B01A', 'B01G', 'B01', 'B01B', 'B01D']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B', 'Z', 'G', 'A', 'O', 'C']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CRIMES DIVERSOS', 'CRIMES CONTRA A PESSOA', 'AUXÍLIO', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL']
+  MUNICÍPIO: preenchido 100%; exemplos ['FUNDAO', 'GUACUI', 'CONCEICAO DA BARRA', 'RIO BANANAL', 'VITORIA', 'SERRA']
+  BAIRRO: preenchido 100%; exemplos ['PRAIA GRANDE', 'CENTRO', 'OUTRO LOCAL', 'SAO JORGE DO TIRADENTES', 'GURIGICA', 'JARDIM CAMBURI']
+  LOGRADOURO: preenchido 100%; exemplos ['RUA MUCURICI', 'RUA GUELMAR VALADARES', 'S/I', 'TREVO TAMANINI', 'RUA MARIA PAIXÃO SANTOS', 'AV DANTE MICHELINE']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'OUTRO LOCAL', 'RESIDÊNCIA', 'COMÉRCIO', 'CASA DE SHOW/EVENTOS', 'VEÍCULO']
+  TIPO: preenchido 100%; exemplos ['S/I']
+
+## furto-bicicleta / FURTO DE BICICLETA (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. SEQ.', 'TIPO OBJETO', 'AÇÃO OBJETO', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL', 'TIPO', 'MARCA', 'MODELO']
+  Nº OCORRÊNCIA DATA DO FATO   HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. SEQ. TIPO OBJETO AÇÃO OBJETO CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE              AGÊNCIA                              UNIDADE                    UNIDADE ORIGEM PC  UF          MUNICÍPIO          BAIRRO                  LOGRADOURO TIPO DE LOCAL TIPO    MARCA         MODELO
+0      49849685   01/01/2023       04:30:00      02/01/2023        11:06:10              BU     39338   BICICLETA     FURTADO          B01H2                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES                 2° DISTRITO POLICIAL                 2° DISTRITO POLICIAL  ES            VITORIA       FRADINHOS              RUA JOSE MALTA    RESIDÊNCIA  S/I    CALOI        NAO SEI
+1      49851149   01/01/2023       03:00:00      02/01/2023        14:05:47              BU     39347   BICICLETA     FURTADO            B01                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES    5ª DELEGACIA REGIONAL - GUARAPARI    5ª DELEGACIA REGIONAL - GUARAPARI  ES          GUARAPARI    SANTA MONICA           AV ÁGUAS MARINHAS    RESIDÊNCIA  S/I  vintage          Retrô
+2      49860368   01/01/2023  Indeterminada      03/01/2023        13:22:43              BU     39356   BICICLETA     FURTADO          B01H2                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES                 DP JERONIMO MONTEIRO                 DP JERONIMO MONTEIRO  ES  JERONIMO MONTEIRO      ZONA RURAL           FAZENDA LUSITANIA   VIA PÚBLICA  S/I   MONARK       FEMININO
+3      49862372   01/01/2023  Indeterminada      03/01/2023        16:49:13              BU     39358   BICICLETA     FURTADO           B01G                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES  18ª DELEGACIA REGIONAL - SAO MATEUS  18ª DELEGACIA REGIONAL - SAO MATEUS  ES         SAO MATEUS          GURIRI                   RUA TREZE    RESIDÊNCIA  S/I     OGGI         groove
+4      49850121   02/01/2023       03:40:00      02/01/2023        12:00:31              BU     39341   BICICLETA     FURTADO            B01                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA CIVIL DO ES                 6° DISTRITO POLICIAL                 6° DISTRITO POLICIAL  ES         VILA VELHA  PRAIA DA COSTA  AVENIDA ANTONIO GIL VELOSO    RESIDÊNCIA  S/I     zouk  groove aro 26
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  TIPO OBJETO: preenchido 100%; exemplos ['BICICLETA']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B01H2', 'B01', 'B01G', 'B01D', 'B01J', 'G16']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B', 'G', 'A', 'Z']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO', 'CRIMES DIVERSOS', 'CRIMES CONTRA A PESSOA', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS']
+  MUNICÍPIO: preenchido 100%; exemplos ['VITORIA', 'GUARAPARI', 'JERONIMO MONTEIRO', 'SAO MATEUS', 'VILA VELHA', 'SERRA']
+  BAIRRO: preenchido 100%; exemplos ['FRADINHOS', 'SANTA MONICA', 'ZONA RURAL', 'GURIRI', 'PRAIA DA COSTA', 'NOVO HORIZONTE']
+  LOGRADOURO: preenchido 100%; exemplos ['RUA JOSE MALTA', 'AV ÁGUAS MARINHAS', 'FAZENDA LUSITANIA', 'RUA TREZE', 'AVENIDA ANTONIO GIL VELOSO', 'AV ANTO GIL VELOSO']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['RESIDÊNCIA', 'VIA PÚBLICA', 'OUTRO LOCAL', 'COMÉRCIO', 'RODOVIA ESTADUAL', 'REPARTICAO PUBLICA']
+  TIPO: preenchido 100%; exemplos ['S/I']
+
+## furto-veiculo / FURTO DE VEÍCULO (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. SEQ.', 'TIPO OBJETO', 'AÇÃO OBJETO', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL', 'TIPO', 'MARCA', 'MODELO', 'COR VEÍCULO', 'UTILIDADE DO VEÍCULO']
+  Nº OCORRÊNCIA DATA DO FATO   HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. SEQ. TIPO OBJETO AÇÃO OBJETO CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                AGÊNCIA                              UNIDADE                    UNIDADE ORIGEM PC  UF              MUNICÍPIO              BAIRRO                       LOGRADOURO TIPO DE LOCAL         TIPO       MARCA            MODELO COR VEÍCULO UTILIDADE DO VEÍCULO
+0      49838656   01/01/2023       04:17:00      01/01/2023        05:07:29            BABU    795669     VEICULO     FURTADO           B01H                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA MILITAR DO ES            8ª CIA IND - SANTA TERESA            8ª CIA IND - SANTA TERESA  ES  SANTA MARIA DE JETIBA     ALTOS SEBASTIAO  ROD. KURT CARL LUDWIG KERCKHOFF   VIA PÚBLICA  MOTOCICLETA       HONDA        CG 160 FAN    VERMELHO                OUTRO
+1      49840685   01/01/2023  Indeterminada      01/01/2023        11:06:23              BU    795620     VEICULO     FURTADO          B01H1                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES   2ª DELEGACIA REGIONAL - VILA VELHA   2ª DELEGACIA REGIONAL - VILA VELHA  ES             VILA VELHA              ITAPOA   RUA JAIME DUARTE DO NASCIMENTO   VIA PÚBLICA   CICLOMOTOR      OUTROS            OUTROS        AZUL                OUTRO
+2      49841640   01/01/2023       13:36:00      01/01/2023        13:38:03            BABU    795627     VEICULO     FURTADO          B01H1                    B  CRIMES CONTRA PATRIMÔNIO  POLICIA MILITAR DO ES                     5º BPM - ARACRUZ                     5º BPM - ARACRUZ  ES                 FUNDAO        PRAIA GRANDE                     RUA MUCURICI   VIA PÚBLICA  MOTOCICLETA       HONDA  NXR160 BROS ESDD    VERMELHO                OUTRO
+3      49842465   01/01/2023       14:30:00      01/01/2023        15:49:27              BU    795632     VEICULO     FURTADO           B01H                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES  18ª DELEGACIA REGIONAL - SAO MATEUS  18ª DELEGACIA REGIONAL - SAO MATEUS  ES             SAO MATEUS              GURIRI              AV OCEANO ATLANTICO   VIA PÚBLICA    AUTOMÓVEL  VOLKSWAGEN       GOL 1.0 GIV      BRANCO                OUTRO
+4      49845417   01/01/2023       21:15:00      01/01/2023        22:20:24              BU    795651     VEICULO     FURTADO          B01H1                    B  CRIMES CONTRA PATRIMÔNIO    POLICIA CIVIL DO ES   2ª DELEGACIA REGIONAL - VILA VELHA   2ª DELEGACIA REGIONAL - VILA VELHA  ES             VILA VELHA  PRAIA DE ITAPARICA     AV ESTUD JOSE JULIO DE SOUZA   VIA PÚBLICA  MOTOCICLETA      YAMAHA       FAZER YS250       PRETO                OUTRO
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BABU', 'BU']
+  TIPO OBJETO: preenchido 100%; exemplos ['VEICULO']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B01H', 'B01H1', 'B01', 'B01H3', 'B02H1', 'B01H3C']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B', 'Z', 'A', 'O', 'G', 'I']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CRIMES CONTRA A PESSOA', 'AUXÍLIO', 'CRIMES DIVERSOS', 'OCORRÊNCIAS DE TRÂNSITO']
+  MUNICÍPIO: preenchido 100%; exemplos ['SANTA MARIA DE JETIBA', 'VILA VELHA', 'FUNDAO', 'SAO MATEUS', 'MARATAIZES', 'SOORETAMA']
+  BAIRRO: preenchido 100%; exemplos ['ALTOS SEBASTIAO', 'ITAPOA', 'PRAIA GRANDE', 'GURIRI', 'PRAIA DE ITAPARICA', 'CENTRO']
+  LOGRADOURO: preenchido 100%; exemplos ['ROD. KURT CARL LUDWIG KERCKHOFF', 'RUA JAIME DUARTE DO NASCIMENTO', 'RUA MUCURICI', 'AV OCEANO ATLANTICO', 'AV ESTUD JOSE JULIO DE SOUZA', 'AV. GOV. FRANCISCO L. DE ÁGUIAR']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'OUTRO LOCAL', 'VEÍCULO', 'RESIDÊNCIA', 'COMÉRCIO', 'RODOVIA ESTADUAL']
+  TIPO: preenchido 100%; exemplos ['MOTOCICLETA', 'CICLOMOTOR', 'AUTOMÓVEL', 'MOTONETA', 'CAMINHÃO', 'CAMIONETA']
+
+## roubo-em-transporte-coletivo / ROUBO EM TRANSPORTE COLETIVO (1.3 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                                        TIPO DE INCIDENTE              AGÊNCIA                        UNIDADE              UNIDADE ORIGEM PC  UF   MUNICÍPIO              BAIRRO                              LOGRADOURO     TIPO DE LOCAL
+0      49848277   01/01/2023     13:00:00      02/01/2023        07:04:17              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES  3ª DELEGACIA REGIONAL - SERRA  3ª DELEGACIA REGIONAL - SERRA  ES     VITORIA     JARDIM DA PENHA                     AV FERNANDO FERRARI           VEÍCULO
+1      50129804   01/01/2023     14:00:00      01/02/2023        15:57:35              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES          14° DISTRITO POLICIAL          14° DISTRITO POLICIAL  ES   CARIACICA  NOVA ROSA DA PENHA                                     S/I           VEÍCULO
+2      49859669   01/01/2023     19:04:00      03/01/2023        11:56:16              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES          10° DISTRITO POLICIAL          10° DISTRITO POLICIAL  ES       SERRA     NOVA CARAPINA I                                  BR 101  RODOVIA ESTADUAL
+3      49932619   01/01/2023     19:14:00      11/01/2023        12:16:34              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES          10° DISTRITO POLICIAL          10° DISTRITO POLICIAL  ES       SERRA     NOVA CARAPINA I  BR 101 , PONTO DE NOVA CARAPINA, SERRA           VEÍCULO
+4      49880071   02/01/2023     23:35:00      05/01/2023        14:39:03              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES           9° DISTRITO POLICIAL           9° DISTRITO POLICIAL  ES  VILA VELHA        SAO TORQUATO                          MAGNO COUTINHO           VEÍCULO
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B02C']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO']
+  MUNICÍPIO: preenchido 100%; exemplos ['VITORIA', 'CARIACICA', 'SERRA', 'VILA VELHA', 'LINHARES', 'CACHOEIRO DE ITAPEMIRIM']
+  BAIRRO: preenchido 100%; exemplos ['JARDIM DA PENHA', 'NOVA ROSA DA PENHA', 'NOVA CARAPINA I', 'SAO TORQUATO', 'VILA RUBIM', 'FORTE SAO JOAO']
+  LOGRADOURO: preenchido 100%; exemplos ['AV FERNANDO FERRARI', 'S/I', 'BR 101', 'BR 101 , PONTO DE NOVA CARAPINA, SERRA', 'MAGNO COUTINHO', 'AV ALEXANDRE BUAIZ']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VEÍCULO', 'RODOVIA ESTADUAL', 'VIA PÚBLICA', 'OUTRO LOCAL', 'RODOVIA FEDERAL', 'EMBARCAÇÃO']
+
+## furto-a-pessoa-em-via-publica-jan-a-set-2023 / ROUBO EM TRANSPORTE COLETIVO (1.3 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                                        TIPO DE INCIDENTE              AGÊNCIA                        UNIDADE              UNIDADE ORIGEM PC  UF   MUNICÍPIO              BAIRRO                              LOGRADOURO     TIPO DE LOCAL
+0      49848277   01/01/2023     13:00:00      02/01/2023        07:04:17              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES  3ª DELEGACIA REGIONAL - SERRA  3ª DELEGACIA REGIONAL - SERRA  ES     VITORIA     JARDIM DA PENHA                     AV FERNANDO FERRARI           VEÍCULO
+1      50129804   01/01/2023     14:00:00      01/02/2023        15:57:35              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES          14° DISTRITO POLICIAL          14° DISTRITO POLICIAL  ES   CARIACICA  NOVA ROSA DA PENHA                                     S/I           VEÍCULO
+2      49859669   01/01/2023     19:04:00      03/01/2023        11:56:16              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES          10° DISTRITO POLICIAL          10° DISTRITO POLICIAL  ES       SERRA     NOVA CARAPINA I                                  BR 101  RODOVIA ESTADUAL
+3      49932619   01/01/2023     19:14:00      11/01/2023        12:16:34              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES          10° DISTRITO POLICIAL          10° DISTRITO POLICIAL  ES       SERRA     NOVA CARAPINA I  BR 101 , PONTO DE NOVA CARAPINA, SERRA           VEÍCULO
+4      49880071   02/01/2023     23:35:00      05/01/2023        14:39:03              BU           B02C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES           9° DISTRITO POLICIAL           9° DISTRITO POLICIAL  ES  VILA VELHA        SAO TORQUATO                          MAGNO COUTINHO           VEÍCULO
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B02C']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: ROUBO: EM TRANSPORTE COLETIVO']
+  MUNICÍPIO: preenchido 100%; exemplos ['VITORIA', 'CARIACICA', 'SERRA', 'VILA VELHA', 'LINHARES', 'CACHOEIRO DE ITAPEMIRIM']
+  BAIRRO: preenchido 100%; exemplos ['JARDIM DA PENHA', 'NOVA ROSA DA PENHA', 'NOVA CARAPINA I', 'SAO TORQUATO', 'VILA RUBIM', 'FORTE SAO JOAO']
+  LOGRADOURO: preenchido 100%; exemplos ['AV FERNANDO FERRARI', 'S/I', 'BR 101', 'BR 101 , PONTO DE NOVA CARAPINA, SERRA', 'MAGNO COUTINHO', 'AV ALEXANDRE BUAIZ']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VEÍCULO', 'RODOVIA ESTADUAL', 'VIA PÚBLICA', 'OUTRO LOCAL', 'RODOVIA FEDERAL', 'EMBARCAÇÃO']
+
+## roubo-em-residecia / ROUBO EM RESIDENCIA (0.2 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                                          TIPO DE INCIDENTE                AGÊNCIA                UNIDADE      UNIDADE ORIGEM PC  UF           MUNICÍPIO          BAIRRO           LOGRADOURO TIPO DE LOCAL
+0      49844377   01/01/2023     20:00:00      01/01/2023        21:16:23            BABU           B02G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM RESIDÊNCIA/CONDOMÍNIO  POLICIA MILITAR DO ES    10º BPM - GUARAPARI    10º BPM - GUARAPARI  ES           GUARAPARI         AMARELO        NAO INFORMADA    RESIDÊNCIA
+1      49854973   02/01/2023     21:47:00      02/01/2023        23:08:18            BABU           B02G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM RESIDÊNCIA/CONDOMÍNIO  POLICIA MILITAR DO ES     12º BPM - LINHARES     12º BPM - LINHARES  ES            LINHARES      ZONA RURAL  AV. LAGOA DO AGUIAR    RESIDÊNCIA
+2      49897422   04/01/2023     18:00:00      07/01/2023        16:00:58              BU           B02G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM RESIDÊNCIA/CONDOMÍNIO    POLICIA CIVIL DO ES  DP CONCEICAO DA BARRA  DP CONCEICAO DA BARRA  ES  CONCEICAO DA BARRA        MELEIRAS   ESTRADA DA MELEIRA   OUTRO LOCAL
+3      49897900   07/01/2023     17:08:00      07/01/2023        18:23:18            BABU           B02G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM RESIDÊNCIA/CONDOMÍNIO  POLICIA MILITAR DO ES          7º BPM/5ª CIA          7º BPM/5ª CIA  ES           CARIACICA  JARDIM AMERICA           AV AMERICA    RESIDÊNCIA
+4      49903859   08/01/2023     07:05:00      08/01/2023        07:10:49            BABU           B02G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM RESIDÊNCIA/CONDOMÍNIO  POLICIA MILITAR DO ES         13º BPM/1ª CIA         13º BPM/1ª CIA  ES          SAO MATEUS          GURIRI  AV OCEANO ATLANTICO   VIA PÚBLICA
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BABU', 'BU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B02G']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: ROUBO: EM RESIDÊNCIA/CONDOMÍNIO']
+  MUNICÍPIO: preenchido 100%; exemplos ['GUARAPARI', 'LINHARES', 'CONCEICAO DA BARRA', 'CARIACICA', 'SAO MATEUS', 'SERRA']
+  BAIRRO: preenchido 100%; exemplos ['AMARELO', 'ZONA RURAL', 'MELEIRAS', 'JARDIM AMERICA', 'GURIRI', 'PARQUE JACARAIPE']
+  LOGRADOURO: preenchido 100%; exemplos ['NAO INFORMADA', 'AV. LAGOA DO AGUIAR', 'ESTRADA DA MELEIRA', 'AV AMERICA', 'AV OCEANO ATLANTICO', 'RUA NATAL']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['RESIDÊNCIA', 'OUTRO LOCAL', 'VIA PÚBLICA', 'COMÉRCIO', 'RODOVIA ESTADUAL', 'ESCRITORIO']
+
+## roubo-em-comercio / ROUBO EM COMERCIO (0.5 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                                              TIPO DE INCIDENTE                AGÊNCIA               UNIDADE     UNIDADE ORIGEM PC  UF   MUNICÍPIO   BAIRRO                   LOGRADOURO TIPO DE LOCAL
+0      49852309   01/01/2023     17:00:00      02/01/2023        16:21:28              BU           B02D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM ESTABELECIMENTO COMERCIAL    POLICIA CIVIL DO ES  6° DISTRITO POLICIAL  6° DISTRITO POLICIAL  ES  VILA VELHA   GLORIA         AV CARLOS LINDEMBERG      COMÉRCIO
+1      49840274   01/01/2023     09:46:00      01/01/2023        10:49:37            BABU           B02D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  POLICIA MILITAR DO ES      1º BPM - VITORIA      1º BPM - VITORIA  ES     VITORIA  MARUIPE                   AV MARUIPE      COMÉRCIO
+2      49849695   01/01/2023     09:40:00      02/01/2023        11:07:27              BU           B02D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM ESTABELECIMENTO COMERCIAL    POLICIA CIVIL DO ES  2° DISTRITO POLICIAL  2° DISTRITO POLICIAL  ES     VITORIA  MARUIPE                   AV MARUIPE      COMÉRCIO
+3      49849716   01/01/2023     09:30:00      02/01/2023        11:10:28              BU           B02D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM ESTABELECIMENTO COMERCIAL    POLICIA CIVIL DO ES  2° DISTRITO POLICIAL  2° DISTRITO POLICIAL  ES     VITORIA  MARUIPE              AVENIDA MARUIPE      COMÉRCIO
+4      49849503   02/01/2023     10:42:00      02/01/2023        11:45:36            BABU           B02D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  POLICIA MILITAR DO ES           12ª CIA IND           12ª CIA IND  ES     VITORIA   JABOUR  RUA MILTON DE CASTRO MATTOS      COMÉRCIO
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B02D']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: ROUBO: EM ESTABELECIMENTO COMERCIAL']
+  MUNICÍPIO: preenchido 100%; exemplos ['VILA VELHA', 'VITORIA', 'SERRA', 'SAO GABRIEL DA PALHA', 'JAGUARE', 'COLATINA']
+  BAIRRO: preenchido 100%; exemplos ['GLORIA', 'MARUIPE', 'JABOUR', 'SAO DIOGO I', 'JARDIM LIMOEIRO', 'CENTRO']
+  LOGRADOURO: preenchido 100%; exemplos ['AV CARLOS LINDEMBERG', 'AV MARUIPE', 'AVENIDA MARUIPE', 'RUA MILTON DE CASTRO MATTOS', 'AV TERCEIRA AVENIDA', 'AV FLORIANÓPOLIS']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['COMÉRCIO', 'RODOVIA FEDERAL', 'VIA PÚBLICA', 'OUTRO LOCAL', 'RODOVIA ESTADUAL', 'CASA DE SHOW/EVENTOS']
+
+## roubo-a-pessoa / ROUBO A PESSOA (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                                         TIPO DE INCIDENTE                AGÊNCIA                            UNIDADE                  UNIDADE ORIGEM PC  UF   MUNICÍPIO          BAIRRO                           LOGRADOURO TIPO DE LOCAL
+0      49850705   01/01/2023     02:00:00      02/01/2023        13:07:17              BU           B02A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: A PESSOA EM VIA PÚBLICA    POLICIA CIVIL DO ES                      DP MARATAIZES                      DP MARATAIZES  ES  MARATAIZES          CENTRO                                  S/I   VIA PÚBLICA
+1      49848802   01/01/2023     04:00:00      02/01/2023        09:06:03              BU           B02A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: A PESSOA EM VIA PÚBLICA    POLICIA CIVIL DO ES              DP PRESIDENTE KENNEDY              DP PRESIDENTE KENNEDY  ES   GUARAPARI     OUTRO LOCAL     VIA QUE LIGA PERACANGA AO CENTRO   VIA PÚBLICA
+2      49842142   01/01/2023     14:56:00      01/01/2023        15:53:35            BABU           B02A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: A PESSOA EM VIA PÚBLICA  POLICIA MILITAR DO ES                10º BPM - GUARAPARI                10º BPM - GUARAPARI  ES   GUARAPARI          CENTRO  RUA PAULO EDUARDO PEREIRA DE AMORIM   VIA PÚBLICA
+3      49838192   01/01/2023     00:05:00      01/01/2023        03:31:46              BU           B02A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: A PESSOA EM VIA PÚBLICA    POLICIA CIVIL DO ES  5ª DELEGACIA REGIONAL - GUARAPARI  5ª DELEGACIA REGIONAL - GUARAPARI  ES   GUARAPARI  PRAIA DO MORRO                    AVENIDA BEIRA MAR   OUTRO LOCAL
+4      49842078   01/01/2023     05:30:00      01/01/2023        14:45:16              BU           B02A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ROUBO: A PESSOA EM VIA PÚBLICA    POLICIA CIVIL DO ES  5ª DELEGACIA REGIONAL - GUARAPARI  5ª DELEGACIA REGIONAL - GUARAPARI  ES   GUARAPARI  PRAIA DO MORRO                    AVENIDA BEIRA MAR   OUTRO LOCAL
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B02A']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: ROUBO: A PESSOA EM VIA PÚBLICA']
+  MUNICÍPIO: preenchido 100%; exemplos ['MARATAIZES', 'GUARAPARI', 'VILA VELHA', 'IBITIRAMA', 'VITORIA', 'CARIACICA']
+  BAIRRO: preenchido 100%; exemplos ['CENTRO', 'OUTRO LOCAL', 'PRAIA DO MORRO', 'BARRA DO JUCU', 'PEDRA ROXA', 'GUARANHUNS']
+  LOGRADOURO: preenchido 100%; exemplos ['S/I', 'VIA QUE LIGA PERACANGA AO CENTRO', 'RUA PAULO EDUARDO PEREIRA DE AMORIM', 'AVENIDA BEIRA MAR', 'RODOVIA PRINCIPAL', 'RUA ROSA DE PRATA']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'OUTRO LOCAL', 'CASA DE SHOW/EVENTOS', 'RODOVIA ESTADUAL', 'EMBARCAÇÃO', 'RODOVIA FEDERAL']
+
+## furto-em-residencia / FURTO EM RESIDENCIA (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO   HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                                          TIPO DE INCIDENTE              AGÊNCIA                                         UNIDADE                               UNIDADE ORIGEM PC  UF                MUNICÍPIO           BAIRRO          LOGRADOURO TIPO DE LOCAL
+0      49850405   01/01/2023  Indeterminada      02/01/2023        12:33:56              BU           B01G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM RESIDÊNCIA/CONDOMÍNIO  POLICIA CIVIL DO ES                                   DP MARATAIZES                                   DP MARATAIZES  ES               MARATAIZES  BREJO DOS PATOS                 S/I    RESIDÊNCIA
+1      49859894   01/01/2023       15:00:00      03/01/2023        12:25:12              BU           B01G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM RESIDÊNCIA/CONDOMÍNIO  POLICIA CIVIL DO ES                                   DP MARATAIZES                                   DP MARATAIZES  ES               MARATAIZES        ATLANTICO   AVENIDA ATLANTICA    RESIDÊNCIA
+2      49860241   01/01/2023  Indeterminada      03/01/2023        13:09:50              BU           B01G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM RESIDÊNCIA/CONDOMÍNIO  POLICIA CIVIL DO ES              9ª DELEGACIA REGIONAL - ITAPEMIRIM              9ª DELEGACIA REGIONAL - ITAPEMIRIM  ES               ITAPEMIRIM         ITAPECOA    RUA PROJETADA,SN    RESIDÊNCIA
+3      49858026   01/01/2023       22:00:00      03/01/2023        08:51:13              BU           B01G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM RESIDÊNCIA/CONDOMÍNIO  POLICIA CIVIL DO ES  7ª DELEGACIA REGIONAL- CACHOEIRO DE ITAPEMIRIM  7ª DELEGACIA REGIONAL- CACHOEIRO DE ITAPEMIRIM  ES  CACHOEIRO DE ITAPEMIRIM              IBC     RUA ANGELO RIGO    RESIDÊNCIA
+4      49840955   01/01/2023       00:10:00      01/01/2023        11:54:59              BU           B01G                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM RESIDÊNCIA/CONDOMÍNIO  POLICIA CIVIL DO ES               5ª DELEGACIA REGIONAL - GUARAPARI               5ª DELEGACIA REGIONAL - GUARAPARI  ES                GUARAPARI   PRAIA DO MORRO  RUA BELO HORIZONTE    RESIDÊNCIA
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B01G']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: FURTO: EM RESIDÊNCIA/CONDOMÍNIO']
+  MUNICÍPIO: preenchido 100%; exemplos ['MARATAIZES', 'ITAPEMIRIM', 'CACHOEIRO DE ITAPEMIRIM', 'GUARAPARI', 'VILA VELHA', 'DOMINGOS MARTINS']
+  BAIRRO: preenchido 100%; exemplos ['BREJO DOS PATOS', 'ATLANTICO', 'ITAPECOA', 'IBC', 'PRAIA DO MORRO', 'BARRA DO JUCU']
+  LOGRADOURO: preenchido 100%; exemplos ['S/I', 'AVENIDA ATLANTICA', 'RUA PROJETADA,SN', 'RUA ANGELO RIGO', 'RUA BELO HORIZONTE', 'AGENOR LARANJA']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['RESIDÊNCIA', 'VIA PÚBLICA', 'COMÉRCIO', 'REPARTICAO PUBLICA', 'OUTRO LOCAL', 'RODOVIA ESTADUAL']
+
+## furto-em-transporte-coletivo / FURTO EM TRANSPORTE COLETIVO (1.6 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                                        TIPO DE INCIDENTE              AGÊNCIA                             UNIDADE                   UNIDADE ORIGEM PC  UF   MUNICÍPIO                 BAIRRO            LOGRADOURO TIPO DE LOCAL
+0      49869059   02/01/2023     15:30:00      04/01/2023        11:05:44              BU           B01C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES               16° DISTRITO POLICIAL               16° DISTRITO POLICIAL  ES   CARIACICA         CAMPINA GRANDE                   S/I       VEÍCULO
+1      49851948   02/01/2023     11:00:00      02/01/2023        15:36:49              BU           B01C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES  2ª DELEGACIA REGIONAL - VILA VELHA  2ª DELEGACIA REGIONAL - VILA VELHA  ES  VILA VELHA  DIVINO ESPIRITO SANTO  AV LUCIANO DAS NEVES       VEÍCULO
+2      49851711   02/01/2023     11:00:00      02/01/2023        15:08:20              BU           B01C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES       3ª DELEGACIA REGIONAL - SERRA       3ª DELEGACIA REGIONAL - SERRA  ES   CARIACICA         JARDIM AMERICA                   S/I       VEÍCULO
+3      49877265   02/01/2023     09:00:00      05/01/2023        08:59:18              BU           B01C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES   4ª DELEGACIA REGIONAL - CARIACICA   4ª DELEGACIA REGIONAL - CARIACICA  ES   CARIACICA     NOVA ROSA DA PENHA                   S/I   VIA PÚBLICA
+4      49888538   02/01/2023     18:30:00      06/01/2023        15:02:30              BU           B01C                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM TRANSPORTE COLETIVO  POLICIA CIVIL DO ES               11° DISTRITO POLICIAL               11° DISTRITO POLICIAL  ES       SERRA        NOVA CARAPINA I                   S/I   VIA PÚBLICA
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B01C']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: FURTO: EM TRANSPORTE COLETIVO']
+  MUNICÍPIO: preenchido 100%; exemplos ['CARIACICA', 'VILA VELHA', 'SERRA', 'VITORIA', 'GUARAPARI', 'SAO MATEUS']
+  BAIRRO: preenchido 100%; exemplos ['CAMPINA GRANDE', 'DIVINO ESPIRITO SANTO', 'JARDIM AMERICA', 'NOVA ROSA DA PENHA', 'NOVA CARAPINA I', 'ALVORADA']
+  LOGRADOURO: preenchido 100%; exemplos ['S/I', 'AV LUCIANO DAS NEVES', 'RUA ANA SIQUEIRA', 'ROD BR 262', 'ROD ES 010', 'R. DOM PEDRO II']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VEÍCULO', 'VIA PÚBLICA', 'OUTRO LOCAL', 'EMBARCAÇÃO', 'RODOVIA FEDERAL', 'RODOVIA ESTADUAL']
+
+## furto-em-comercio / FURTO EM COMÉRCIO (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                                              TIPO DE INCIDENTE              AGÊNCIA                            UNIDADE                  UNIDADE ORIGEM PC  UF   MUNICÍPIO                  BAIRRO               LOGRADOURO TIPO DE LOCAL
+0      49995157   01/01/2023     21:00:00      18/01/2023        09:11:43              BU           B01D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM ESTABELECIMENTO COMERCIAL  POLICIA CIVIL DO ES                           DP PIUMA                           DP PIUMA  ES       PIUMA            JARDIM MAILY                      S/I      COMÉRCIO
+1      49841780   01/01/2023     03:20:00      01/01/2023        14:02:28              BU           B01D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM ESTABELECIMENTO COMERCIAL  POLICIA CIVIL DO ES  5ª DELEGACIA REGIONAL - GUARAPARI  5ª DELEGACIA REGIONAL - GUARAPARI  ES   GUARAPARI                  CENTRO       RUA CARLOS SANTANA      COMÉRCIO
+2      49850752   01/01/2023     05:30:00      02/01/2023        13:14:08              BU           B01D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM ESTABELECIMENTO COMERCIAL  POLICIA CIVIL DO ES               7° DISTRITO POLICIAL               7° DISTRITO POLICIAL  ES  VILA VELHA  COQUEIRAL DE ITAPARICA              RUA ITAUNAS      COMÉRCIO
+3      49911786   01/01/2023     05:00:00      09/01/2023        08:20:06              BU           B01D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM ESTABELECIMENTO COMERCIAL  POLICIA CIVIL DO ES               1° DISTRITO POLICIAL               1° DISTRITO POLICIAL  ES     VITORIA                  CENTRO     AV JERONIMO MONTEIRO      COMÉRCIO
+4      49850062   01/01/2023     21:03:00      02/01/2023        11:54:01              BU           B01D                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: EM ESTABELECIMENTO COMERCIAL  POLICIA CIVIL DO ES               1° DISTRITO POLICIAL               1° DISTRITO POLICIAL  ES     VITORIA                  CENTRO  AVENIDA PRINCESA ISABEL   OUTRO LOCAL
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B01D']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: FURTO: EM ESTABELECIMENTO COMERCIAL']
+  MUNICÍPIO: preenchido 100%; exemplos ['PIUMA', 'GUARAPARI', 'VILA VELHA', 'VITORIA', 'SERRA', 'LINHARES']
+  BAIRRO: preenchido 100%; exemplos ['JARDIM MAILY', 'CENTRO', 'COQUEIRAL DE ITAPARICA', 'BENTO FERREIRA', 'JARDIM DA PENHA', 'MANGUINHOS']
+  LOGRADOURO: preenchido 100%; exemplos ['S/I', 'RUA CARLOS SANTANA', 'RUA ITAUNAS', 'AV JERONIMO MONTEIRO', 'AVENIDA PRINCESA ISABEL', 'RUA CORONEL SCHWAB FILHO']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['COMÉRCIO', 'OUTRO LOCAL', 'CASA DE SHOW/EVENTOS', 'VIA PÚBLICA', 'RESIDÊNCIA', 'CONSULTORIO']
+
+## furto-a-pessoa / FURTO A PESSOA (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'DATA DE CRIAÇÃO', 'HORA DE CRIAÇÃO', 'TIPO DE BOLETIM', 'CÓD. INCIDENTE', 'CÓD. GRUPO INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UNIDADE ORIGEM PC', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO DATA DE CRIAÇÃO HORA DE CRIAÇÃO TIPO DE BOLETIM CÓD. INCIDENTE CÓD. GRUPO INCIDENTE        GRUPO DE INCIDENTE                                         TIPO DE INCIDENTE                AGÊNCIA                            UNIDADE                  UNIDADE ORIGEM PC  UF            MUNICÍPIO               BAIRRO                    LOGRADOURO TIPO DE LOCAL
+0      49869270   01/01/2023     04:00:00      04/01/2023        11:31:48              BU           B01A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: A PESSOA EM VIA PÚBLICA    POLICIA CIVIL DO ES                      DP MARATAIZES                      DP MARATAIZES  ES           MARATAIZES  BARRA DE ITAPEMIRIM              AV RUBENS RANGEL   VIA PÚBLICA
+1      49877667   01/01/2023     16:00:00      05/01/2023        09:59:30              BU           B01A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: A PESSOA EM VIA PÚBLICA    POLICIA CIVIL DO ES             DP SAO JOSE DO CALCADO             DP SAO JOSE DO CALCADO  ES  SAO JOSE DO CALCADO                 JACA                 PRAÇA DO JACÁ   VIA PÚBLICA
+2      49837865   01/01/2023     03:05:00      01/01/2023        03:39:14            BABU           B01A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: A PESSOA EM VIA PÚBLICA  POLICIA MILITAR DO ES                      3º BPM/2ª CIA                      3º BPM/2ª CIA  ES               GUACUI               CENTRO                NAO CADASTRADA   VIA PÚBLICA
+3      49849141   01/01/2023     16:00:00      02/01/2023        09:56:07              BU           B01A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: A PESSOA EM VIA PÚBLICA    POLICIA CIVIL DO ES                          DP GUACUI                          DP GUACUI  ES               GUACUI               CENTRO         RUA GUELMAR VALADARES   VIA PÚBLICA
+4      50009048   01/01/2023     18:00:00      19/01/2023        17:06:09              BU           B01A                    B  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: FURTO: A PESSOA EM VIA PÚBLICA    POLICIA CIVIL DO ES  5ª DELEGACIA REGIONAL - GUARAPARI  5ª DELEGACIA REGIONAL - GUARAPARI  ES            GUARAPARI          OUTRO LOCAL  RUA PROJETADA BARRA DO LIMÃO      COMÉRCIO
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['B01A']
+  CÓD. GRUPO INCIDENTE: preenchido 100%; exemplos ['B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: FURTO: A PESSOA EM VIA PÚBLICA']
+  MUNICÍPIO: preenchido 100%; exemplos ['MARATAIZES', 'SAO JOSE DO CALCADO', 'GUACUI', 'GUARAPARI', 'VILA VELHA', 'CARIACICA']
+  BAIRRO: preenchido 100%; exemplos ['BARRA DE ITAPEMIRIM', 'JACA', 'CENTRO', 'OUTRO LOCAL', 'PRAIA DO MORRO', 'SANTA MONICA']
+  LOGRADOURO: preenchido 100%; exemplos ['AV RUBENS RANGEL', 'PRAÇA DO JACÁ', 'NAO CADASTRADA', 'RUA GUELMAR VALADARES', 'RUA PROJETADA BARRA DO LIMÃO', 'S/I']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'COMÉRCIO', 'OUTRO LOCAL', 'VEÍCULO', 'CASA DE SHOW/EVENTOS', 'REPARTICAO PUBLICA']
+
+## violencia-contra-mulher-2022_2023 / VIOLENCIA CONTRA MULHE_2022_2024.csv (2.0 MB lidos)
+colunas: ['DATA DO FATO', 'HORA DO FATO', 'TIPO DE BOLETIM', 'TIPO DE ENVOLVIMENTO', 'IDADE', 'SEXO', 'CÚTIS', 'CÓD. INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICÍPIO', 'BAIRRO', 'TIPO DE LOCAL']
+  DATA DO FATO HORA DO FATO TIPO DE BOLETIM TIPO DE ENVOLVIMENTO IDADE      SEXO   CÚTIS CÓD. INCIDENTE      GRUPO DE INCIDENTE                                                                               TIPO DE INCIDENTE  UF           MUNICÍPIO        BAIRRO TIPO DE LOCAL
+0   01/01/2022     00:25:00            BABU               VITIMA   S/I  FEMININO     S/I            G14         CRIMES DIVERSOS                                               CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES              FUNDAO  PRAIA GRANDE    RESIDÊNCIA
+1   01/01/2022     00:00:00            BABU               VITIMA   S/I  FEMININO     S/I            G14         CRIMES DIVERSOS                                               CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES  CONCEICAO DA BARRA       ITAUNAS   VIA PÚBLICA
+2   01/01/2022     23:01:00            BABU               VITIMA   S/I  FEMININO   PARDA            G14         CRIMES DIVERSOS                                               CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES            ANCHIETA     JABAQUARA    RESIDÊNCIA
+3   01/01/2022     01:30:00              BU               VITIMA   S/I  FEMININO  BRANCA           A17A  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: DESCUMPRIMENTO DA MEDIDA PROTETIVA: CONTRA MULHER - LEI MARIA DA PENHA  ES          VILA VELHA  VILA GARRIDO   VIA PÚBLICA
+4   01/01/2022     03:00:00              BU               VITIMA     3  FEMININO  BRANCA           A07F  CRIMES CONTRA A PESSOA                         CRIMES CONTRA A PESSOA: LESÃO CORPORAL: CONTRA MULHER - LEI MARIA PENHA  ES          VILA VELHA   NOVO MEXICO   VIA PÚBLICA
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BABU', 'BU', 'BU - Trânsito']
+  TIPO DE ENVOLVIMENTO: preenchido 100%; exemplos ['VITIMA']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['G14', 'A17A', 'A07F', 'C14', 'A13D', 'H01B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS', 'CRIMES CONTRA A PESSOA', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL', 'CONTRAVENÇÕES', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006', 'CRIMES CONTRA A PESSOA: DESCUMPRIMENTO DA MEDIDA PROTETIVA: CONTRA MULHER - LEI MARIA DA PENHA', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL: CONTRA MULHER - LEI MARIA PENHA', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL: ESTUPRO DE VULNERÁVEL', 'CRIMES CONTRA A PESSOA: AMEAÇA: VIOLÊNCIA PSICOLÓGICA CONTRA A MULHER', 'CONTRAVENÇÕES: VIAS DE FATO: CONTRA MULHER - LEI MARIA PENHA']
+  MUNICÍPIO: preenchido 100%; exemplos ['FUNDAO', 'CONCEICAO DA BARRA', 'ANCHIETA', 'VILA VELHA', 'SERRA', 'ARACRUZ']
+  BAIRRO: preenchido 100%; exemplos ['PRAIA GRANDE', 'ITAUNAS', 'JABAQUARA', 'VILA GARRIDO', 'NOVO MEXICO', 'CHACARA PARREIRAL']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['RESIDÊNCIA', 'VIA PÚBLICA', 'OUTRO LOCAL', 'AMBIENTE WEB', 'HOSPITAL', 'ZONA RURAL']
+
+## roubo-a-pessoa-em-via-publica / ROUBO-A-PESSOA-EM-VIA-PUBLICA-JAN-A-SET-2023.csv (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICIPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO        GRUPO DE INCIDENTE                                         TIPO DE INCIDENTE  UF   MUNICIPIO                BAIRRO                           LOGRADOURO TIPO DE LOCAL
+0      49838192     1/1/2023     00:05:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES   GUARAPARI        PRAIA DO MORRO                    AVENIDA BEIRA MAR   OUTRO LOCAL
+1      49840585     1/1/2023     07:20:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES  VILA VELHA     CENTRO VILA VELHA                        AV CHAMPAGNAT   VIA PUBLICA
+2      49842078     1/1/2023     05:30:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES   GUARAPARI        PRAIA DO MORRO                    AVENIDA BEIRA MAR   OUTRO LOCAL
+3      49842142     1/1/2023     14:56:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES   GUARAPARI                CENTRO  RUA PAULO EDUARDO PEREIRA DE AMORIM   VIA PUBLICA
+4      49842731     1/1/2023     01:30:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES       SERRA  ENSEADA DE JACARAIPE                      RUA ABIDO SAADE   VIA PUBLICA
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA']
+  MUNICIPIO: preenchido 100%; exemplos ['GUARAPARI', 'VILA VELHA', 'SERRA', 'LINHARES', 'SAO MATEUS', 'CARIACICA']
+  BAIRRO: preenchido 100%; exemplos ['PRAIA DO MORRO', 'CENTRO VILA VELHA', 'CENTRO', 'ENSEADA DE JACARAIPE', 'INTERLAGOS', 'ARIBIRI']
+  LOGRADOURO: preenchido 100%; exemplos ['AVENIDA BEIRA MAR', 'AV CHAMPAGNAT', 'RUA PAULO EDUARDO PEREIRA DE AMORIM', 'RUA ABIDO SAADE', 'RUA JOAO GAMA', 'Sem Informacao']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['OUTRO LOCAL', 'VIA PUBLICA', 'RODOVIA ESTADUAL', 'CASA DE SHOW/EVENTOS', 'VEICULO', 'RODOVIA FEDERAL']
+
+## roubo-a-pessoa-em-via-publica-jan-e-fev-2023 / ROUBO-A-PESSOA-EM-VIA-PÚBLICA-JAN-E-FEV-2023.csv (0.5 MB lidos)
+colunas: ['Nº OCORRENCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICIPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRENCIA DATA DO FATO HORA DO FATO        GRUPO DE INCIDENTE                                         TIPO DE INCIDENTE  UF   MUNICIPIO                BAIRRO                           LOGRADOURO TIPO DE LOCAL
+0      49838192     1/1/2023     00:05:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES   GUARAPARI        PRAIA DO MORRO                    AVENIDA BEIRA MAR   OUTRO LOCAL
+1      49840585     1/1/2023     07:20:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES  VILA VELHA     CENTRO VILA VELHA                        AV CHAMPAGNAT   VIA PUBLICA
+2      49842078     1/1/2023     05:30:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES   GUARAPARI        PRAIA DO MORRO                    AVENIDA BEIRA MAR   OUTRO LOCAL
+3      49842142     1/1/2023     14:56:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES   GUARAPARI                CENTRO  RUA PAULO EDUARDO PEREIRA DE AMORIM   VIA PUBLICA
+4      49842731     1/1/2023     01:30:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA  ES       SERRA  ENSEADA DE JACARAIPE                      RUA ABIDO SAADE   VIA PUBLICA
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO: ROUBO: A PESSOA EM VIA PUBLICA']
+  MUNICIPIO: preenchido 100%; exemplos ['GUARAPARI', 'VILA VELHA', 'SERRA', 'LINHARES', 'SAO MATEUS', 'CARIACICA']
+  BAIRRO: preenchido 100%; exemplos ['PRAIA DO MORRO', 'CENTRO VILA VELHA', 'CENTRO', 'ENSEADA DE JACARAIPE', 'INTERLAGOS', 'ARIBIRI']
+  LOGRADOURO: preenchido 100%; exemplos ['AVENIDA BEIRA MAR', 'AV CHAMPAGNAT', 'RUA PAULO EDUARDO PEREIRA DE AMORIM', 'RUA ABIDO SAADE', 'RUA JOAO GAMA', 'Sem Informacao']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['OUTRO LOCAL', 'VIA PUBLICA', 'RODOVIA ESTADUAL', 'CASA DE SHOW/EVENTOS', 'VEICULO', 'RODOVIA FEDERAL']
+
+## roubo-de-veiculos-jan-a-set-2023 / ROUBO-DE-VEÍCULOS-JAN-A-SET-2023.csv (0.2 MB lidos)
+colunas: ['Nº OCORRENCIA', 'DATA DO FATO', 'HORA DO FATO', 'TIPO DE INCIDENTE', 'UF', 'MUNICIPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRENCIA DATA DO FATO HORA DO FATO TIPO DE INCIDENTE  UF   MUNICIPIO         BAIRRO              LOGRADOURO TIPO DE LOCAL
+0      49842613     1/1/2023     16:11:00  ROUBO DE VEICULO  ES     ARACRUZ  BARRA DO SAHY      AV ADEMAR DOS REIS   VIA PUBLICA
+1      49844377     1/1/2023     20:00:00  ROUBO DE VEICULO  ES   GUARAPARI        AMARELO           NAO INFORMADA    RESIDENCIA
+2      49846038     1/1/2023     20:00:00  ROUBO DE VEICULO  ES       SERRA       ELDORADO   RUA RIO SAO FRANCISCO   VIA PUBLICA
+3      49846902     1/1/2023     19:00:00  ROUBO DE VEICULO  ES   CARIACICA  SAO FRANCISCO     RUA DOS FOX MARIANE   VIA PUBLICA
+4      49850633     1/1/2023     22:40:00  ROUBO DE VEICULO  ES  VILA VELHA           IBES  PRACA ASSIS CHATOBRIAN   VIA PUBLICA
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['ROUBO DE VEICULO']
+  MUNICIPIO: preenchido 100%; exemplos ['ARACRUZ', 'GUARAPARI', 'SERRA', 'CARIACICA', 'VILA VELHA', 'SAO MATEUS']
+  BAIRRO: preenchido 100%; exemplos ['BARRA DO SAHY', 'AMARELO', 'ELDORADO', 'SAO FRANCISCO', 'IBES', 'VILA CAJUEIRO']
+  LOGRADOURO: preenchido 100%; exemplos ['AV ADEMAR DOS REIS', 'NAO INFORMADA', 'RUA RIO SAO FRANCISCO', 'RUA DOS FOX MARIANE', 'PRACA ASSIS CHATOBRIAN', 'Sem Informacao']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PUBLICA', 'RESIDENCIA', 'RODOVIA ESTADUAL', 'OUTRO LOCAL', 'FLORESTA', 'VEICULO']
+
+## roubo-em-estabelecimento-comercial-jan-a-set-2023 / ROUBO-EM-ESTABELECIMENTO-COMERCIAL-JAN-A-SET-2023.csv (0.1 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO        GRUPO DE INCIDENTE                                              TIPO DE INCIDENTE  UF   MUNICÍPIO   BAIRRO                   LOGRADOURO TIPO DE LOCAL
+0      49840274     1/1/2023     09:46:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES     VITORIA  MARUIPE                   AV MARUIPE      COMERCIO
+1      49849503     1/2/2023     10:42:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES     VITORIA   JABOUR  RUA MILTON DE CASTRO MATTOS      COMERCIO
+2      49849695     1/1/2023     09:40:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES     VITORIA  MARUIPE                   AV MARUIPE      COMERCIO
+3      49849716     1/1/2023     09:30:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES     VITORIA  MARUIPE              AVENIDA MARUIPE      COMERCIO
+4      49852309     1/1/2023     17:00:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES  VILA VELHA   GLORIA         AV CARLOS LINDEMBERG      COMERCIO
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL']
+  MUNICÍPIO: preenchido 100%; exemplos ['VITORIA', 'VILA VELHA', 'SAO GABRIEL DA PALHA', 'SERRA', 'JAGUARE', 'SAO MATEUS']
+  BAIRRO: preenchido 100%; exemplos ['MARUIPE', 'JABOUR', 'GLORIA', 'CENTRO', 'SAO DIOGO I', 'JARDIM LIMOEIRO']
+  LOGRADOURO: preenchido 100%; exemplos ['AV MARUIPE', 'RUA MILTON DE CASTRO MATTOS', 'AVENIDA MARUIPE', 'AV CARLOS LINDEMBERG', 'AV GRACIANO NEVES', 'AV TERCEIRA AVENIDA']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['COMERCIO', 'VIA PUBLICA', 'RODOVIA FEDERAL', 'OUTRO LOCAL', 'RODOVIA ESTADUAL', 'CASA DE SHOW/EVENTOS']
+
+## roubo-em-estabelecimento-comercial-jan-e-fev-2023 / ROUBO-EM-ESTABELECIMENTO-COMERCIAL-JAN-E-FEV-2023.csv (0.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICIPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO        GRUPO DE INCIDENTE                                              TIPO DE INCIDENTE  UF   MUNICIPIO   BAIRRO                   LOGRADOURO TIPO DE LOCAL
+0      49840274     1/1/2023     09:46:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES     VITORIA  MARUIPE                   AV MARUIPE      COMERCIO
+1      49849503     1/2/2023     10:42:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES     VITORIA   JABOUR  RUA MILTON DE CASTRO MATTOS      COMERCIO
+2      49849695     1/1/2023     09:40:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES     VITORIA  MARUIPE                   AV MARUIPE      COMERCIO
+3      49849716     1/1/2023     09:30:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES     VITORIA  MARUIPE              AVENIDA MARUIPE      COMERCIO
+4      49852309     1/1/2023     17:00:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL  ES  VILA VELHA   GLORIA         AV CARLOS LINDEMBERG      COMERCIO
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO: ROUBO: EM ESTABELECIMENTO COMERCIAL']
+  MUNICIPIO: preenchido 100%; exemplos ['VITORIA', 'VILA VELHA', 'SAO GABRIEL DA PALHA', 'SERRA', 'JAGUARE', 'SAO MATEUS']
+  BAIRRO: preenchido 100%; exemplos ['MARUIPE', 'JABOUR', 'GLORIA', 'CENTRO', 'SAO DIOGO I', 'JARDIM LIMOEIRO']
+  LOGRADOURO: preenchido 100%; exemplos ['AV MARUIPE', 'RUA MILTON DE CASTRO MATTOS', 'AVENIDA MARUIPE', 'AV CARLOS LINDEMBERG', 'AV GRACIANO NEVES', 'AV TERCEIRA AVENIDA']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['COMERCIO', 'VIA PUBLICA', 'RODOVIA FEDERAL', 'OUTRO LOCAL', 'RODOVIA ESTADUAL', 'CASA DE SHOW/EVENTOS']
+
+## roubo-em-residencia-jan-e-fev-2023 / ROUBO-EM-RESIDENCIA-JAN-E-FEV-2023.csv (0.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICIPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO        GRUPO DE INCIDENTE                                          TIPO DE INCIDENTE  UF           MUNICIPIO          BAIRRO           LOGRADOURO TIPO DE LOCAL
+0      49844377     1/1/2023     20:00:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM RESIDÊNCIA/CONDOMINIO  ES           GUARAPARI         AMARELO        NAO INFORMADA    RESIDÊNCIA
+1      49854973     1/2/2023     21:47:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM RESIDÊNCIA/CONDOMINIO  ES            LINHARES      ZONA RURAL  AV. LAGOA DO AGUIAR    RESIDÊNCIA
+2      49897422     1/4/2023     18:00:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM RESIDÊNCIA/CONDOMINIO  ES  CONCEICAO DA BARRA        MELEIRAS   ESTRADA DA MELEIRA   OUTRO LOCAL
+3      49897900     1/7/2023     17:08:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM RESIDÊNCIA/CONDOMINIO  ES           CARIACICA  JARDIM AMERICA           AV AMERICA    RESIDÊNCIA
+4      49903859     1/8/2023      7:05:00  CRIMES CONTRA PATRIMONIO  CRIMES CONTRA PATRIMONIO: ROUBO: EM RESIDÊNCIA/CONDOMINIO  ES          SAO MATEUS          GURIRI  AV OCEANO ATLANTICO   VIA PUBLICA
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMONIO: ROUBO: EM RESIDÊNCIA/CONDOMINIO']
+  MUNICIPIO: preenchido 100%; exemplos ['GUARAPARI', 'LINHARES', 'CONCEICAO DA BARRA', 'CARIACICA', 'SAO MATEUS', 'SERRA']
+  BAIRRO: preenchido 100%; exemplos ['AMARELO', 'ZONA RURAL', 'MELEIRAS', 'JARDIM AMERICA', 'GURIRI', 'PARQUE JACARAIPE']
+  LOGRADOURO: preenchido 100%; exemplos ['NAO INFORMADA', 'AV. LAGOA DO AGUIAR', 'ESTRADA DA MELEIRA', 'AV AMERICA', 'AV OCEANO ATLANTICO', 'RUA NATAL']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['RESIDÊNCIA', 'OUTRO LOCAL', 'VIA PUBLICA', 'COMERCIO']
+
+## violencia-contra-mulher_2025 / VIOLENCIA CONTRA MULHER_2025.csv (2.0 MB lidos)
+colunas: ['DATA DO FATO', 'HORA DO FATO', 'TIPO DE BOLETIM', 'TIPO DE ENVOLVIMENTO', 'IDADE', 'SEXO', 'CÚTIS', 'CÓD. INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICÍPIO', 'BAIRRO', 'TIPO DE LOCAL']
+  DATA DO FATO HORA DO FATO TIPO DE BOLETIM TIPO DE ENVOLVIMENTO IDADE      SEXO          CÚTIS CÓD. INCIDENTE      GRUPO DE INCIDENTE                                                 TIPO DE INCIDENTE  UF           MUNICÍPIO               BAIRRO TIPO DE LOCAL
+0   01/01/2025     04:11:00            BABU               VITIMA   S/I  FEMININO  INDETERMINADA           A02A  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: TENTATIVA DE HOMICÍDIO: POR ARMA DE FOGO  ES          VILA VELHA              ALECRIM      HOSPITAL
+1   01/01/2025     19:20:00            BABU               VITIMA   S/I  FEMININO          PARDA            G14         CRIMES DIVERSOS                 CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES  SAO ROQUE DO CANAA   FRANCISCO TOREZANI    RESIDÊNCIA
+2   01/01/2025     00:49:00            BABU               VITIMA    12  FEMININO          PARDA            G14         CRIMES DIVERSOS                 CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES          MARATAIZES               CENTRO   VIA PÚBLICA
+3   01/01/2025     16:30:00              BU               VITIMA    12  FEMININO          PARDA           A07A  CRIMES CONTRA A PESSOA                      CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE  ES               VIANA  MARCILIO DE NORONHA   VIA PÚBLICA
+4   01/01/2025     15:30:00              BU               VITIMA    12  FEMININO          PARDA            A07  CRIMES CONTRA A PESSOA                            CRIMES CONTRA A PESSOA: LESÃO CORPORAL  ES           CARIACICA       NOVO HORIZONTE   VIA PÚBLICA
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BABU', 'BU']
+  TIPO DE ENVOLVIMENTO: preenchido 100%; exemplos ['VITIMA']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['A02A', 'G14', 'A07A', 'A07', 'C14', 'A07F']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA A PESSOA', 'CRIMES DIVERSOS', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL', 'CONTRAVENÇÕES', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA A PESSOA: TENTATIVA DE HOMICÍDIO: POR ARMA DE FOGO', 'CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL: ESTUPRO DE VULNERÁVEL', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL: CONTRA MULHER - LEI MARIA PENHA']
+  MUNICÍPIO: preenchido 100%; exemplos ['VILA VELHA', 'SAO ROQUE DO CANAA', 'MARATAIZES', 'VIANA', 'CARIACICA', 'VITORIA']
+  BAIRRO: preenchido 100%; exemplos ['ALECRIM', 'FRANCISCO TOREZANI', 'CENTRO', 'MARCILIO DE NORONHA', 'NOVO HORIZONTE', 'CONQUISTA']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['HOSPITAL', 'RESIDÊNCIA', 'VIA PÚBLICA', 'OUTRO LOCAL', 'REPARTICAO PUBLICA', 'AMBIENTE WEB']
+
+## violencia-domestica_2024 / VIOLENCIA DOMESTICA_2024.csv (2.0 MB lidos)
+colunas: ['DATA DO FATO', 'HORA DO FATO', 'TIPO DE BOLETIM', 'TIPO DE ENVOLVIMENTO', 'IDADE', 'SEXO', 'CÚTIS', 'CÓD. INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICÍPIO', 'BAIRRO', 'TIPO DE LOCAL']
+  DATA DO FATO   HORA DO FATO TIPO DE BOLETIM TIPO DE ENVOLVIMENTO IDADE      SEXO   CÚTIS CÓD. INCIDENTE      GRUPO DE INCIDENTE                                                              TIPO DE INCIDENTE  UF             MUNICÍPIO          BAIRRO TIPO DE LOCAL
+0   01/01/2024       15:19:00            BABU               VITIMA    19  FEMININO   PARDA            G14         CRIMES DIVERSOS                              CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES                 PIUMA    JARDIM MAILY   VIA PÚBLICA
+1   01/01/2024       06:00:00              BU               VITIMA    19  FEMININO   PARDA          A07A1  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE: CONTRA MULHER - LEI MARIA PENHA  ES  SAO GABRIEL DA PALHA      ASA BRANCA    RESIDÊNCIA
+2   01/01/2024       04:23:00            BABU               VITIMA    22  FEMININO  BRANCA            G14         CRIMES DIVERSOS                              CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES            VILA VELHA  PRAIA DA COSTA      HOSPITAL
+3   01/01/2024       14:27:00            BABU               VITIMA    22  FEMININO   PARDA            G14         CRIMES DIVERSOS                              CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES              LINHARES       BEBEDOURO    RESIDÊNCIA
+4   01/01/2024  Indeterminada              BU               VITIMA    22  FEMININO   PARDA           A13B  CRIMES CONTRA A PESSOA                CRIMES CONTRA A PESSOA: AMEAÇA: CONTRA MULHER - LEI MARIA PENHA  ES             GUARAPARI        IPIRANGA    RESIDÊNCIA
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BABU', 'BU']
+  TIPO DE ENVOLVIMENTO: preenchido 100%; exemplos ['VITIMA']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['G14', 'A07A1', 'A13B', 'A07F', 'A17A', 'Z32']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS', 'CRIMES CONTRA A PESSOA', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CONTRAVENÇÕES', 'CRIMES CONTRA PATRIMÔNIO', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE: CONTRA MULHER - LEI MARIA PENHA', 'CRIMES CONTRA A PESSOA: AMEAÇA: CONTRA MULHER - LEI MARIA PENHA', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL: CONTRA MULHER - LEI MARIA PENHA', 'CRIMES CONTRA A PESSOA: DESCUMPRIMENTO DA MEDIDA PROTETIVA: CONTRA MULHER - LEI MARIA DA PENHA', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS: NOS TERMOS DA LEI MARIA PENHA']
+  MUNICÍPIO: preenchido 100%; exemplos ['PIUMA', 'SAO GABRIEL DA PALHA', 'VILA VELHA', 'LINHARES', 'GUARAPARI', 'ITAPEMIRIM']
+  BAIRRO: preenchido 100%; exemplos ['JARDIM MAILY', 'ASA BRANCA', 'PRAIA DA COSTA', 'BEBEDOURO', 'IPIRANGA', 'GOMES']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'RESIDÊNCIA', 'HOSPITAL', 'OUTRO LOCAL', 'AMBIENTE WEB', 'VEÍCULO']
+
+## violencia-domestica_2025 / VIOLENCIA DOMESTICA_2025.csv (2.0 MB lidos)
+colunas: ['DATA DO FATO', 'HORA DO FATO', 'TIPO DE BOLETIM', 'TIPO DE ENVOLVIMENTO', 'IDADE', 'SEXO', 'CÚTIS', 'CÓD. INCIDENTE', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICÍPIO', 'BAIRRO', 'TIPO DE LOCAL']
+  DATA DO FATO HORA DO FATO TIPO DE BOLETIM TIPO DE ENVOLVIMENTO IDADE      SEXO   CÚTIS CÓD. INCIDENTE      GRUPO DE INCIDENTE                                                              TIPO DE INCIDENTE  UF           MUNICÍPIO                  BAIRRO TIPO DE LOCAL
+0   01/01/2025     05:30:00              BU               VITIMA   S/I       S/I  BRANCA          A07A1  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE: CONTRA MULHER - LEI MARIA PENHA  ES          VILA VELHA  COQUEIRAL DE ITAPARICA    RESIDÊNCIA
+1   01/01/2025     05:30:00              BU               VITIMA   S/I       S/I  BRANCA          A07A1  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE: CONTRA MULHER - LEI MARIA PENHA  ES          VILA VELHA  COQUEIRAL DE ITAPARICA    RESIDÊNCIA
+2   01/01/2025     05:30:00              BU               VITIMA   S/I       S/I   PARDA          A07A1  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE: CONTRA MULHER - LEI MARIA PENHA  ES          VILA VELHA  COQUEIRAL DE ITAPARICA    RESIDÊNCIA
+3   01/01/2025     19:20:00            BABU               VITIMA   S/I  FEMININO   PARDA            G14         CRIMES DIVERSOS                              CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES  SAO ROQUE DO CANAA      FRANCISCO TOREZANI    RESIDÊNCIA
+4   01/01/2025     00:49:00            BABU               VITIMA    12  FEMININO   PARDA            G14         CRIMES DIVERSOS                              CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006  ES          MARATAIZES                  CENTRO   VIA PÚBLICA
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  TIPO DE ENVOLVIMENTO: preenchido 100%; exemplos ['VITIMA']
+  CÓD. INCIDENTE: preenchido 100%; exemplos ['A07A1', 'G14', 'A07F', 'A17A', 'A13B', 'H01B']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA A PESSOA', 'CRIMES DIVERSOS', 'CONTRAVENÇÕES', 'CRIMES CONTRA DIGNIDADE\xa0 SEXUAL', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA A PESSOA: LESÃO CORPORAL: LEVE: CONTRA MULHER - LEI MARIA PENHA', 'CRIMES DIVERSOS: LEI MARIA DA PENHA - 11.340/2006', 'CRIMES CONTRA A PESSOA: LESÃO CORPORAL: CONTRA MULHER - LEI MARIA PENHA', 'CRIMES CONTRA A PESSOA: DESCUMPRIMENTO DA MEDIDA PROTETIVA: CONTRA MULHER - LEI MARIA DA PENHA', 'CRIMES CONTRA A PESSOA: AMEAÇA: CONTRA MULHER - LEI MARIA PENHA', 'CONTRAVENÇÕES: VIAS DE FATO: CONTRA MULHER - LEI MARIA PENHA']
+  MUNICÍPIO: preenchido 100%; exemplos ['VILA VELHA', 'SAO ROQUE DO CANAA', 'MARATAIZES', 'BAIXO GUANDU', 'SAO MATEUS', 'SERRA']
+  BAIRRO: preenchido 100%; exemplos ['COQUEIRAL DE ITAPARICA', 'FRANCISCO TOREZANI', 'CENTRO', 'ROSARIO II', 'LITORANEO', 'CIDADE NOVA']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['RESIDÊNCIA', 'VIA PÚBLICA', 'REPARTICAO PUBLICA', 'AMBIENTE WEB', 'HOSPITAL', 'VEÍCULO']
+
+## crimes-informaticos-jan-a-set-2023 / CRIMES-INFORMÁTICOS-JAN-A-SET-2023.csv (0.3 MB lidos)
+colunas: ['Nº OCORRENCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICIPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRENCIA DATA DO FATO   HORA DO FATO GRUPO DE INCIDENTE                     TIPO DE INCIDENTE  UF  MUNICIPIO              BAIRRO                     LOGRADOURO       TIPO DE LOCAL
+0      49848166     1/1/2023       07:50:00    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMATICOS  ES  GUARAPARI           PALMEIRAS  EUGENIO BODART,VILLAGE DO SOL        AMBIENTE WEB
+1      49850499     1/2/2023  Indeterminada    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMATICOS  ES  CARIACICA  MORADA DE SANTA FE                 RUA HILDA RHOR          RESIDENCIA
+2      49852077     1/2/2023       15:30:00    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMATICOS  ES    ARACRUZ              CENTRO                 Sem Informacao  REPARTICAO PUBLICA
+3      49858072     1/2/2023       10:57:00    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMATICOS  ES  CARIACICA         SANTA LUZIA             RUA GENERAL OSORIO        AMBIENTE WEB
+4      49858554     1/3/2023  Indeterminada    CRIMES DIVERSOS  CRIMES DIVERSOS: CRIMES INFORMATICOS  ES    VITORIA           SAO PEDRO             RUA 22 DE DEZEMBRO        AMBIENTE WEB
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES DIVERSOS: CRIMES INFORMATICOS']
+  MUNICIPIO: preenchido 100%; exemplos ['GUARAPARI', 'CARIACICA', 'ARACRUZ', 'VITORIA', 'MANTENOPOLIS', 'ANCHIETA']
+  BAIRRO: preenchido 100%; exemplos ['PALMEIRAS', 'MORADA DE SANTA FE', 'CENTRO', 'SANTA LUZIA', 'SAO PEDRO', 'IRIRI']
+  LOGRADOURO: preenchido 100%; exemplos ['EUGENIO BODART,VILLAGE DO SOL', 'RUA HILDA RHOR', 'Sem Informacao', 'RUA GENERAL OSORIO', 'RUA 22 DE DEZEMBRO', 'RUA PERTO DO CEMITERIO']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['AMBIENTE WEB', 'RESIDENCIA', 'REPARTICAO PUBLICA', 'AGENCIA BANCARIA', 'COMERCIO', 'OUTRO LOCAL']
+
+## desaparecido-e-localizados-2019_2024 / pessoas desaparecidas e localizadas 2019_2024 (1.7 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'TIPO DE BOLETIM', 'TIPO DE ENVOLVIMENTO', 'IDADE', 'SEXO', 'ORIENTAÇÃO SEXUAL', 'POSSUI NOME SOCIAL?', 'CÚTIS', 'RELIGIÃO', 'ESCOLARIDADE', 'PROFISSÃO', 'TRABALHA?', 'FAIXA DE RENDA', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'AGÊNCIA', 'UNIDADE', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL', 'SITUAÇÃO DESAPARECIDO']
+  Nº OCORRÊNCIA         DATA DO FATO HORA DO FATO TIPO DE BOLETIM TIPO DE ENVOLVIMENTO IDADE       SEXO ORIENTAÇÃO SEXUAL POSSUI NOME SOCIAL?   CÚTIS         RELIGIÃO            ESCOLARIDADE PROFISSÃO TRABALHA? FAIXA DE RENDA                  GRUPO DE INCIDENTE                                                             TIPO DE INCIDENTE              AGÊNCIA                                           UNIDADE  UF   MUNICÍPIO            BAIRRO           LOGRADOURO TIPO DE LOCAL SITUAÇÃO DESAPARECIDO
+0      38211585  2019-01-01 00:00:00     10:00:00              BU         DESAPARECIDO   S/I   FEMININO               S/I                   N   PARDA              S/I                     S/I       S/I       S/I            S/I  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS: COMUNICAÇÃO DE DESAPARECIMENTO DE PESSOA  POLICIA CIVIL DO ES                 4ª DELEGACIA REGIONAL - CARIACICA  ES   CARIACICA    RETIRO SAUDOSO  RUA DOZE DE OUTUBRO    RESIDÊNCIA                   S/I
+1      38260666  2019-01-01 00:00:00     00:00:00              BU         DESAPARECIDO   S/I   FEMININO               S/I                   N     S/I              S/I                     S/I       S/I       S/I            S/I  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS: COMUNICAÇÃO DE DESAPARECIMENTO DE PESSOA  POLICIA CIVIL DO ES                9ª DELEGACIA REGIONAL - ITAPEMIRIM  ES  MARATAIZES         JACARANDA    RUA PROJETADA S/N   VIA PÚBLICA                   S/I
+2      45302077  2019-01-01 00:00:00     15:00:00              BU         DESAPARECIDO    19  MASCULINO     HETEROSSEXUAL                   N   NEGRA           OUTROS  FUNDAMENTAL INCOMPLETO       S/I         N            S/I  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS: COMUNICAÇÃO DE DESAPARECIMENTO DE PESSOA  POLICIA CIVIL DO ES  DELEGACIA ESPECIALIZADA DE PESSOAS DESAPARECIDAS  ES     VITORIA       JUCUTUQUARA    AV PAULINO MULLER   VIA PÚBLICA                   S/I
+3      38220447  2019-01-01 00:00:00     11:00:00              BU         DESAPARECIDO    28  MASCULINO     HETEROSSEXUAL                 S/I  BRANCA              S/I                     S/I       S/I       S/I            S/I  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS: COMUNICAÇÃO DE DESAPARECIMENTO DE PESSOA  POLICIA CIVIL DO ES               18ª DELEGACIA REGIONAL - SAO MATEUS  ES       SERRA          CARAPINA        NÃO INFORMADO    RESIDÊNCIA                   S/I
+4      38260450  2019-01-01 00:00:00     15:00:00              BU         DESAPARECIDO    53  MASCULINO               S/I                 S/I     S/I  CATÓLICA ROMANA        2º GRAU COMPLETO       S/I         N            S/I  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS  OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS: COMUNICAÇÃO DE DESAPARECIMENTO DE PESSOA  POLICIA CIVIL DO ES  DELEGACIA ESPECIALIZADA DE PESSOAS DESAPARECIDAS  ES       SERRA  JOSE DE ANCHIETA        RUA: DOS IPÊS    RESIDÊNCIA           
+  TIPO DE BOLETIM: preenchido 100%; exemplos ['BU', 'BABU']
+  TIPO DE ENVOLVIMENTO: preenchido 100%; exemplos ['DESAPARECIDO']
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS', 'CRIMES DIVERSOS', 'CRIMES CONTRA A PESSOA', 'CRIME CONTRA A ADMINISTRAÇÃO PÚBLICA', 'SALVAMENTO TERRESTRE /EM ALTURA']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS: COMUNICAÇÃO DE DESAPARECIMENTO DE PESSOA', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS: OUTRAS', 'CRIMES DIVERSOS: OCORRÊNCIA PARA FINS DE DIREITO CIVIS', 'OCORRÊNCIAS DIVERSAS/ASSISTÊNCIAIS: APOIO', 'CRIMES CONTRA A PESSOA: OUTROS CRIMES', 'CRIMES CONTRA A PESSOA: SEQÜESTRO E CÁRCERE PRIVADO']
+  MUNICÍPIO: preenchido 100%; exemplos ['CARIACICA', 'MARATAIZES', 'VITORIA', 'SERRA', 'LINHARES', 'PIUMA']
+  BAIRRO: preenchido 100%; exemplos ['RETIRO SAUDOSO', 'JACARANDA', 'JUCUTUQUARA', 'CARAPINA', 'JOSE DE ANCHIETA', 'NOVA ESPERANCA']
+  LOGRADOURO: preenchido 100%; exemplos ['RUA DOZE DE OUTUBRO', 'RUA PROJETADA S/N', 'AV PAULINO MULLER', 'NÃO INFORMADO', 'RUA: DOS IPÊS', 'RUA PIABANHA']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['RESIDÊNCIA', 'VIA PÚBLICA', 'OUTRO LOCAL', 'UNIDADE PRISIONAL', 'REPARTICAO PUBLICA', 'COMÉRCIO']
+
+## estelionatos_2025 / ESTELIONATOS_2025.csv (2.0 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICÍPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO DE LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO        GRUPO DE INCIDENTE                             TIPO DE INCIDENTE  UF   MUNICÍPIO              BAIRRO                          LOGRADOURO TIPO DE LOCAL
+0      56770499   01/01/2025     14:17:00  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  ES   CARIACICA  VILA INDEPENDENCIA                   RUA EMILIO CHAGAS   VIA PÚBLICA
+1      56774023   01/01/2025     22:54:00  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  ES       SERRA        SERRA CENTRO          RUA MAESTRO ANTONIO CICERO   VIA PÚBLICA
+2      56775790   01/01/2025     10:40:00  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  ES     VITORIA         MARIA ORTIZ  RUA PROFESSOR BALBINO DE LIMA PITA  AMBIENTE WEB
+3      56775849   01/01/2025     08:00:00  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  ES  VILA VELHA      ILHA DOS AYRES                                 S/I   OUTRO LOCAL
+4      56776855   01/01/2025     10:00:00  CRIMES CONTRA PATRIMÔNIO  CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE  ES   PINHEIROS              COLINA                   RUA DA CONSOLAÇÃO  AMBIENTE WEB
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA PATRIMÔNIO: ESTELIONATO/FRAUDE']
+  MUNICÍPIO: preenchido 100%; exemplos ['CARIACICA', 'SERRA', 'VITORIA', 'VILA VELHA', 'PINHEIROS', 'MARATAIZES']
+  BAIRRO: preenchido 100%; exemplos ['VILA INDEPENDENCIA', 'SERRA CENTRO', 'MARIA ORTIZ', 'ILHA DOS AYRES', 'COLINA', 'VILA NOVA']
+  LOGRADOURO: preenchido 100%; exemplos ['RUA EMILIO CHAGAS', 'RUA MAESTRO ANTONIO CICERO', 'RUA PROFESSOR BALBINO DE LIMA PITA', 'S/I', 'RUA DA CONSOLAÇÃO', 'RUA VINTE E OITO']
+  TIPO DE LOCAL: preenchido 100%; exemplos ['VIA PÚBLICA', 'AMBIENTE WEB', 'OUTRO LOCAL', 'RESIDÊNCIA', 'ESCRITORIO', 'AGÊNCIA BANCÁRIA']
+
+## homicidios-de-janeiro-a-dezembro-de-2023 / Homicídios de Janeiro a Dezembro de 2023 (0.1 MB lidos)
+colunas: ['Nº OCORRENCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICIPIO', 'BAIRRO', 'TIPO LOCAL']
+  Nº OCORRENCIA DATA DO FATO HORA DO FATO      GRUPO DE INCIDENTE                         TIPO DE INCIDENTE  UF   MUNICIPIO                BAIRRO                          TIPO LOCAL
+0      49839526   01/01/2023     09:24:00  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES   CARIACICA               ITACIBA                         Via PUblica
+1      49842144   01/01/2023     09:45:00  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES   CARIACICA              OPERARIO                         Via PUblica
+2      49841439   01/01/2023     13:33:00  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES   CARIACICA         VALE DOS REIS  Terreno Baldio / ConstruCAo / Mata
+3      49841889   01/01/2023     09:27:00  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES  ECOPORANGA  SANTA LUZIA DO NORTE                           DomicIlio
+4      49844682   01/01/2023     20:54:00  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES    LINHARES        NOVA ESPERANCA           Estabelecimento Comercial
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA A PESSOA']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO']
+  MUNICIPIO: preenchido 100%; exemplos ['CARIACICA', 'ECOPORANGA', 'LINHARES', 'SERRA', 'VITORIA', 'BAIXO GUANDU']
+  BAIRRO: preenchido 100%; exemplos ['ITACIBA', 'OPERARIO', 'VALE DOS REIS', 'SANTA LUZIA DO NORTE', 'NOVA ESPERANCA', 'PARQUE RESIDENCIAL TUBARAO']
+  TIPO LOCAL: preenchido 100%; exemplos ['Via PUblica', 'Terreno Baldio / ConstruCAo / Mata', 'DomicIlio', 'Estabelecimento Comercial', 'Estabelecimento de SaUde', 'Mar']
+
+## homicidios-dolosos-jan-a-set-2023 / HOMICÍDIOS-DOLOSOS-JAN-A-SET-2023.csv (0.1 MB lidos)
+colunas: ['Nº OCORRÊNCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICÍPIO', 'BAIRRO', 'TIPO LOCAL']
+  Nº OCORRÊNCIA DATA DO FATO HORA DO FATO      GRUPO DE INCIDENTE                         TIPO DE INCIDENTE  UF   MUNICÍPIO                BAIRRO                          TIPO LOCAL
+0      49839526     1/1/2023   9:24:00 AM  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES   CARIACICA               ITACIBA                         Via Publica
+1      49842144     1/1/2023   9:45:00 AM  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES   CARIACICA              OPERARIO                         Via Publica
+2      49841439     1/1/2023   1:33:00 PM  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES   CARIACICA         VALE DOS REIS  Terreno Baldio / Construcao / Mata
+3      49841889     1/1/2023   9:27:00 AM  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES  ECOPORANGA  SANTA LUZIA DO NORTE                           Domicilio
+4      49844682     1/1/2023   8:54:00 PM  CRIMES CONTRA A PESSOA  CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO  ES    LINHARES        NOVA ESPERANCA           Estabelecimento Comercial
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA A PESSOA']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA A PESSOA: HOMICIDIO DOLOSO']
+  MUNICÍPIO: preenchido 100%; exemplos ['CARIACICA', 'ECOPORANGA', 'LINHARES', 'SERRA', 'VITORIA', 'BAIXO GUANDU']
+  BAIRRO: preenchido 100%; exemplos ['ITACIBA', 'OPERARIO', 'VALE DOS REIS', 'SANTA LUZIA DO NORTE', 'NOVA ESPERANCA', 'PARQUE RESIDENCIAL TUBARAO']
+  TIPO LOCAL: preenchido 100%; exemplos ['Via Publica', 'Terreno Baldio / Construcao / Mata', 'Domicilio', 'Estabelecimento Comercial', 'Estabelecimento de Saude', 'Mar']
+
+## homicidios-dolosos_2024 / Homicídios Dolosos_2024 (0.1 MB lidos)
+colunas: ['Nº OCORRENCIA', 'DATA DO FATO', 'HORA DO FATO', 'GRUPO DE INCIDENTE', 'TIPO DE INCIDENTE', 'UF', 'MUNICIPIO', 'BAIRRO', 'LOGRADOURO', 'TIPO LOCAL']
+  Nº OCORRENCIA DATA DO FATO HORA DO FATO      GRUPO DE INCIDENTE TIPO DE INCIDENTE  UF   MUNICIPIO            BAIRRO                     LOGRADOURO   TIPO LOCAL
+0      53328048   01/01/2024        07:46  CRIMES CONTRA A PESSOA  Homicídio Doloso  ES       SERRA          FEU ROSA                      RUA ROSAS    Domicílio
+1      53328006   01/01/2024        07:29  CRIMES CONTRA A PESSOA  Homicídio Doloso  ES     VITORIA  MORRO DA GARRAFA             RUA NÃO CADASTRADA  Via Pública
+2      53327976   01/01/2024        07:22  CRIMES CONTRA A PESSOA  Homicídio Doloso  ES  ITAPEMIRIM        ZONA RURAL                              X  Via Pública
+3      53327289   01/01/2024        04:36  CRIMES CONTRA A PESSOA  Homicídio Doloso  ES  ECOPORANGA          IMBURANA                     RUA DA ETA  Via Pública
+4      53351299   03/01/2024        22:42  CRIMES CONTRA A PESSOA  Homicídio Doloso  ES     VITORIA           ITARARE  RUA DOUTOR ARIOBALDO BANDEIRA  Via Pública
+  GRUPO DE INCIDENTE: preenchido 100%; exemplos ['CRIMES CONTRA A PESSOA']
+  TIPO DE INCIDENTE: preenchido 100%; exemplos ['Homicídio Doloso', 'Feminicídio']
+  MUNICIPIO: preenchido 100%; exemplos ['SERRA', 'VITORIA', 'ITAPEMIRIM', 'ECOPORANGA', 'SAO MATEUS', 'IUNA']
+  BAIRRO: preenchido 100%; exemplos ['FEU ROSA', 'MORRO DA GARRAFA', 'ZONA RURAL', 'IMBURANA', 'ITARARE', 'VILLAGIO']
+  LOGRADOURO: preenchido 100%; exemplos ['RUA ROSAS', 'RUA NÃO CADASTRADA', 'X', 'RUA DA ETA', 'RUA DOUTOR ARIOBALDO BANDEIRA', 'RODOVIA BOA ESPERANCA']
+  TIPO LOCAL: preenchido 100%; exemplos ['Domicílio', 'Via Pública', 'Estabelecimento Comercial', 'Outros Locais', 'Mar', 'Terreno Baldio / Construção / Mata']
+
+## homicidios-e-feminicidios-de-mulheres_2017_2023 / HOMICÍDIOS E FEMINICIDIOS DE MULHERES_2017_2024.csv (0.1 MB lidos)
+colunas: ['DAT_OBT', 'HOR_FAT', 'SEX_VIT', 'IDD_VIT', 'MUN_OBT', 'BAI_OBT', 'COD_CIOD', 'CUTIS', 'REL VIT AUT', 'FEMINICÍDIO', 'TIPO LOCAL']
+      DAT_OBT   HOR_FAT SEX_VIT IDD_VIT       MUN_OBT           BAI_OBT             COD_CIOD CUTIS    REL VIT AUT       FEMINICÍDIO        TIPO LOCAL
+0  03/01/2017  10:50:00       F      29    SAO MATEUS            GURIRI  A01A - ARMA DE FOGO     P      EX-MARIDO       FEMINICIDIO        RESIDÊNCIA
+1  08/01/2017  00:43:00       F      15         SERRA   CANTINHO DO CEU   A01B - ARMA BRANCA     B  NÃO INFORMADO  HOMICÍDIO DOLOSO       VIA PÚBLICA
+2  11/01/2017  11:12:00       F      36  NOVA VENECIA             ALTOE  A01A - ARMA DE FOGO     P      EX-MARIDO       FEMINICIDIO        RESIDÊNCIA
+3  16/01/2017  15:29:00       F      40     CARIACICA        CAMPO BELO   A01B - ARMA BRANCA     P  NÃO INFORMADO  HOMICÍDIO DOLOSO  TERRENO BALDIO  
+4  22/01/2017  16:26:00       F      44         SERRA  CENTRAL CARAPINA  A01A - ARMA DE FOGO     P  NÃO INFORMADO  HOMICÍDIO DOLOSO       VIA PÚBLICA
+  TIPO LOCAL: preenchido 99%; exemplos ['RESIDÊNCIA', 'VIA PÚBLICA', 'TERRENO BALDIO  ', 'NÃO INFORMADO', 'ESTABELECIMENTO  COMERCIAL', 'FLORESTA']
+
+## homicidios-e-feminicidios-de-mulheres_2025 / HOMICÍDIOS E FEMINICIDIOS DE MULHERES_2025.csv (0.0 MB lidos)
+colunas: ['DAT_OBT', 'HOR_FAT', 'SEX_VIT', 'IDD_VIT', 'CUTIS', 'MUN_OBT', 'BAI_OBT', 'COD_CIOD', 'REL VIT AUT', 'FEMINICÍDIO', 'TIPO LOCAL']
+      DAT_OBT   HOR_FAT SEX_VIT IDD_VIT   CUTIS    MUN_OBT                      BAI_OBT             COD_CIOD     REL VIT AUT       FEMINICÍDIO                  TIPO LOCAL
+0  03/01/2025  21:38:14       F      40   Negra      SERRA             CENTRAL CARAPINA  A01A - ARMA DE FOGO   NÃO INFORMADO  Homicídio Doloso  Estabelecimento Industrial
+1  05/01/2025  08:10:54       F      51   Parda      SERRA            LARANJEIRAS VELHA  A01A - ARMA DE FOGO   NÃO INFORMADO  Homicídio Doloso                   Domicílio
+2  05/01/2025  23:25:55       F      19   Parda      SERRA  RESIDENCIAL VISTA DO MESTRE   A01B - ARMA BRANCA        NAMORADO       Feminicídio                 Via Pública
+3  06/01/2025  12:19:50       F      17  Branca  CARIACICA                PADRE GABRIEL  A01A - ARMA DE FOGO   NÃO INFORMADO  Homicídio Doloso                   Domicílio
+4  18/01/2025  19:47:39       F     NaN   Parda   COLATINA      NOSSA SENHORA APARECIDA   A01B - ARMA BRANCA  EX-COMPANHEIRO       Feminicídio                   Domicílio
+  TIPO LOCAL: preenchido 100%; exemplos ['Estabelecimento Industrial', 'Domicílio', 'Via Pública', 'Terreno Baldio / Construção / Mata', 'Estabelecimento Comercial', "Curso D'água"]
+
+## microdados-anuario-de-seguranca-2024 / Micro dados Anuário_Edição 2024.csv (0.0 MB lidos)
+colunas: ['Índice de tabelas', 'Unnamed: 1']
+                          Índice de tabelas                                                  Unnamed: 1
+0  2º Anúário Estadual da Segurança Pública                                                         NaN
+1                                       NaN                                                         NaN
+2                                 Tabela 01                                  Crimes Letais Intencionais
+3                                 Tabela 02  Série Histórica de Homicídios Dolosos por Município e RISP
+4                                 Tabela 03                                     Homicídios Dolosos 2023
