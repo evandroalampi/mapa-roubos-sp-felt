@@ -101,6 +101,9 @@ for nome, url in bases:
     sep = ";" if txt[:5000].count(";") > txt[:5000].count(",") else ","
     df = pd.read_csv(io.StringIO(txt), sep=sep, dtype=str, on_bad_lines="skip")
     df.columns = [c.strip().upper() for c in df.columns]
+    falta = {"Nº OCORRÊNCIA", "DATA DO FATO", "MUNICÍPIO", "BAIRRO", "LOGRADOURO"} - set(df.columns)
+    if falta:                      # bases antigas de 2023, em outro formato
+        log(f"{nome}: ignorada, sem as colunas {sorted(falta)}"); continue
     partes.append(df.assign(base=nome))
     log(f"{nome}: {len(df)} linhas")
 df = pd.concat(partes, ignore_index=True)
