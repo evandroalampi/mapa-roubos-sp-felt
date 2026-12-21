@@ -1,0 +1,19 @@
+{
+  "fonte": "SESP-ES, bases de roubo e furto (dados.es.gov.br), geocodificadas pelo nome da rua com o CNEFE 2022",
+  "gerado_em": "2026-12-21",
+  "inicio": "2022-12-10",
+  "fim": "2023-12-09",
+  "ocorrencias": 4802,
+  "na_rua": 2360,
+  "precisao": {
+    "bairro": 2248,
+    "rua_bairro": 1888,
+    "rua_perto_bairro": 266,
+    "rua": 206,
+    "municipio": 194
+  },
+  "por_tipo": {
+    "transeunte": 4802
+  },
+  "com_celular": 0
+}
