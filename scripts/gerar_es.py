@@ -97,7 +97,10 @@ for nome, url in bases:
     if b is None:
         continue
     f.write_bytes(b)
-    txt = b.decode("utf-8-sig", errors="replace")
+    try:
+        txt = b.decode("utf-8-sig")
+    except UnicodeDecodeError:          # as bases atuais vêm em Latin-1
+        txt = b.decode("latin-1")
     sep = ";" if txt[:5000].count(";") > txt[:5000].count(",") else ","
     df = pd.read_csv(io.StringIO(txt), sep=sep, dtype=str, on_bad_lines="skip")
     # nomes sem acento ("MUNICÍPIO" -> "MUNICIPIO"); "Nº OCORRÊNCIA" vira "N OCORRENCIA"
