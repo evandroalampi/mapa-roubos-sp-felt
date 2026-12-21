@@ -100,8 +100,9 @@ for nome, url in bases:
     txt = b.decode("utf-8-sig", errors="replace")
     sep = ";" if txt[:5000].count(";") > txt[:5000].count(",") else ","
     df = pd.read_csv(io.StringIO(txt), sep=sep, dtype=str, on_bad_lines="skip")
-    df.columns = [c.strip().upper() for c in df.columns]
-    falta = {"Nº OCORRÊNCIA", "DATA DO FATO", "MUNICÍPIO", "BAIRRO", "LOGRADOURO"} - set(df.columns)
+    # nomes sem acento ("MUNICÍPIO" -> "MUNICIPIO"); "Nº OCORRÊNCIA" vira "N OCORRENCIA"
+    df.columns = [re.sub(r"^N\w? OCORRENCIA$", "N OCORRENCIA", sem_acento(c)) for c in df.columns]
+    falta = {"N OCORRENCIA", "DATA DO FATO", "MUNICIPIO", "BAIRRO", "LOGRADOURO"} - set(df.columns)
     if falta:                      # bases antigas de 2023, em outro formato
         log(f"{nome}: ignorada, sem as colunas {sorted(falta)}"); continue
     partes.append(df.assign(base=nome))
@@ -121,9 +122,9 @@ df.loc[base.str.contains("veiculo"), "tipo"] = "veiculo"
 # uma ocorrência aparece em várias bases (ex.: roubo a pessoa e roubo de celular): uma linha por ocorrência
 df["_pri"] = df.tipo.map(pri)
 df["_roubo"] = (df.crime == "roubo").astype(int)
-agg = df.groupby("Nº OCORRÊNCIA").agg(celular=("celular", "max"), _roubo=("_roubo", "max"), _pri=("_pri", "min"))
+agg = df.groupby("N OCORRENCIA").agg(celular=("celular", "max"), _roubo=("_roubo", "max"), _pri=("_pri", "min"))
 antes = len(df)
-df = df.sort_values("_pri").drop_duplicates("Nº OCORRÊNCIA").drop(columns=["celular", "_roubo", "_pri"]).join(agg, on="Nº OCORRÊNCIA")
+df = df.sort_values("_pri").drop_duplicates("N OCORRENCIA").drop(columns=["celular", "_roubo", "_pri"]).join(agg, on="N OCORRENCIA")
 df["crime"] = np.where(df._roubo == 1, "roubo", "furto")
 inv = {v: k for k, v in pri.items()}
 df["tipo"] = df._pri.map(inv)
@@ -137,7 +138,7 @@ ini = (fim - pd.DateOffset(months=12)) + pd.Timedelta(days=1)
 df = df[(df.data >= ini) & (df.data <= fim)].copy()
 log(f"janela: {ini.date()} a {fim.date()} -> {len(df)} ocorrências")
 
-df["mun_k"] = df["MUNICÍPIO"].map(sem_acento)
+df["mun_k"] = df["MUNICIPIO"].map(sem_acento)
 df["bai_k"] = df["BAIRRO"].map(chave_bairro)
 df["rua_k"] = df["LOGRADOURO"].map(chave_rua)
 df.loc[df["LOGRADOURO"].map(sem_acento).isin(SEM_RUA) | (df.rua_k.str.len() < 3), "rua_k"] = ""
@@ -200,7 +201,7 @@ def casar_rua(mun, rua):
 
 lat, lon, prec = [], [], []
 memo = {}
-for occ, mun, bai, rua in zip(df["Nº OCORRÊNCIA"], df.mun_k, df.bai_k, df.rua_k):
+for occ, mun, bai, rua in zip(df["N OCORRENCIA"], df.mun_k, df.bai_k, df.rua_k):
     k = (mun, bai, rua)
     if k not in memo:
         rr = casar_rua(mun, rua) if rua else None
@@ -233,13 +234,13 @@ for occ, mun, bai, rua in zip(df["Nº OCORRÊNCIA"], df.mun_k, df.bai_k, df.rua_
     prec.append(p)
 df["lat"], df["lon"], df["precisao"] = lat, lon, prec
 log("precisão:", df.precisao.value_counts().to_dict())
-geo = (df.assign(ok=df.precisao.isin(NA_RUA)).groupby("MUNICÍPIO")
+geo = (df.assign(ok=df.precisao.isin(NA_RUA)).groupby("MUNICIPIO")
        .agg(ocorrencias=("ok", "size"), na_rua=("ok", "sum")).sort_values("ocorrencias", ascending=False))
 geo["pct_na_rua"] = (100 * geo.na_rua / geo.ocorrencias).round(1)
 geo.to_csv(OUT / "geocodificacao.csv")
 log("por município:", geo.head(12).to_dict("index"))
 nao = df[(df.precisao.isin(["bairro", "municipio"])) & (df.rua_k != "")]
-log("ruas não encontradas mais frequentes:", (nao["MUNICÍPIO"] + " | " + nao["LOGRADOURO"]).value_counts().head(30).to_dict())
+log("ruas não encontradas mais frequentes:", (nao["MUNICIPIO"] + " | " + nao["LOGRADOURO"]).value_counts().head(30).to_dict())
 
 # ---------------------------------------------------------------- 4. pontos e ruas
 hr = df["HORA DO FATO"].fillna("").astype(str).str.strip()
@@ -248,7 +249,7 @@ df["hora"] = hr.str[:5].where(hh.notna(), "")
 df["faixa"] = pd.cut(hh, [-1, 5, 11, 17, 23], labels=["Madrugada", "Manhã", "Tarde", "Noite"]).astype(object).where(hh.notna(), "")
 df["bairro"] = df["BAIRRO"].fillna("").str.title()
 df["local"] = df["TIPO DE LOCAL"].fillna("").str.title()
-df["municipio"] = df["MUNICÍPIO"].fillna("").str.title()
+df["municipio"] = df["MUNICIPIO"].fillna("").str.title()
 df["regiao"] = np.where(df.mun_k.isin(RMGV), "grande_vitoria", "interior_es")
 cols = ["lat", "lon", "data", "hora", "faixa", "crime", "tipo", "celular", "bairro", "local", "municipio", "regiao", "precisao"]
 df.assign(data=df.data.dt.date)[cols].to_csv(OUT / "ocorrencias_roubos_furtos_es_12m.csv", index=False)
