@@ -1,0 +1,39 @@
+name: Atualizar camada ES
+
+on:
+  schedule:
+    - cron: "0 13 10 * *"   # dia 10 de cada mês, 10h em Brasília (depois da camada de SP)
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/atualizar_es.yml", "scripts/gerar_es.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar-${{ github.ref }}
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Gerar camadas do Espírito Santo
+        run: |
+          mkdir -p data/es
+          python scripts/gerar_es.py data 2>&1 | tee data/es/execucao.log; exit ${PIPESTATUS[0]}
+      - name: Publicar dados
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898579+github-actions[bot]@users.noreply.github.com"
+          git add data/es
+          git diff --cached --quiet || git commit -m "Atualiza camada ES $(date +%Y-%m-%d)"
+          git pull --rebase -q origin "${GITHUB_REF_NAME}" || true
+          git push
