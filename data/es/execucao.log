@@ -1,40 +1,26 @@
 bases: ['roubo-celular', 'roubo-bicicleta', 'roubo-veiculo', 'furto-celular', 'furto-bicicleta', 'furto-veiculo', 'roubo-em-transporte-coletivo', 'roubo-em-residecia', 'roubo-em-comercio', 'roubo-a-pessoa', 'furto-em-residencia', 'furto-em-transporte-coletivo', 'furto-em-comercio', 'furto-a-pessoa', 'roubo-a-pessoa-em-via-publica']
-roubo-celular: 32482 linhas
-roubo-bicicleta: 1556 linhas
-roubo-veiculo: 6239 linhas
-furto-celular: 25661 linhas
-furto-bicicleta: 7728 linhas
-furto-veiculo: 12204 linhas
-roubo-em-transporte-coletivo: 4942 linhas
-roubo-em-residecia: 778 linhas
-roubo-em-comercio: 1850 linhas
-roubo-a-pessoa: 34479 linhas
-furto-em-residencia: 14356 linhas
-furto-em-transporte-coletivo: 6149 linhas
-furto-em-comercio: 12908 linhas
-furto-a-pessoa: 10421 linhas
-roubo-a-pessoa-em-via-publica: 11640 linhas
-ocorrências únicas: 183393 linhas -> 11641
-janela: 2023-01-01 a 2023-12-31 -> 4802 ocorrências
+roubo-celular: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+roubo-bicicleta: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+roubo-veiculo: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+furto-celular: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+furto-bicicleta: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+furto-veiculo: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+roubo-em-transporte-coletivo: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+roubo-em-residecia: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+roubo-em-comercio: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+roubo-a-pessoa: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+furto-em-residencia: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+furto-em-transporte-coletivo: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+furto-em-comercio: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+furto-a-pessoa: ignorada, sem as colunas ['MUNICÍPIO', 'Nº OCORRÊNCIA']
+roubo-a-pessoa-em-via-publica: ignorada, sem as colunas ['MUNICÍPIO']
 Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
-    return self._engine.get_loc(casted_key)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "pandas/_libs/index.pyx", line 172, in pandas._libs.index.IndexEngine.get_loc
-  File "pandas/_libs/index.pyx", line 201, in pandas._libs.index.IndexEngine.get_loc
-  File "pandas/_libs/hashtable_class_helper.pxi", line 7726, in pandas._libs.hashtable.PyObjectHashTable.get_item
-  File "pandas/_libs/hashtable_class_helper.pxi", line 7734, in pandas._libs.hashtable.PyObjectHashTable.get_item
-KeyError: 'MUNICÍPIO'
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/home/runner/work/mapa-roubos-sp-felt/mapa-roubos-sp-felt/scripts/gerar_es.py", line 137, in <module>
-    df["mun_k"] = df["MUNICÍPIO"].map(sem_acento)
-                  ~~^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4330, in __getitem__
-    indexer = self.columns.get_loc(key)
-              ^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
-    raise KeyError(key) from err
-KeyError: 'MUNICÍPIO'
+  File "/home/runner/work/mapa-roubos-sp-felt/mapa-roubos-sp-felt/scripts/gerar_es.py", line 109, in <module>
+    df = pd.concat(partes, ignore_index=True)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 426, in concat
+    objs, keys, ndims = _clean_keys_and_objs(objs, keys)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 842, in _clean_keys_and_objs
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
