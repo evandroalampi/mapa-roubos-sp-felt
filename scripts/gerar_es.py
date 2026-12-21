@@ -68,7 +68,16 @@ def chave_rua(s, com_tipo=True):
     if com_tipo and p and p[0] in TIPOS_VIA:
         p = p[1:]
     p = [x for x in p if x not in TITULOS and x not in VAZIAS and not x.isdigit()] or [x for x in p if x not in VAZIAS]
-    return " ".join(p)
+    return fonetica(" ".join(p))
+
+def fonetica(t):
+    """Grafias variantes: 'VELLOZO' e 'VELOSO', 'MICHELINI' e 'MICHELLINI', 'YOLANDA' e 'IOLANDA'."""
+    t = t.replace("PH", "F").replace("TH", "T").replace("Y", "I").replace("W", "V").replace("Z", "S")
+    return re.sub(r"([A-Z])\1+", r"\1", t)
+
+def tipo_via(s):
+    p = sem_acento(s).split()
+    return TIPOS_VIA.get(p[0], "") if p else ""
 
 def chave_bairro(s):
     p = [x for x in sem_acento(s).split() if x not in VAZIAS]
@@ -144,6 +153,7 @@ log(f"janela: {ini.date()} a {fim.date()} -> {len(df)} ocorrências")
 df["mun_k"] = df["MUNICIPIO"].map(sem_acento)
 df["bai_k"] = df["BAIRRO"].map(chave_bairro)
 df["rua_k"] = df["LOGRADOURO"].map(chave_rua)
+df["tipo_k"] = df["LOGRADOURO"].map(tipo_via)
 df.loc[df["LOGRADOURO"].map(sem_acento).isin(SEM_RUA) | (df.rua_k.str.len() < 3), "rua_k"] = ""
 
 # ---------------------------------------------------------------- 2. CNEFE (endereços com coordenada)
@@ -156,6 +166,7 @@ with zipfile.ZipFile(zf) as z:
 cn["lat"] = pd.to_numeric(cn.LATITUDE, errors="coerce"); cn["lon"] = pd.to_numeric(cn.LONGITUDE, errors="coerce")
 cn = cn.dropna(subset=["lat", "lon"])
 cn["rua_k"] = cn.NOM_SEGLOGR.map(lambda s: chave_rua(s, com_tipo=False))
+cn["tipo_k"] = cn.NOM_TIPO_SEGLOGR.map(lambda s: TIPOS_VIA.get(sem_acento(s), sem_acento(s)))
 cn["bai_k"] = cn.DSC_LOCALIDADE.map(chave_bairro)
 cn["_p"] = cn.lat.round(4).astype(str) + "," + cn.lon.round(4).astype(str)
 cn = cn.drop_duplicates(["COD_MUNICIPIO", "rua_k", "bai_k", "_p"])   # uma linha por ponto da face, não por domicílio
@@ -187,6 +198,15 @@ bai_c = cn.groupby(["mun_k", "bai_k"])[["lat", "lon"]].median()
 idx_rb = g_rb.indices; idx_r = g_r.indices
 ruas_mun = cn.groupby("mun_k").rua_k.agg(lambda s: sorted(set(s)))
 LAT, LON = cn.lat.to_numpy(), cn.lon.to_numpy()
+TIPO = cn.tipo_k.to_numpy()
+
+def do_tipo(ix, tipo):
+    """Se o BO diz 'Av.' e no CNEFE há uma avenida e uma rua com o mesmo nome, fica com a avenida."""
+    if tipo and ix is not None:
+        f = ix[TIPO[ix] == tipo]
+        if len(f):
+            return f
+    return ix
 
 def casar_rua(mun, rua):
     """Nome exato; senão, nome do CNEFE que contém o do BO (ou o contrário) se for único."""
@@ -204,14 +224,14 @@ def casar_rua(mun, rua):
 
 lat, lon, prec = [], [], []
 memo = {}
-for occ, mun, bai, rua in zip(df["N OCORRENCIA"], df.mun_k, df.bai_k, df.rua_k):
-    k = (mun, bai, rua)
+for occ, mun, bai, rua, tip in zip(df["N OCORRENCIA"], df.mun_k, df.bai_k, df.rua_k, df.tipo_k):
+    k = (mun, bai, rua, tip)
     if k not in memo:
         rr = casar_rua(mun, rua) if rua else None
         if rr and (mun, rr, bai) in idx_rb:
-            memo[k] = ("rua_bairro", idx_rb[(mun, rr, bai)])
+            memo[k] = ("rua_bairro", do_tipo(idx_rb[(mun, rr, bai)], tip))
         elif rr and (mun, bai) in bai_c.index:
-            c = bai_c.loc[(mun, bai)]; ix = idx_r[(mun, rr)]
+            c = bai_c.loc[(mun, bai)]; ix = do_tipo(idx_r[(mun, rr)], tip)
             d = np.hypot((LAT[ix] - c.lat) * 111e3, (LON[ix] - c.lon) * 104e3)
             perto = ix[d <= 1500]
             if len(perto):
@@ -221,7 +241,7 @@ for occ, mun, bai, rua in zip(df["N OCORRENCIA"], df.mun_k, df.bai_k, df.rua_k):
             else:
                 memo[k] = ("bairro", None)
         elif rr and ext.get((mun, rr), 1e9) <= EXT_MAX:
-            memo[k] = ("rua", idx_r[(mun, rr)])
+            memo[k] = ("rua", do_tipo(idx_r[(mun, rr)], tip))
         elif (mun, bai) in bai_c.index:
             memo[k] = ("bairro", None)
         else:
