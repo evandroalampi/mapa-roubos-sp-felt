@@ -1,4 +1,4 @@
-# Mapa de roubos e furtos no estado de São Paulo para o Felt
+# Mapa de roubos e furtos em São Paulo e no Espírito Santo para o Felt
 
 Camadas atualizadas todo mês a partir de duas bases públicas da **SSP-SP**, com os últimos 12 meses disponíveis:
 
@@ -17,6 +17,7 @@ Na capital e na Grande SP, as ruas trazem também o risco por pedestre (casos di
 | `ruas_roubos_furtos_sp.geojson` | roubos e furtos | capital | ruas por intensidade total e por tipo |
 | `ruas_celulares_estado.geojson` | celulares | estado | ruas, capital e todas as demais cidades |
 | `ruas_roubos_furtos_estado.geojson.gz` | roubos e furtos | estado | idem, compactado |
+| `es/ruas_roubos_furtos_es.geojson`, `es/ruas_celulares_es.geojson` | SESP-ES | Espírito Santo | ruas (veja a seção Espírito Santo) |
 
 ## URLs para o Felt ("Upload from URL", Live, Every month)
 
@@ -47,6 +48,33 @@ relativo à média de cada uma. `percentil` é em relação ao estado todo.
 `data/regioes/cobertura_celulares.csv` mostra, por município, quantos boletins de celular têm coordenada, e
 `data/regioes/resumo.json` traz pontos e trechos por região. Para gerar também um arquivo por região:
 `python scripts/gerar_ruas_regioes.py data --por-regiao`.
+
+## Espírito Santo
+
+- Ruas, todos os roubos e furtos: `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/es/ruas_roubos_furtos_es.geojson`
+- Ruas, celulares: `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/es/ruas_celulares_es.geojson`
+- Pontos: `https://raw.githubusercontent.com/evandroalampi/mapa-roubos-sp-felt/main/data/es/ocorrencias_roubos_furtos_es_12m.csv`
+
+Fonte: as bases abertas de roubo e furto da SESP-ES no portal [dados.es.gov.br](https://dados.es.gov.br) (uma por tipo:
+roubo e furto a pessoa, de celular, de veículo, em comércio, em transporte coletivo, em residência, de bicicleta).
+Uma ocorrência que aparece em mais de uma base conta uma vez. A SESP-ES publica essas bases por ano (a versão de
+maio de 2026 vai até dezembro de 2025); o workflow `atualizar_es.yml` roda todo dia 10 e pega a versão mais nova.
+
+As bases do ES não têm coordenadas, só município, bairro e o nome da rua digitado no boletim. Cada ocorrência é
+posicionada pelo nome da rua com o **CNEFE 2022** do IBGE (todos os endereços do estado, com coordenada, rua e bairro):
+
+| precisao | como foi posicionada |
+|---|---|
+| rua_bairro | rua encontrada no mesmo bairro: um endereço dessa rua no bairro |
+| rua_perto_bairro | rua encontrada, mas com outro nome de bairro no CNEFE: um endereço da rua a até 1,5 km do centro do bairro |
+| rua | rua de até 3 km encontrada no município, sem o bairro |
+| bairro | sem rua (cerca de 30% dos boletins vêm com "S/I") ou rua não encontrada: centro do bairro |
+| municipio | nem rua nem bairro encontrados: sem coordenada |
+
+O endereço é sorteado de forma fixa (pelo número da ocorrência) entre os endereços daquela rua no bairro, então os
+casos se espalham pelo trecho da rua no bairro, sem inventar o número. Só as três primeiras entram nas ruas (58% das
+ocorrências de 2025); `data/es/geocodificacao.csv` mostra a taxa por município. As camadas de ruas usam os mesmos
+campos das de São Paulo, mais `municipio`; não há risco por pedestre (não existe Pesquisa OD aberta para a Grande Vitória).
 
 ## Campos dos hexágonos (H3 resolução 9, ~175 m de lado)
 
